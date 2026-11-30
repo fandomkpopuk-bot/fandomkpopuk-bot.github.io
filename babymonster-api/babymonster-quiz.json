@@ -1,5 +1,5 @@
 {
-  "quiz_version": 2,
+  "quiz_version": 3,
   "quiz_list": [
     {
       "id": "sugar-honey-ice-tea-01",
@@ -28,6 +28,32 @@
       ]
     },
     {
+      "id": "sugar-honey-ice-tea-03",
+      "youtube_id": "naoGk-Zjc1s",
+      "title": "SUGAR HONEY ICE TEA",
+      "clue": "Tasty, yeah I got you comin’ back",
+      "answer": "Crazy, I give you a heart attack",
+      "options": [
+        "Crazy, I give you a heart attack",
+        "Baby, tell me what you think about that",
+        "What you think about that",
+        "I’m the SHHH"
+      ]
+    },
+    {
+      "id": "sugar-honey-ice-tea-04",
+      "youtube_id": "naoGk-Zjc1s",
+      "title": "SUGAR HONEY ICE TEA",
+      "clue": "Suga mama, don’t do the drama",
+      "answer": "Just add the commas like",
+      "options": [
+        "Just add the commas like",
+        "Yuh yuh yuh",
+        "Do what I wanna, lil prima donna",
+        "Got the wrist on water like"
+      ]
+    },
+    {
       "id": "choom-01",
       "youtube_id": "x3eqqoZPV_E",
       "title": "CHOOM",
@@ -51,6 +77,32 @@
         "We only got tonight",
         "You better dance like, \"chum, chum\"",
         "Let's chum"
+      ]
+    },
+    {
+      "id": "choom-03",
+      "youtube_id": "x3eqqoZPV_E",
+      "title": "CHOOM",
+      "clue": "Oh my, oh my, my",
+      "answer": "Jigeum i sungan (Ah)",
+      "options": [
+        "Jigeum i sungan (Ah)",
+        "Let it hypnotize",
+        "Lose your mi-mi-mind",
+        "Play the music"
+      ]
+    },
+    {
+      "id": "choom-04",
+      "youtube_id": "x3eqqoZPV_E",
+      "title": "CHOOM",
+      "clue": "Let's chum",
+      "answer": "Rideumeul samkyeo boja",
+      "options": [
+        "Rideumeul samkyeo boja",
+        "Chum (Watch out, watch out)",
+        "We turn it up, let's party",
+        "Wol, hwa, su, mok, geum, to"
       ]
     },
     {
@@ -424,10 +476,10 @@
       "clue": "I'm the moon, boreumdal tteuneun bam on the loose",
       "answer": "Za-la-bim, za-la-bam, za-la-boom",
       "options": [
-        "Baby, would you like that? (Baby, would you)",
-        "Bring me back",
-        "You have my back and I'm glad for that",
-        "Za-la-bim, za-la-bam, za-la-boom"
+        "Za-la-bim, za-la-bam, za-la-boom",
+        "I shine so bright in the gloom",
+        "I'm the moon, I'm the moon, I'm the moon",
+        "I'm the queen of the tide and the youth"
       ]
     },
     {
@@ -438,9 +490,35 @@
       "answer": "Jinjjaga natana",
       "options": [
         "Jinjjaga natana",
-        "And in this moonlight, we're reaching new highs",
-        "Ttinghani jeokjani chunggyeogil geoya",
-        "Get out the way like, \"Vroom, vroom\""
+        "Sesangeul bultaewora",
+        "Geoura, geoura",
+        "In your heart, leave a mark"
+      ]
+    },
+    {
+      "id": "moon-03",
+      "youtube_id": "8cFKPrxrrJM",
+      "title": "MOON",
+      "clue": "Outta this world, we be taking off, get in",
+      "answer": "Look at me, I'ma need your attention",
+      "options": [
+        "Look at me, I'ma need your attention",
+        "Huh, one, two, huh, one, two, three",
+        "All eyes, all eyes on me",
+        "You wish on a star (Star)"
+      ]
+    },
+    {
+      "id": "moon-04",
+      "youtube_id": "8cFKPrxrrJM",
+      "title": "MOON",
+      "clue": "Haneureul bwa",
+      "answer": "We gonna shine bright",
+      "options": [
+        "We gonna shine bright",
+        "Nae gireul ga",
+        "Baby, it's our time",
+        "Baby I'ma glow, it's about to blow"
       ]
     },
     {
@@ -450,10 +528,10 @@
       "clue": "oranmaniya jal jinaen geoni",
       "answer": "yeojeonhi nuni busyeo neon",
       "options": [
-        "Look at me, I'ma need your attention",
-        "Push, play, then I rewind",
-        "Chum, chum, chum",
-        "yeojeonhi nuni busyeo neon"
+        "yeojeonhi nuni busyeo neon",
+        "amado neoneun jal moreul geoya",
+        "All of the memories",
+        "Come rushing back"
       ]
     },
     {
@@ -464,9 +542,35 @@
       "answer": "Baby you deserve better",
       "options": [
         "Baby you deserve better",
-        "I'ma shine as bright as diamonds, say my name",
-        "'Bout it, 'bout it balkkeutkkaji kkaji",
-        "That you had these bars"
+        "I could love you til the end of time",
+        "Cause love ain’t supposed to be a riddle",
+        "That you need me by your side"
+      ]
+    },
+    {
+      "id": "deserve-03",
+      "youtube_id": "oC6brLXQe4I",
+      "title": "DESERVE",
+      "clue": "I could love you til the end of time",
+      "answer": "Baby you deserve better",
+      "options": [
+        "Baby you deserve better",
+        "You deserve someone that loves you right",
+        "And I can’t walk away",
+        "I see it in your eyes"
+      ]
+    },
+    {
+      "id": "deserve-04",
+      "youtube_id": "oC6brLXQe4I",
+      "title": "DESERVE",
+      "clue": "gyeoureul deopeojun neoui bom",
+      "answer": "yeoreum barami dwaejudeon neoui son",
+      "options": [
+        "yeoreum barami dwaejudeon neoui son",
+        "eobubahaeseo jipkkaji",
+        "Butterflyramyeo ggotkkaji",
+        "So wherever you go"
       ]
     }
   ],
