@@ -888,6 +888,56 @@
             "hobbies": ["Listening to music", "Guitar", "Watching movies"],
             "image_url": "https://kprofiles.com/wp-content/uploads/2024/03/5B465C56-FA89-438F-AC94-953A4A6D88DB-900x600.jpeg",
             "video_url": ""
+        },
+        {
+            "idol_name": "Kim Chaewon",
+            "name_group": "LESSERAFIM",
+            "nationality": "South Korean",
+            "position": "Leader • Vocalist • Dancer • LE SSERAFIM",
+            "news": "",
+            "hobbies": ["Singing", "Dancing", "Watching Movies"],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2022/03/chae.jpg",
+            "video_url": ""
+        },
+        {
+            "idol_name": "Sakura",
+            "name_group": "LESSERAFIM",
+            "nationality": "Japanese",
+            "position": "Vocalist • Rapper • Dancer • LE SSERAFIM",
+            "news": "",
+            "hobbies": ["Reading", "Photography", "Gaming"],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2022/03/saki.png",
+            "video_url": ""
+        },
+        {
+            "idol_name": "Huh Yunjin",
+            "name_group": "LESSERAFIM",
+            "nationality": "Korean-American",
+            "position": "Vocalist • Rapper • LE SSERAFIM",
+            "news": "",
+            "hobbies": ["Singing", "Songwriting", "Painting"],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2022/03/yunjin.png",
+            "video_url": ""
+        },
+        {
+            "idol_name": "Kazuha",
+            "name_group": "LESSERAFIM",
+            "nationality": "Japanese",
+            "position": "Sub-Vocalist • Rapper • Dancer • LE SSERAFIM",
+            "news": "",
+            "hobbies": ["Ballet", "Dancing", "Cooking"],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2022/03/kazuha-1.png",
+            "video_url": ""
+        },
+        {
+            "idol_name": "Hong Eunchae",
+            "name_group": "LESSERAFIM",
+            "nationality": "South Korean",
+            "position": "Vocalist • Lead Dancer • Maknae • LE SSERAFIM",
+            "news": "",
+            "hobbies": ["Dancing", "Singing", "Drawing"],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2022/03/eunchae-1.png",
+            "video_url": ""
         }
     ]
 }
