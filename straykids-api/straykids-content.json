@@ -291,23 +291,23 @@
     "isChatEnabled": true
   },
   "announcement": {
-    "id": "saint-satine-debut-01",
+    "id": "ive-renegade-01",
     "badge": "🎵 NEW MUSIC ADDED",
-    "title": "SAINT SATINE is Now in Your App!",
-    "description": "Good news! The latest songs from SAINT SATINE (HYBE x Geffen) — \"WE RIDE\" and \"PARTY b4 the PARTY\" — are now available in your Library. Stream in high quality with full lyrics, all in one place!",
-    "image": "https://i.ytimg.com/vi/eNT-E9FbANA/maxresdefault.jpg",
+    "title": "IVE - Renegade is Now in Your App!",
+    "description": "Good news! The latest song from IVE — \"Renegade\" — is now available in your Library. Stream in high quality with full lyrics, all in one place!",
+    "image": "https://i.ytimg.com/vi/Zsxo-9dW_2Y/maxresdefault.jpg",
     "rewards": [
       {
         "icon": "star",
-        "text": "Play WE RIDE in high quality"
+        "text": "Play Renegade in high quality"
       },
       {
         "icon": "trophy",
-        "text": "Full lyrics for new songs"
+        "text": "Full lyrics for new song"
       },
       {
         "icon": "timer",
-        "text": "Latest tracks now in Library"
+        "text": "Latest track now in Library"
       }
     ],
     "cta": {
