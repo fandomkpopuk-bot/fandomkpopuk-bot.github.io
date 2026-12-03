@@ -182,19 +182,19 @@
     }
   ],
   "announcement": {
-    "id": "ive-renegade-01",
+    "id": "jungkook-love-is-blind-2026",
     "badge": "🎵 NEW MUSIC ADDED",
-    "title": "IVE - Renegade is Now in Your App!",
-    "description": "Good news! The latest song from IVE — \"Renegade\" — is now available in your Library. Stream in high quality with full lyrics, all in one place!",
-    "image": "https://i.ytimg.com/vi/Zsxo-9dW_2Y/maxresdefault.jpg",
+    "title": "Jungkook - Love Is Blind is Now in Your App!",
+    "description": "Good news! Jungkook’s latest song, “Love Is Blind” (released December 3, 2026), is now available in your Library. Listen to the new track and enjoy the lyrics!",
+    "image": "https://i.ytimg.com/vi/mDox3GWjhuQ/maxresdefault.jpg",
     "rewards": [
       {
         "icon": "star",
-        "text": "Play Renegade in high quality"
+        "text": "Listen to Love Is Blind by Jungkook"
       },
       {
         "icon": "trophy",
-        "text": "Full lyrics for new song"
+        "text": "Explore the lyrics of the new song"
       },
       {
         "icon": "timer",
