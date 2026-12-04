@@ -581,11 +581,6 @@
       "score": 3220900
     },
     {
-      "name": "chiquita",
-      "country": "Egypt",
-      "score": 2070525
-    },
-    {
       "name": "Felice Latavia Sen",
       "country": "Indonesia",
       "score": 475450
@@ -594,6 +589,11 @@
       "name": "Malak Magdy",
       "country": "Egypt",
       "score": 213700
+    },
+    {
+      "name": "chiquita",
+      "country": "Egypt",
+      "score": 180050
     },
     {
       "name": "Monsties/Blink",
