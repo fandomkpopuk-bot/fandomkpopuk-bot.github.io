@@ -575,6 +575,11 @@
       "score": 2575
     },
     {
+      "name": "Lana",
+      "country": "Morocco",
+      "score": 1875
+    },
+    {
       "name": "Lopi",
       "country": "Greece",
       "score": 1225
@@ -583,11 +588,6 @@
       "name": "Sheyla",
       "country": "Peru",
       "score": 1200
-    },
-    {
-      "name": "Jane",
-      "country": "Philippines",
-      "score": 1150
     }
   ],
   "event_list": [
