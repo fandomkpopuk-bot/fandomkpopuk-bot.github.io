@@ -737,6 +737,11 @@
       "score": 35625
     },
     {
+      "name": "Lana",
+      "country": "Kurdistan",
+      "score": 4500
+    },
+    {
       "name": "LiZ",
       "country": "Spain",
       "score": 3900
@@ -765,11 +770,6 @@
       "name": "mai",
       "country": "Philippines",
       "score": 1600
-    },
-    {
-      "name": "Moon",
-      "country": "France",
-      "score": 1150
     }
   ],
   "event_list": [
