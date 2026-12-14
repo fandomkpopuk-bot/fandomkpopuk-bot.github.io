@@ -1300,6 +1300,266 @@
         "We're a bit fast",
         "Don't you close your eyes"
       ]
+    },
+    {
+      "id": "come-over-05",
+      "youtube_id": "MEoxtFRfPoc",
+      "title": "Come Over",
+      "clue": "(Over) Over, over, over, over",
+      "answer": "Over, over, over, over",
+      "options": [
+        "Until I'm driving a hundred",
+        "Fantasy, fantasy",
+        "Over, over, over, over",
+        "Will you color me red?"
+      ]
+    },
+    {
+      "id": "hooligan-05",
+      "youtube_id": "diBO0gMuTXo",
+      "title": "Hooligan",
+      "clue": "You gon' hear this one playin' round the clock, yeah",
+      "answer": "Round the clock, clock, clock, clock",
+      "options": [
+        "Say yes or no, yes or no, yes or no",
+        "Round the clock, clock, clock, clock",
+        "This is how it all begins",
+        "Every night I'm thinkin' of"
+      ]
+    },
+    {
+      "id": "2-0-05",
+      "youtube_id": "_gyultVTesk",
+      "title": "2.0",
+      "clue": "Yeah we on that brand new",
+      "answer": "You know how we do",
+      "options": [
+        "Everytime I close my eyes?",
+        "Sinbareun beoseonwa",
+        "With your claws sharp",
+        "You know how we do"
+      ]
+    },
+    {
+      "id": "swim-live-studio-netflix-05",
+      "youtube_id": "YkUfnufGOB0",
+      "title": "SWIM - Live Studio Netflix",
+      "clue": "Yeah, you know me, yeah, you know me",
+      "answer": "Sittin' on the shore, now I'm ready for the whole sea",
+      "options": [
+        "I mean, neowaui sai",
+        "Fantasy and fame, yeah the things we choose",
+        "'Cause she got me ready to fall, 'all, 'all, fall",
+        "Sittin' on the shore, now I'm ready for the whole sea"
+      ]
+    },
+    {
+      "id": "swim-05",
+      "youtube_id": "b4iVv91Z6lY",
+      "title": "SWIM",
+      "clue": "Sittin' on the shore, now I'm ready for the whole sea",
+      "answer": "I can feel the high waves comin'",
+      "options": [
+        "I can feel the high waves comin'",
+        "Sotguchineun gyeoreui maeum",
+        "But maybe I'm the only one to blame",
+        "If you want, you can have it all"
+      ]
+    },
+    {
+      "id": "body-to-body-05",
+      "youtube_id": "YvIpDU4IFRc",
+      "title": "Body to Body",
+      "clue": "All of your body beside me",
+      "answer": "Jeogi jeo dare dake sone son",
+      "options": [
+        "And talk that talk you know",
+        "Jeogi jeo dare dake sone son",
+        "Something about you",
+        "Yeah, we the mess, gonna get a bigger mop here"
+      ]
+    },
+    {
+      "id": "into-the-sun-05",
+      "youtube_id": "m1UgMfxpYsM",
+      "title": "Into the Sun",
+      "clue": "Dongi teul ttaekkaji nan",
+      "answer": "Neol jikimyeo into the sun",
+      "options": [
+        "We tried again",
+        "Neol jikimyeo into the sun",
+        "You know how I like it girl",
+        "You know how I like it"
+      ]
+    },
+    {
+      "id": "merry-go-round-05",
+      "youtube_id": "skVrhdkjmlk",
+      "title": "Merry Go Round",
+      "clue": "Kkumeul kkeul sun eomna",
+      "answer": "Meomchul su eomneun chumeul chugo itjana",
+      "options": [
+        "Meomchul su eomneun chumeul chugo itjana",
+        "Nowhere to hide on a satellite",
+        "I can't touch you through the phone",
+        "Nae dongsimi sorichijana"
+      ]
+    },
+    {
+      "id": "they-don-t-know-bout-us-05",
+      "youtube_id": "TfzU9XOEnkk",
+      "title": "They don't know 'bout us",
+      "clue": "Do the math and go, just say what you say",
+      "answer": "Oh, it's hard and that we cannot explain",
+      "options": [
+        "Nae hyeolgwan sok DNAga malhaejwo",
+        "Teong bin deuthan bami omyeon",
+        "Oh, it's hard and that we cannot explain",
+        "I kiss your waist and ease your mind"
+      ]
+    },
+    {
+      "id": "aliens-05",
+      "youtube_id": "EC9_h_elSAY",
+      "title": "Aliens",
+      "clue": "Uril bureowohane jeo civilians",
+      "answer": "Guji seolmyeonghagi ip apa",
+      "options": [
+        "Guji seolmyeonghagi ip apa",
+        "The way I told my boys come look",
+        "And my knees",
+        "I mean, urimanui geu style"
+      ]
+    },
+    {
+      "id": "fya-05",
+      "youtube_id": "QWDayFgPDjQ",
+      "title": "FYA",
+      "clue": "Gimme that, make me fiend",
+      "answer": "Gimme that, make me sweat",
+      "options": [
+        "Six feet down in the sand",
+        "Nae dongsimi sorichijana",
+        "Gimme that, make me sweat",
+        "Yeah, we the mess, gonna get a bigger mop here"
+      ]
+    },
+    {
+      "id": "normal-05",
+      "youtube_id": "Qye9VHIv6qM",
+      "title": "NORMAL",
+      "clue": "No, we, no, we, no, we call this thing normal",
+      "answer": "No, we, no, we, no, we call this thing normal, yeah",
+      "options": [
+        "No, we, no, we, no, we call this thing normal, yeah",
+        "24, 24/7 feel like 24",
+        "Nine, ten, eleven shots of tequila, don't know how to feel",
+        "Everybody hears the story that they wanna"
+      ]
+    },
+    {
+      "id": "like-animals-05",
+      "youtube_id": "1BiWkZDiY7s",
+      "title": "Like Animals",
+      "clue": "Heart untameable",
+      "answer": "Go and take it all",
+      "options": [
+        "She's got some dangerous hobbies",
+        "Go and take it all",
+        "Lives off camera",
+        "Maybe I should just focus on me instead"
+      ]
+    },
+    {
+      "id": "one-more-night-04",
+      "youtube_id": "471JvbFq1Mw",
+      "title": "One More Night",
+      "clue": "Saebyeogeul jina",
+      "answer": "Hit it, get it, do it again",
+      "options": [
+        "Hit it, get it, do it again",
+        "Guji seolmyeonghagi ip apa",
+        "Muhanui segireul neomeoseo gyesok",
+        "And find the sun"
+      ]
+    },
+    {
+      "id": "please-04",
+      "youtube_id": "3N1k6ir55-Y",
+      "title": "Please",
+      "clue": "Oh you got me",
+      "answer": "Oh you got me like",
+      "options": [
+        "Oh you got me like",
+        "Na museun jiseul haebwado eojjeol sugaeobtdago",
+        "Jom deo sege nal ikkeune",
+        "You love when I jump right in"
+      ]
+    },
+    {
+      "id": "left-and-right-04",
+      "youtube_id": "a7GITgqwDVg",
+      "title": "Left And Right",
+      "clue": "Did ya know you're the one that got away",
+      "answer": "And even now, baby, I'm still not okay?",
+      "options": [
+        "And even now, baby, I'm still not okay?",
+        "I make him never think about cheatin'",
+        "How much more do I gotta drink for the pain",
+        "One more night"
+      ]
+    },
+    {
+      "id": "standing-next-to-you-04",
+      "youtube_id": "UNo0TG9LwwI",
+      "title": "Standing Next to You",
+      "clue": "You know it's deeper than the rain",
+      "answer": "It's deeper than the pain",
+      "options": [
+        "I need you girl (I need you girl)",
+        "It's deeper than the pain",
+        "Ayo ladies & gentleman",
+        "Sugeohareo ga"
+      ]
+    },
+    {
+      "id": "closer-to-you-feat-major-lazer-04",
+      "youtube_id": "tUq_ksOiuxo",
+      "title": "Closer to You (feat. Major Lazer)",
+      "clue": "Devil always tempting",
+      "answer": "But who gon' end the sentence",
+      "options": [
+        "And my knees",
+        "But who gon' end the sentence",
+        "Baby, everything can't be so sad (Sad)",
+        "Give it to you all night"
+      ]
+    },
+    {
+      "id": "yes-or-no-04",
+      "youtube_id": "uOFIcm-L0po",
+      "title": "Yes or No",
+      "clue": "Are you thinking 'bout us?",
+      "answer": "If so, then I think I know what's going on",
+      "options": [
+        "Got to make a decision now",
+        "This is how it all begins",
+        "If so, then I think I know what's going on",
+        "I want someone like you"
+      ]
+    },
+    {
+      "id": "please-don-t-change-feat-dj-snake-04",
+      "youtube_id": "Shz9iLeE6i4",
+      "title": "Please Don't Change (feat. DJ Snake)",
+      "clue": "Tell me if my stars align and I'm light years away",
+      "answer": "Will you do the same?",
+      "options": [
+        "Leave you with that afterglow",
+        "Neoneun meotjigo",
+        "If I knocked on your door?",
+        "Will you do the same?"
+      ]
     }
   ],
   "leaderboard": [
@@ -1357,6 +1617,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "BTS NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the BTS NFC Music Box.",
+      "image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_0496.jpg?v=1795383479&width=3840",
+      "prize": "NFC Music Box BTS",
+      "prize_image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_0496.jpg?v=1795383479&width=3840",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],

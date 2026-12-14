@@ -520,6 +520,266 @@
         "Back door, open sesame",
         "Make a move"
       ]
+    },
+    {
+      "id": "run-it-04",
+      "youtube_id": "VMoFfQIQEqs",
+      "title": "RUN IT",
+      "clue": "It's another day, coming on the way",
+      "answer": "Build another city, run it day and night",
+      "options": [
+        "Neoga useumyeon deongdaraseo gippeo",
+        "Just do whatever you wanna do",
+        "I ain't getting no pain",
+        "Build another city, run it day and night"
+      ]
+    },
+    {
+      "id": "this-that-01",
+      "youtube_id": "wkr1JO1Q5FE",
+      "title": "This & That",
+      "clue": "Groovyhage georeo look at me",
+      "answer": "Imi proved it, du madiro kkeunnaetji",
+      "options": [
+        "Imi proved it, du madiro kkeunnaetji",
+        "Kimi ga nokosu ato ga mune itama serukara",
+        "Geujeo jigeumcheoreom",
+        "doragado you're back for more"
+      ]
+    },
+    {
+      "id": "after-you-04",
+      "youtube_id": "p6_yFS1I43Q",
+      "title": "After You",
+      "clue": "Maeil gateun scene gateun ilsang soge",
+      "answer": "I had no clue",
+      "options": [
+        "I'm putting my hands up, jeo haneul hyanghaeseo",
+        "All around the world",
+        "Lover, lover, lover is hurt 'cause she went away",
+        "I had no clue"
+      ]
+    },
+    {
+      "id": "farming-04",
+      "youtube_id": "HCvIZzVdeq8",
+      "title": "FARMING",
+      "clue": "Ayy, feel me, bust down dreams gwangsaneul farming",
+      "answer": "Stack ssaa ollyeo gabang bupireul neulliji",
+      "options": [
+        "Stack ssaa ollyeo gabang bupireul neulliji",
+        "Mō kaeranakya ne hikitome chatta ne",
+        "Gureum wi nan cheolgapboda dandanhae",
+        "Wonhae deo meomchul su eomneun challenge"
+      ]
+    },
+    {
+      "id": "roman-empire-03",
+      "youtube_id": "wPD4AxkqJkE",
+      "title": "Roman Empire",
+      "clue": "You're the F to my F, yes",
+      "answer": "We'll never age, \"Forever F\" (Sì, sì)",
+      "options": [
+        "Ojirap gopppaegi ppaejwo yocheongnane sseonwasseo",
+        "Haengbogeuro gadeuk chan neoui nundongjaneun, yeah",
+        "We'll never age, \"Forever F\" (Sì, sì)",
+        "Ginagin siganeul georeo heullyeotdeon mameul bureumyeo"
+      ]
+    },
+    {
+      "id": "stay-01",
+      "youtube_id": "swuhhziz3dM",
+      "title": "별, 빛 (STAY)",
+      "clue": "Amu mal eopsi sonman jaba jwo",
+      "answer": "Eunhasue geollyeo inneun sumaneun byeol",
+      "options": [
+        "A hundred months, hundred years, I'll love you like the Eternal City",
+        "Eunhasue geollyeo inneun sumaneun byeol",
+        "Reviving, vibing, reboot the world",
+        "Geotgido ppakse nunbatbodan gaetbeol"
+      ]
+    },
+    {
+      "id": "endless-sun-03",
+      "youtube_id": "F-QSLxAyFes",
+      "title": "Endless Sun",
+      "clue": "It's beautiful",
+      "answer": "We're beautiful",
+      "options": [
+        "Hands in the air, we dance with the breeze",
+        "Geujeo jigeumcheoreom",
+        "We're beautiful",
+        "Geugeol algie deo josimseureowojyeo, no"
+      ]
+    },
+    {
+      "id": "do-it-05",
+      "youtube_id": "NED7nev2ywQ",
+      "title": "Do It",
+      "clue": "Oh, baby, trust our instincts",
+      "answer": "Feel the rhythm of our bodies moving, baby",
+      "options": [
+        "I'm running in the rain, yeah",
+        "Feliz Navidad (Christmas EveL)",
+        "Feel the rhythm of our bodies moving, baby",
+        "I had to catch my breath, saw you walking past"
+      ]
+    },
+    {
+      "id": "divine-05",
+      "youtube_id": "E8i32NXMxnc",
+      "title": "신선놀음 (DIVINE)",
+      "clue": "Doreul dakka inner peace",
+      "answer": "Reviving, vibing, reboot the world",
+      "options": [
+        "Nan ara",
+        "Teukbyeolhan geo hana eomneunde",
+        "Reviving, vibing, reboot the world",
+        "Oh, yeah, ooh"
+      ]
+    },
+    {
+      "id": "lover-03",
+      "youtube_id": "l8sSQAa1kNM",
+      "title": "LOVER",
+      "clue": "Loved her, loved her, loved her so much, mihwadoen gieogen",
+      "answer": "Lover, lover, lover dies 'cause there's no way",
+      "options": [
+        "Every scar is proof I tried",
+        "Udangtangtang",
+        "Shinpai nai to waraikake",
+        "Lover, lover, lover dies 'cause there's no way"
+      ]
+    },
+    {
+      "id": "back-to-life-03",
+      "youtube_id": "F0UIsSnotlA",
+      "title": "back to life",
+      "clue": "Every scar is proof I tried",
+      "answer": "You'll never see me caught off guard",
+      "options": [
+        "24/7 we—",
+        "You'll never see me caught off guard",
+        "Don't think and just leave it to your body",
+        "Nangmaneun gaeppul"
+      ]
+    },
+    {
+      "id": "just-a-little-03",
+      "youtube_id": "UyNdcMLbxTs",
+      "title": "Just a Little",
+      "clue": "Boku o miru setsunai sono eyes",
+      "answer": "Ikigatsumaru no hitasura hide",
+      "options": [
+        "Pungsujirisang nae apgil changchanghae",
+        "Uril bureuneun soriga deullyeowa (All around the world)",
+        "Gamjeong gibok eopsi useumeuro tongil",
+        "Ikigatsumaru no hitasura hide"
+      ]
+    },
+    {
+      "id": "goodbye-my-summer-01",
+      "youtube_id": "dlhI9UxRjvA",
+      "title": "Goodbye, My Summer",
+      "clue": "soneul ppeodeobwado neon ureumman teotteurigo",
+      "answer": "doragaya hal ttae beolsseo naeireul apahajiman",
+      "options": [
+        "Talking this and that",
+        "Wiro deo wiro, crescendo, take me up",
+        "doragaya hal ttae beolsseo naeireul apahajiman",
+        "Ayy, feel me, bust down dreams gwangsaneul farming"
+      ]
+    },
+    {
+      "id": "because-01",
+      "youtube_id": "lhWkACJDbtg",
+      "title": "Because",
+      "clue": "Geudae unneun moseup barabomyeon nan",
+      "answer": "Deoneun baral ge eopseo",
+      "options": [
+        "Geunyang nega joeunikka",
+        "Deoneun baral ge eopseo",
+        "Geunikka sumgiji ma",
+        "Yeah, you're one of a kind (Oh, my)"
+      ]
+    },
+    {
+      "id": "suiatsu-01",
+      "youtube_id": "VPQr2dedikk",
+      "title": "SUIATSU",
+      "clue": "Yeah, nareta yami o sutesatte (keshi kaketa)",
+      "answer": "My way, -kō no basho made",
+      "options": [
+        "Baby, jamkkanman, sukoshidake soba ni ite",
+        "Until we're chasing victory",
+        "My way, -kō no basho made",
+        "Nopi hwalhwal, yeah"
+      ]
+    },
+    {
+      "id": "no-return-01",
+      "youtube_id": "masFBnN7jsA",
+      "title": "NO RETURN",
+      "clue": "gyeolguk neon back again",
+      "answer": "You cannot return",
+      "options": [
+        "You cannot return",
+        "Geureon neoui soljikan pyojeongi joa",
+        "Dig it up, dig it up, mine",
+        "After you"
+      ]
+    },
+    {
+      "id": "christmas-evel-01",
+      "youtube_id": "4VgzrNU06TM",
+      "title": "Christmas EveL",
+      "clue": "Jingle, jingle, jingle all the way",
+      "answer": "You got me spinning",
+      "options": [
+        "Salgeumsalgeum",
+        "Oh, oh-oh-oh, oh-oh-oh",
+        "Mutji urin ajik",
+        "You got me spinning"
+      ]
+    },
+    {
+      "id": "for-ever-01",
+      "youtube_id": "iaFyJacajwY",
+      "title": "FOR.EVER",
+      "clue": "Geu nuga deopgesseo, mm",
+      "answer": "Nal eotteoke chajawaseo",
+      "options": [
+        "Nijinde mieru kimi no hitomi mo",
+        "Finally, I'm now breaking free",
+        "Nal eotteoke chajawaseo",
+        "We make our dreams become reality"
+      ]
+    },
+    {
+      "id": "run-it-05",
+      "youtube_id": "VMoFfQIQEqs",
+      "title": "RUN IT",
+      "clue": "We're rising, no fade-out, across the world, spread out",
+      "answer": "If you feel it, hands up, jeo haneul hyanghaeseo (Come on)",
+      "options": [
+        "If you feel it, hands up, jeo haneul hyanghaeseo (Come on)",
+        "Yeojeonhi nainde neodo geureonji",
+        "Iyuneun hana geujeo neowa naraseo",
+        "And I can't survive"
+      ]
+    },
+    {
+      "id": "this-that-02",
+      "youtube_id": "wkr1JO1Q5FE",
+      "title": "This & That",
+      "clue": "I'ma rip a show and then hit the studio",
+      "answer": "I do this and that, this and that",
+      "options": [
+        "Mutji urin ajik",
+        "Right this instant",
+        "I do this and that, this and that",
+        "Oh, yeah, for real, idaerodo"
+      ]
     }
   ],
   "leaderboard": [
@@ -577,6 +837,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "Stray Kids NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the Stray Kids NFC Music Box.",
+      "image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_4908_4efdf609-126d-4ec0-bd9f-2c09abb84336.jpg?v=1790654210&width=3840",
+      "prize": "NFC Music Box Stray Kids",
+      "prize_image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_4908_4efdf609-126d-4ec0-bd9f-2c09abb84336.jpg?v=1790654210&width=3840",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],

@@ -1170,6 +1170,266 @@
         "And I said, \"Mom, I already have everything.\"",
         "I am a rich man (I'ma carry myself)"
       ]
+    },
+    {
+      "id": "lemonade-11",
+      "youtube_id": "83C3TZ4Zm_o",
+      "title": "LEMONADE",
+      "clue": "Modeun geon nal wihan party",
+      "answer": "Bring me that new flavor, you know",
+      "options": [
+        "Please just get out my way (Bite, bite, bite, bite)",
+        "Deo sogajul saenggak eopji, negeseo fly",
+        "I bite",
+        "Bring me that new flavor, you know"
+      ]
+    },
+    {
+      "id": "shakin-11",
+      "youtube_id": "UXnuIai8Ewo",
+      "title": "SHAKIN",
+      "clue": "It's all eyes on me, nal ganeumhae, no need to mention",
+      "answer": "Imi main attraction (Yeah)",
+      "options": [
+        "Imi main attraction (Yeah)",
+        "Yes, I'm 'bout that action (Yes)",
+        "Maybe I'm crazy, but I love the way",
+        "Nicely, nicely"
+      ]
+    },
+    {
+      "id": "can-t-help-myself-11",
+      "youtube_id": "5tAKxwCldT4",
+      "title": "Can't Help Myself",
+      "clue": "I can't help myself (No, I can't help myself)",
+      "answer": "No, no, no, I can't help it (Oh), I can't help it (Oh, oh)",
+      "options": [
+        "This is not acceptable behavior",
+        "Switchin' up my blade, you know",
+        "No, no, no, I can't help it (Oh), I can't help it (Oh, oh)",
+        "Run or it'll get ugly"
+      ]
+    },
+    {
+      "id": "camouflage-11",
+      "youtube_id": "DFUe0rPqPsQ",
+      "title": "Camouflage",
+      "clue": "Need the highs, baby, I don't want the lows",
+      "answer": "Or a lullaby ije geuttaeui naneun eopseul geoya, you know what I mean?",
+      "options": [
+        "Miryeoni anya, geujeo hard to see it",
+        "Watch your throne, watch your throne",
+        "Or a lullaby ije geuttaeui naneun eopseul geoya, you know what I mean?",
+        "I don't care if you say I'm freaky"
+      ]
+    },
+    {
+      "id": "bite-11",
+      "youtube_id": "7GgwG90lGio",
+      "title": "Bite",
+      "clue": "Jinaon gilmada, I've been paying my dues",
+      "answer": "Mwora tteodeureodo, I don't care about you",
+      "options": [
+        "Mwora tteodeureodo, I don't care about you",
+        "Ayy, I'm here to slay, here to conquer",
+        "Dolla get the money (Money), Dolla get the Won (Won)",
+        "I'm knock, knock, knocking"
+      ]
+    },
+    {
+      "id": "wda-whole-different-animal-11",
+      "youtube_id": "iTJSbJtS8MU",
+      "title": "WDA (Whole Different Animal)",
+      "clue": "She's a whole different animal",
+      "answer": "Body on heat, jeo teugijeomeul neomeo",
+      "options": [
+        "Body on heat, jeo teugijeomeul neomeo",
+        "I am a rich man (I'ma carry myself)",
+        "My way",
+        "I'm on that beat, boy, bye"
+      ]
+    },
+    {
+      "id": "dirty-work-11",
+      "youtube_id": "M2WTUoy4y6E",
+      "title": "Dirty Work",
+      "clue": "We don't see you as a threat",
+      "answer": "Yalpakan Rule ttawin",
+      "options": [
+        "Boy, you're playing with fire",
+        "Bangsimhaedo gwaenchana it's cool (Cool)",
+        "Yalpakan Rule ttawin",
+        "La-la, la-la, la, ah (Hey, hey; I am what I am)"
+      ]
+    },
+    {
+      "id": "attitude-11",
+      "youtube_id": "nMwSsHkjmfk",
+      "title": "ATTITUDE",
+      "clue": "Tryna get to me and pay the price",
+      "answer": "Egaita mirai e",
+      "options": [
+        "Make me, what you still waiting for? Yeah",
+        "Egaita mirai e",
+        "I'm like a diamond ring, already got my thing",
+        "Teong bin mam jeonbu yeogi namgyeodugo meolli naraga (Oh)"
+      ]
+    },
+    {
+      "id": "rich-man-11",
+      "youtube_id": "5oQVTnq-UKk",
+      "title": "Rich Man",
+      "clue": "Don't need the money, yeah, I see it",
+      "answer": "In my closet, my ideas",
+      "options": [
+        "Do somethin' (Do somethin'), do somethin' (Do somethin')",
+        "Get a lil' nasty (Nasty)",
+        "In my closet, my ideas",
+        "Yeah, I'ma have you shake, shakin'"
+      ]
+    },
+    {
+      "id": "switchblade-feat-ty-dolla-ign-01",
+      "youtube_id": "xcFbyuzd9S8",
+      "title": "'Switchblade (Feat. Ty Dolla $ign)'",
+      "clue": "Press (Press), click (Click)",
+      "answer": "We (We) switch (Switch)",
+      "options": [
+        "Doing this for me",
+        "Making my way to the top",
+        "Hold up, hold up",
+        "We (We) switch (Switch)"
+      ]
+    },
+    {
+      "id": "lemonade-12",
+      "youtube_id": "83C3TZ4Zm_o",
+      "title": "LEMONADE",
+      "clue": "I'ma go hot, don't know what happened",
+      "answer": "'Cause my day to day's in a different lane",
+      "options": [
+        "'Cause my day to day's in a different lane",
+        "I'm knock, knock, knocking",
+        "You should know I, you should know I",
+        "Ain't no emergency contact"
+      ]
+    },
+    {
+      "id": "shakin-12",
+      "youtube_id": "UXnuIai8Ewo",
+      "title": "SHAKIN",
+      "clue": "You throwin' fire at my, at my, at, at [?]",
+      "answer": "Yeah, I'ma have you shake, shakin'",
+      "options": [
+        "I carry the load, run the show",
+        "Yeah, I'ma have you shake, shakin'",
+        "Meori gullyeo bwatja nothin' (Now)",
+        "It's all eyes on me, nal ganeumhae, no need to mention"
+      ]
+    },
+    {
+      "id": "can-t-help-myself-12",
+      "youtube_id": "5tAKxwCldT4",
+      "title": "Can't Help Myself",
+      "clue": "Ige nae vibe, ah-ah-ah-ah",
+      "answer": "Yeah, everybody hates",
+      "options": [
+        "Yamjeonhi gatyeo itdeon",
+        "What's my name? I know you know",
+        "Yeah, everybody hates",
+        "I got no ETA (Yeah, yeah)"
+      ]
+    },
+    {
+      "id": "camouflage-12",
+      "youtube_id": "DFUe0rPqPsQ",
+      "title": "Camouflage",
+      "clue": "Ilgeureojin pyojeong",
+      "answer": "Miryeoni anya, geujeo hard to see it",
+      "options": [
+        "Miryeoni anya, geujeo hard to see it",
+        "Iced up but furious (Different animal, different animal)",
+        "Switch, switch, mix it up",
+        "Cheoncheonhi momeul natchugo"
+      ]
+    },
+    {
+      "id": "bite-12",
+      "youtube_id": "7GgwG90lGio",
+      "title": "Bite",
+      "clue": "Mareul bakkwo dae what you do? What you wanna?",
+      "answer": "Ayy, I'm here to slay, here to conquer",
+      "options": [
+        "Uh-oh, woah (Ah-ha)",
+        "I can't help myself (Can't help myself)",
+        "Ayy, I'm here to slay, here to conquer",
+        "Won't look back"
+      ]
+    },
+    {
+      "id": "wda-whole-different-animal-12",
+      "youtube_id": "iTJSbJtS8MU",
+      "title": "WDA (Whole Different Animal)",
+      "clue": "Nal gadulsurok, I just get harder, harder",
+      "answer": "Give me all smoke, gun powder, powder, woo",
+      "options": [
+        "La-la, la-la, la, ah (I am what I am)",
+        "Deo ppallajineun tempo",
+        "Give me all smoke, gun powder, powder, woo",
+        "Hold up, hold up"
+      ]
+    },
+    {
+      "id": "dirty-work-12",
+      "youtube_id": "M2WTUoy4y6E",
+      "title": "Dirty Work",
+      "clue": "Fear in their eyes",
+      "answer": "I'm always watching",
+      "options": [
+        "I'm like a diamond ring, already got my thing",
+        "I'm always watching",
+        "I am a rich man (Hey, hey)",
+        "I won't double back, hyungnae an nae"
+      ]
+    },
+    {
+      "id": "attitude-12",
+      "youtube_id": "nMwSsHkjmfk",
+      "title": "ATTITUDE",
+      "clue": "Sawagitate-ru sekai demo",
+      "answer": "\"Watashi\" wo kaite ku no (Nah, nah)",
+      "options": [
+        "Back it up, proof read (Different animal, different animal)",
+        "\"Watashi\" wo kaite ku no (Nah, nah)",
+        "Twenty four, moduga same shade",
+        "Eat 'em up like candy, now they call me Willy Wonka"
+      ]
+    },
+    {
+      "id": "rich-man-12",
+      "youtube_id": "5oQVTnq-UKk",
+      "title": "Rich Man",
+      "clue": "That's me, naneun reckless (Yeah)",
+      "answer": "Gudeun mental geugeotjjeum unne (What?)",
+      "options": [
+        "Gudeun mental geugeotjjeum unne (What?)",
+        "She's a whole different animal",
+        "Cheoncheonhi momeul natchugo",
+        "Hikigane ni naru sound now"
+      ]
+    },
+    {
+      "id": "switchblade-feat-ty-dolla-ign-02",
+      "youtube_id": "xcFbyuzd9S8",
+      "title": "'Switchblade (Feat. Ty Dolla $ign)'",
+      "clue": "Switch it up, switch it up, switch it up",
+      "answer": "Now it's time to slash",
+      "options": [
+        "Now it's time to slash",
+        "(Attitude) Yeah, yeah, oh",
+        "When you hold me tight",
+        "Sumgyeojin tteusi nan gunggeumhaeseo"
+      ]
     }
   ],
   "leaderboard": [],
@@ -1186,6 +1446,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "aespa NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the aespa NFC Music Box.",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "prize": "NFC Music Box aespa",
+      "prize_image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],

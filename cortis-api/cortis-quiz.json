@@ -312,6 +312,266 @@
         "Ran up some cheese, like some calories burned",
         "Yeollyeoseot, yeojeonhi mojiri"
       ]
+    },
+    {
+      "id": "motion-feat-juicy-j-09",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Neoui soneul kkwak japgoseo Ride",
+      "answer": "Joega doenda haedo That's fine",
+      "options": [
+        "Jeongsukan mudaeneun sisihae",
+        "Joega doenda haedo That's fine",
+        "Geumgi wireul dallyeo No wire",
+        "Mankkikae bwa witaeron domang"
+      ]
+    },
+    {
+      "id": "tnt-09",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Bamsaewo sinawi",
+      "answer": "Chumeul chwo sindeullin (Woo)",
+      "options": [
+        "Pop out, CO2e bureul kyeo, when I pop out (Let's go)",
+        "Chumeul chwo sindeullin (Woo)",
+        "Dasi baewo bwa, you gotta note down",
+        "Songarakjil haedo That's fine"
+      ]
+    },
+    {
+      "id": "redred-09",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Georiseo doldaga doraga studio",
+      "answer": "Cookin' up 'til we get stinky",
+      "options": [
+        "We gotta pop out to show how",
+        "Bangguseok maeil bam, daseot cheolbuji (cheolbuji)",
+        "Haruga galsurok neureoga pack",
+        "Cookin' up 'til we get stinky"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-10",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Domangchineun bam machi Thriller",
+      "answer": "Modeun geol da georeo We're the dealer",
+      "options": [
+        "Seutyudioui keomteo ap kkaeeonan DNA (DNA)",
+        "Neol ppeonppeonhage humchyeo Like a movie star",
+        "Modeun geol da georeo We're the dealer",
+        "Bandaee matseolsurok kkeulliji"
+      ]
+    },
+    {
+      "id": "tnt-10",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Who we are? TNT (Yeah, yeah, yeah)",
+      "answer": "Tell me, I got what you need (TNT)",
+      "options": [
+        "On sesangi uril jjonneun bam",
+        "Jwapyo jjikgo baro ppang (What you mean?)",
+        "Tell me, I got what you need (TNT)",
+        "Jjochaoneun hyeonsil My extra"
+      ]
+    },
+    {
+      "id": "redred-10",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Dasi baewo bwa, you gotta note down",
+      "answer": "Bulleowa beoryeo du beonjjae hollan",
+      "options": [
+        "Bulleowa beoryeo du beonjjae hollan",
+        "Screaming loud like yeah, yeah",
+        "Georiseo doldaga doraga studio",
+        "Mame deureo Villain gateun Role"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-11",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Like Romeo, you're my Juliet",
+      "answer": "Sarangui saeroun Formula",
+      "options": [
+        "Green, green",
+        "I don't mess with no stupid red signs",
+        "Sarangui saeroun Formula",
+        "I told you to turn it up"
+      ]
+    },
+    {
+      "id": "tnt-11",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Bangguseok maeil bam, daseot cheolbuji (cheolbuji)",
+      "answer": "Seutyudioui keomteo ap kkaeeonan DNA (DNA)",
+      "options": [
+        "Deo mageulsurok taolla",
+        "Domangchineun bam machi Thriller",
+        "Dogani sarigi (That's red, red)",
+        "Seutyudioui keomteo ap kkaeeonan DNA (DNA)"
+      ]
+    },
+    {
+      "id": "redred-11",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Georiro nagaseo bingbing",
+      "answer": "Georiseo doldaga doraga studio",
+      "options": [
+        "Georiseo doldaga doraga studio",
+        "Screaming loud like yeah, yeah",
+        "Oh you could just call me now",
+        "Ipkkorin ollaga, hihi"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-12",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Mame deureo Villain gateun Role",
+      "answer": "Gyuchigeul kkaen jjaritham",
+      "options": [
+        "Incheongonghang, yeoreo jekkyeo roof (Yeah)",
+        "Gyuchigeul kkaen jjaritham",
+        "S-T-E-A-L-E-R",
+        "Noesingyeonge bring the fire, machi TNT (Yeah)"
+      ]
+    },
+    {
+      "id": "tnt-12",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Incheongonghang, yeoreo jekkyeo roof (Yeah)",
+      "answer": "Gimpogonghang, yeoreo jekkyeo roof (Yeah)",
+      "options": [
+        "Domangchineun bam machi Thriller",
+        "Deo mageulsurok taolla",
+        "Gimpogonghang, yeoreo jekkyeo roof (Yeah)",
+        "Hanbam pokbal gateun drums, we gon' rock out"
+      ]
+    },
+    {
+      "id": "redred-12",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Nunchina salpigi (That's red, red)",
+      "answer": "Dogani sarigi (That's red, red)",
+      "options": [
+        "Jinjjabaegicheoreom balbaga step (Ah)",
+        "We gotta pop out to show how",
+        "Dogani sarigi (That's red, red)",
+        "Sarangui saeroun Formula"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-13",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Nae ane hwimorachineun Catharsis",
+      "answer": "On sesangui pyojeogi doen bam",
+      "options": [
+        "Georiro nagaseo bingbing",
+        "Deo mageulsurok taolla",
+        "Who we are? TNT (Yeah, yeah, yeah)",
+        "On sesangui pyojeogi doen bam"
+      ]
+    },
+    {
+      "id": "tnt-13",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Three, two, one, ijen geoui misail",
+      "answer": "NY, LA, dokyo, bada geonneo hwiing",
+      "options": [
+        "NY, LA, dokyo, bada geonneo hwiing",
+        "Jinjjabaegicheoreom balbaga step (Ah)",
+        "I'll do that shit all with my team (Team)",
+        "Jeongsukan mudaeneun sisihae"
+      ]
+    },
+    {
+      "id": "redred-13",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Ttabara han mogeum sip (Ooh)",
+      "answer": "Caffeine tto kickin' in",
+      "options": [
+        "Oh you could just call me now",
+        "Deo mageulsurok taolla",
+        "Caffeine tto kickin' in",
+        "Urin Scene stealer, no mercy"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-14",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Gyuchigeul kkaen jjaritham",
+      "answer": "Ne pyojeongdo ttak gateun deuthan neukkimiya",
+      "options": [
+        "Ne pyojeongdo ttak gateun deuthan neukkimiya",
+        "Georiseo doldaga doraga studio",
+        "Songarakjil haedo That's fine",
+        "Gimpogonghang, yeoreo jekkyeo roof (Yeah)"
+      ]
+    },
+    {
+      "id": "tnt-14",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Daepo jjikdeut jjigeo hits (TNT)",
+      "answer": "Jwapyo jjikgo baro ppang (What you mean?)",
+      "options": [
+        "Jwapyo jjikgo baro ppang (What you mean?)",
+        "On sesangi uril jjonneun bam",
+        "Swit, hanpae (hanpae)",
+        "Gogae kkattakgeoril beolseu, pitjul ppattak"
+      ]
+    },
+    {
+      "id": "redred-14",
+      "youtube_id": "U6BDbXIah-Y",
+      "title": "RedRed",
+      "clue": "Jubyeoneul salpigi (That's red, red)",
+      "answer": "Kulhan cheok cheokagi (That's red, red)",
+      "options": [
+        "Kulhan cheok cheokagi (That's red, red)",
+        "Bandaee matseolsurok kkeulliji",
+        "Jjochaoneun hyeonsil My extra",
+        "Nunchina salpigi (That's red, red)"
+      ]
+    },
+    {
+      "id": "motion-feat-juicy-j-15",
+      "youtube_id": "h7ITAdTxdxM",
+      "title": "‘MOTION (feat. Juicy J)’",
+      "clue": "Kill it nan geop ttawin molla",
+      "answer": "Neoreul humchyeo When the night's on",
+      "options": [
+        "You should come mess with the team (Tell me what's red)",
+        "Ah, ah witaeroun ginjanggami joa",
+        "You should come mess with the team",
+        "Neoreul humchyeo When the night's on"
+      ]
+    },
+    {
+      "id": "tnt-15",
+      "youtube_id": "kRpaqR5sbf0",
+      "title": "TNT",
+      "clue": "Gogae kkattakgeoril beolseu, pitjul ppattak (Let's go)",
+      "answer": "Hanbam pokbal gateun drums, we gon' rock out",
+      "options": [
+        "Joega doenda haedo That's fine",
+        "Ne pyojeongdo ttak gateun deuthan neukkimiya",
+        "Modeun geol da georeo We're the dealer",
+        "Hanbam pokbal gateun drums, we gon' rock out"
+      ]
     }
   ],
   "leaderboard": [
@@ -369,6 +629,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "CORTIS NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the CORTIS NFC Music Box.",
+      "image": "https://musedisc.com/cdn/shop/files/IMG_3996.heic?v=1781888823&width=900",
+      "prize": "NFC Music Box CORTIS",
+      "prize_image": "https://musedisc.com/cdn/shop/files/IMG_3996.heic?v=1781888823&width=900",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],

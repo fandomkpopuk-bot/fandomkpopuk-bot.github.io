@@ -264,29 +264,29 @@
     "isChatEnabled": true
   },
   "announcement": {
-    "id": "bigbang-giiirip-2026",
-    "badge": "🎵 NEW MUSIC ADDED",
-    "title": "BIGBANG - GiiiRIP is Now in Your App!",
-    "description": "Good news! BIGBANG’s latest song, “GiiiRIP” (released November 25, 2026), is now available in your Library. Listen to the new track and enjoy the lyrics!",
-    "image": "https://i.ytimg.com/vi/4EFxXjiWDOM/maxresdefault.jpg",
+    "id": "nfc-music-box-trivia-2027",
+    "badge": "🎮 NEW EVENT",
+    "title": "SANTOS BRAVOS NFC Music Box Trivia is Here!",
+    "description": "The NFC Music Box event runs January 1 - January 31, 2027! You can already study the quiz right now, so you're ready to climb the leaderboard when it starts. The #1 rank wins the SANTOS BRAVOS NFC Music Box.",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
     "rewards": [
       {
-        "icon": "star",
-        "text": "Listen to GiiiRIP by BIGBANG"
-      },
-      {
         "icon": "trophy",
-        "text": "Explore the lyrics of the new song"
+        "text": "NFC Music Box for the #1 rank"
       },
       {
         "icon": "timer",
-        "text": "Latest track now in Library"
+        "text": "Event period: January 1 - 31, 2027"
+      },
+      {
+        "icon": "star",
+        "text": "Study the quiz now"
       }
     ],
     "cta": {
-      "label": "Open Library",
+      "label": "Play Trivia Now",
       "action": "open_page",
-      "page": "Library"
+      "page": "Trivia"
     }
   },
   "gallery": []

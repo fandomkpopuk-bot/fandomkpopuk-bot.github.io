@@ -780,6 +780,266 @@
         "Imi aracharyeotgetji, geuchi eonni?",
         "Modeun somun sogui problem, yeah, I'm gyaeji"
       ]
+    },
+    {
+      "id": "renegade-01",
+      "youtube_id": "Zsxo-9dW_2Y",
+      "title": "Renegade",
+      "clue": "That girl renegade, break hearts, misbehave",
+      "answer": "Tteugeopgeona chagapji nan geugeseo binnaneun star",
+      "options": [
+        "Wonhamyeon gamhi ttwieodeureo",
+        "Eokkaee eoseo him ppae tuk",
+        "Don'na yoru mo (One lonely night)",
+        "Tteugeopgeona chagapji nan geugeseo binnaneun star"
+      ]
+    },
+    {
+      "id": "lucid-dream-01",
+      "youtube_id": "trlOTS4nKO4",
+      "title": "LUCID DREAM",
+      "clue": "Super (Super) conscious (Conscious)",
+      "answer": "Genjitsu datte change it (Ah)",
+      "options": [
+        "Bad, bad, make 'em tap, tap",
+        "Duryeoun modeun ge seolleige",
+        "Jikan maniawanai",
+        "Genjitsu datte change it (Ah)"
+      ]
+    },
+    {
+      "id": "fashion-01",
+      "youtube_id": "S1bfg8s4OV8",
+      "title": "Fashion",
+      "clue": "Jikan maniawanai",
+      "answer": "Shinsen'na bintēji",
+      "options": [
+        "Do it, move it, do it",
+        "Shinsen'na bintēji",
+        "Look at my dress but focus on to me",
+        "Nal najocha da al su eopseuni"
+      ]
+    },
+    {
+      "id": "blackhole-01",
+      "youtube_id": "1Lmy7qwmSMc",
+      "title": "BLACKHOLE",
+      "clue": "Ganjikaewatdeon bulkkocheul ireukyeo",
+      "answer": "Wonhan modeun geol nawa euljoryeobwa",
+      "options": [
+        "Urin ttaro iyureul mutji anko",
+        "Kagami no mae de change all night",
+        "Wonhan modeun geol nawa euljoryeobwa",
+        "Dareun siseondeureun mwo geuri"
+      ]
+    },
+    {
+      "id": "bang-bang-11",
+      "youtube_id": "9qkpcLK422o",
+      "title": "BANG BANG",
+      "clue": "Dadeul chatgi wihaeseo andal na",
+      "answer": "Yeongicheoreom disappear, catch me if you can, baby",
+      "options": [
+        "Rebel, rebel, rebel, rebеl like",
+        "Dareun siseondeureun mwo geuri",
+        "Nun gamgo neukkyeobwa",
+        "Yeongicheoreom disappear, catch me if you can, baby"
+      ]
+    },
+    {
+      "id": "hush-01",
+      "youtube_id": "ZV69O5E4eTo",
+      "title": "Hush",
+      "clue": "Sumsorireul listen",
+      "answer": "Simjangeul matdaeeo",
+      "options": [
+        "La-la-la-la-la-lucid dream (La-la-la-la-la-lucid dream)",
+        "Dream 'bout you and me (Woo)",
+        "Gijeogi teullimeomneun geot",
+        "Simjangeul matdaeeo"
+      ]
+    },
+    {
+      "id": "love-dive-11",
+      "youtube_id": "Y8JFxS1HlDo",
+      "title": "LOVE DIVE",
+      "clue": "My God, I love it",
+      "answer": "Seororeul bichun bam (Ooh)",
+      "options": [
+        "Geu nuga amuri mwora haedo",
+        "Seororeul bichun bam (Ooh)",
+        "La-la-la-la-la-la",
+        "We are rebels in our heart"
+      ]
+    },
+    {
+      "id": "after-like-11",
+      "youtube_id": "F0B7HDiY-10",
+      "title": "After LIKE",
+      "clue": "Joshimhae du shimjange pin",
+      "answer": "Saeparan i bulkkochi",
+      "options": [
+        "Middle of the night, shut off all the lights",
+        "Saeparan i bulkkochi",
+        "Wow that looks good on me",
+        "Da-da-da, da-da, da-da-da-da-da, that's lethal (So lethal)"
+      ]
+    },
+    {
+      "id": "i-am-11",
+      "youtube_id": "6ZUIwj3FgUY",
+      "title": "I AM",
+      "clue": "Be a writer, jangneuroneun fantasy",
+      "answer": "Naeil naege yeollineun geon big, big stage",
+      "options": [
+        "Subete nugisutetai kurai",
+        "Yeah, I'm still the same me",
+        "I'll be far away",
+        "Naeil naege yeollineun geon big, big stage"
+      ]
+    },
+    {
+      "id": "rebel-heart-11",
+      "youtube_id": "g36q0ZLvygQ",
+      "title": "REBEL HEART",
+      "clue": "We are rebels in our heart, kkeokkiji ana",
+      "answer": "We are rebels in our heart (Rebels in our heart)",
+      "options": [
+        "Joshimhae du shimjange pin",
+        "Dream 'bout you and me (Woo)",
+        "We are rebels in our heart (Rebels in our heart)",
+        "La-la-la-la-la-lucid (Yeah)"
+      ]
+    },
+    {
+      "id": "attitude-11",
+      "youtube_id": "38xYeot-ciM",
+      "title": "ATTITUDE",
+      "clue": "Da-da-da-ra, da-da-da-ra (Ah)",
+      "answer": "Da-da-da-ra, da-da-da-ra (I'm that, like that)",
+      "options": [
+        "Da-da-da-ra, da-da-da-ra (I'm that, like that)",
+        "Meoril sseudadeumeo jumyeo nuneul matchwo",
+        "Subete nugisutetai kurai",
+        "Kkeokkiji ana, nae hateuneun rebel"
+      ]
+    },
+    {
+      "id": "looks-can-kill-01",
+      "youtube_id": "rsNhWkC4neE",
+      "title": "Looks Can Kill",
+      "clue": "Nuneul gamabwa (Oh), neoreul deryeoga",
+      "answer": "You're looking at the perfect illusion",
+      "options": [
+        "Samenai love story (Need you next to me)",
+        "Toxic, my energy",
+        "You're looking at the perfect illusion",
+        "Du beon se beon pigonhage jakku jilmunhaji ma"
+      ]
+    },
+    {
+      "id": "renegade-02",
+      "youtube_id": "Zsxo-9dW_2Y",
+      "title": "Renegade",
+      "clue": "All my accolades, chalkak, selfie-made",
+      "answer": "That girl renegade, break hearts, misbehave",
+      "options": [
+        "Gil makjima breaki eopseunikka",
+        "Seulpeun nuneul hamyeo utdeon ai (yeppeun geu ai)",
+        "Geurae silhaengi eoryeoun geoya",
+        "That girl renegade, break hearts, misbehave"
+      ]
+    },
+    {
+      "id": "lucid-dream-02",
+      "youtube_id": "trlOTS4nKO4",
+      "title": "LUCID DREAM",
+      "clue": "Mahō no yō (Uh-huh)",
+      "answer": "Kimi mo muchū",
+      "options": [
+        "Ooh, ooh",
+        "Saeroun geol boyeojulge",
+        "Kimi mo muchū",
+        "Neoneun geogiga mwonga jom neomchyeo"
+      ]
+    },
+    {
+      "id": "fashion-02",
+      "youtube_id": "S1bfg8s4OV8",
+      "title": "Fashion",
+      "clue": "Aratana jibun no fashion",
+      "answer": "Step one kimeru style",
+      "options": [
+        "Step one kimeru style",
+        "Da teoreonaemyeon doeji jageun meonjideureun",
+        "Naega neol joahal sudo isseo",
+        "Love me, hate me"
+      ]
+    },
+    {
+      "id": "blackhole-02",
+      "youtube_id": "1Lmy7qwmSMc",
+      "title": "BLACKHOLE",
+      "clue": "Keep on running",
+      "answer": "Wiheomeul geomnaeji ma",
+      "options": [
+        "We're playing it",
+        "Aejeongi eorimyeon swipge ilkyeojyeo",
+        "Oh, look at me, look at me",
+        "Wiheomeul geomnaeji ma"
+      ]
+    },
+    {
+      "id": "bang-bang-12",
+      "youtube_id": "9qkpcLK422o",
+      "title": "BANG BANG",
+      "clue": "Ah, yeah, yeah, I be going out with a",
+      "answer": "Bang, bang",
+      "options": [
+        "Gijeogi teullimeomneun geot",
+        "Bang, bang",
+        "Irijeori budichyeodo",
+        "Seororeul bichun bam (Ooh)"
+      ]
+    },
+    {
+      "id": "hush-02",
+      "youtube_id": "ZV69O5E4eTo",
+      "title": "Hush",
+      "clue": "Seulpeun nuneul hamyeo utdeon ai (yeppeun geu ai)",
+      "answer": "Ipsureul saljjak mun chae tteolgo inna",
+      "options": [
+        "Nan neol tuyeonghae",
+        "Eodieseodo nae mameul jikigi",
+        "Ipsureul saljjak mun chae tteolgo inna",
+        "Love dive"
+      ]
+    },
+    {
+      "id": "love-dive-12",
+      "youtube_id": "Y8JFxS1HlDo",
+      "title": "LOVE DIVE",
+      "clue": "Ooh-ooh, ooh-ooh",
+      "answer": "La-la-la-la-la-la",
+      "options": [
+        "I don't give a swit, what you say?",
+        "La-la-la-la-la-la",
+        "Urin ttaro iyureul mutji anko",
+        "Kkeokkiji ana, nae hateuneun rebel"
+      ]
+    },
+    {
+      "id": "after-like-12",
+      "youtube_id": "F0B7HDiY-10",
+      "title": "After LIKE",
+      "clue": "Saeparan i bulkkochi",
+      "answer": "Jeo taeyangboda tteugeoul teni",
+      "options": [
+        "Terasu kono Runwayo aruki dasou (Aruki dasou)",
+        "Adeukaejyeo wa",
+        "I maeummaneuro",
+        "Jeo taeyangboda tteugeoul teni"
+      ]
     }
   ],
   "leaderboard": [
@@ -842,6 +1102,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "IVE NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the IVE NFC Music Box.",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "prize": "NFC Music Box IVE",
+      "prize_image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],

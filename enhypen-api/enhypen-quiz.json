@@ -546,6 +546,266 @@
         "Jeonhyeo dareun gonggan neomeo seoro maju bwa on geot gata",
         "Adeuki meonameon goseseo (yeah ye)"
       ]
+    },
+    {
+      "id": "two-fools-02",
+      "youtube_id": "IRzjTyvWK4E",
+      "title": "Two Fools",
+      "clue": "It's 24/7 heaven, wanjeonhan uringeol",
+      "answer": "Idaero yeongwone meomullae",
+      "options": [
+        "I told myself that I'd hold on",
+        "Tuk kkeuneojineun iseongiran kkeun",
+        "Nal gadwodun geu byeoge gatyeo",
+        "Idaero yeongwone meomullae"
+      ]
+    },
+    {
+      "id": "stuck-02",
+      "youtube_id": "kXSXPB6plrs",
+      "title": "Stuck",
+      "clue": "I see the tears in your eyes",
+      "answer": "Neoreul yeogikkaji kkeulgo wa",
+      "options": [
+        "Neoreul yeogikkaji kkeulgo wa",
+        "Ah, ah witaeroun ginjanggami joa",
+        "Deo taolla, michyeoga nan",
+        "Neoui jungnyeoge kkeullyeoga"
+      ]
+    },
+    {
+      "id": "bloody-paradise-02",
+      "youtube_id": "MT-4Bk1Lw8g",
+      "title": "Bloody Paradise",
+      "clue": "Come touch me, party-arty",
+      "answer": "In our bloody paradise",
+      "options": [
+        "Fuan nante kagebōshi (hōshi)",
+        "Love's too hot and we can't control it",
+        "Jilmune supsogeul hemaedeon na",
+        "In our bloody paradise"
+      ]
+    },
+    {
+      "id": "bad-for-you-02",
+      "youtube_id": "TZfO7dXYjVU",
+      "title": "Bad For You",
+      "clue": "Oh, I can't help it ([?])",
+      "answer": "You're the only girl (You're the only girl)",
+      "options": [
+        "You're the only girl (You're the only girl)",
+        "Closest to the heaven, ije nae mameun",
+        "I won't give up",
+        "Only echoes of you"
+      ]
+    },
+    {
+      "id": "we-ll-be-fine-02",
+      "youtube_id": "n2bzA-ksXZI",
+      "title": "We'll Be Fine",
+      "clue": "Waninatte hirogatte",
+      "answer": "Kyō yori mo sukoshi saki e",
+      "options": [
+        "Just stop, don't tell me what to do",
+        "Kyō yori mo sukoshi saki e",
+        "Turning up the party, now",
+        "Yeogiseo jjuk neoman bogo itjana"
+      ]
+    },
+    {
+      "id": "ride-or-die-02",
+      "youtube_id": "CsGENgLpyaw",
+      "title": "Ride or Die",
+      "clue": "God damn, kkeuchi eomneun teuraek but you have to believe me",
+      "answer": "Oh, ijebuteoga set it off, yeah",
+      "options": [
+        "Mixed up nal naebeoryeo dwo",
+        "Baby girl, hwaksine chan nunbit",
+        "Oh, ijebuteoga set it off, yeah",
+        "Jiltusimi nal taeune"
+      ]
+    },
+    {
+      "id": "stealer-02",
+      "youtube_id": "Mds7WAYiAck",
+      "title": "Stealer",
+      "clue": "Oh you could just call me now",
+      "answer": "S-T-E-A-L-E-R",
+      "options": [
+        "Gamanhi isseodo naege jilmuni ieojyeo machi",
+        "S-T-E-A-L-E-R",
+        "Dasi nae simjangi Daze, daze, daze",
+        "Kkumkkwowatjana jeo wi haneureul meotjige naneun hero"
+      ]
+    },
+    {
+      "id": "no-way-back-feat-so-yoon-02",
+      "youtube_id": "3s3BVG798aU",
+      "title": "No Way Back (Feat. So!YoON!)",
+      "clue": "Dorikil su eopge jiwonaen baljachwi",
+      "answer": "Deoneun heundeullil miryeondo eopsi",
+      "options": [
+        "Salgil wonhae, aeksyeon yeonghwacheoreom",
+        "Deoneun heundeullil miryeondo eopsi",
+        "Everyday's like a party, jiruhan chunggoneun dwiro",
+        "We're goin' M.I.A"
+      ]
+    },
+    {
+      "id": "knife-02",
+      "youtube_id": "R6e4tBWxIxE",
+      "title": "Knife",
+      "clue": "What's behind your back?",
+      "answer": "It's a, it's a knife",
+      "options": [
+        "Ajjilhan du-ru-ru-ru-ru-ru-ru",
+        "It's a, it's a knife",
+        "Tell me what's wrong",
+        "Gaekseok wiui moduga"
+      ]
+    },
+    {
+      "id": "big-girls-don-t-cry-02",
+      "youtube_id": "01R62JW9X6Y",
+      "title": "Big Girls Don't Cry",
+      "clue": "Big girls don't cry gwaenchana",
+      "answer": "Big dog don't bite",
+      "options": [
+        "They be looking for blaming, so I lost my mind",
+        "Unmyeongeul tagonan juingong",
+        "Nae balmoge dallabunneun gieokdeureul kkeuneonae",
+        "Big dog don't bite"
+      ]
+    },
+    {
+      "id": "shine-on-me-02",
+      "youtube_id": "HmAtJr0Mhh4",
+      "title": "Shine On Me",
+      "clue": "Boku o terasu",
+      "answer": "Kimi to mitai mirai forever",
+      "options": [
+        "Doego sipeo",
+        "Keep it rolling now we run it",
+        "Kimi to mitai mirai forever",
+        "Nae hayan songgonni"
+      ]
+    },
+    {
+      "id": "echoes-02",
+      "youtube_id": "L_Ll_NzHMFw",
+      "title": "Echoes",
+      "clue": "I don't know how to let go",
+      "answer": "Yumemitaina all night, all night long",
+      "options": [
+        "Naege ama eoullineun gyeolmal",
+        "Nugunga geueo noeun border line neomeo",
+        "Yumemitaina all night, all night long",
+        "Kkeuneul noaga, oh"
+      ]
+    },
+    {
+      "id": "demons-02",
+      "youtube_id": "DiPTtayLBdc",
+      "title": "Demons",
+      "clue": "It's woven in my soul",
+      "answer": "I need to let you go",
+      "options": [
+        "I need to let you go",
+        "Neol ango sipeo",
+        "And the masquerade",
+        "Pureo naui leash, gamyeon ttawin beoseo"
+      ]
+    },
+    {
+      "id": "too-close-02",
+      "youtube_id": "zIDx6GBuoCc",
+      "title": "Too Close",
+      "clue": "Three-six-five, I need you, ayy",
+      "answer": "Pretty smile, cheonjinhan neoui nunbit (Ah, ooh)",
+      "options": [
+        "Jeo segyeneun ttam heunggeonhaejil thrill up",
+        "Pretty smile, cheonjinhan neoui nunbit (Ah, ooh)",
+        "Areumdapgo hwangholhae",
+        "Swit, it's your moment"
+      ]
+    },
+    {
+      "id": "outside-02",
+      "youtube_id": "cX0SEuQP_JY",
+      "title": "Outside",
+      "clue": "Chuakan yongmang neol deryeogaji",
+      "answer": "Nae iseongui gyeonggyeseon neomeokkaji (Skrrt)",
+      "options": [
+        "Don't give up, dawn 'til night",
+        "Imi neoro jeonghaejyeo inneun Answer",
+        "Bulbuteun desire in me (You should take this fire with me)",
+        "Nae iseongui gyeonggyeseon neomeokkaji (Skrrt)"
+      ]
+    },
+    {
+      "id": "helium-02",
+      "youtube_id": "DgbNXt5Er2w",
+      "title": "Helium",
+      "clue": "Kkeutdo eopsi chisonneun nae ondo",
+      "answer": "Daechaek eomneun sokdo incredible",
+      "options": [
+        "All this tension, baby, let your body loose (Let your body loose, yeah)",
+        "Loose",
+        "Daechaek eomneun sokdo incredible",
+        "Neoreul humchyeo When the night's on"
+      ]
+    },
+    {
+      "id": "flashover-02",
+      "youtube_id": "S5Eesy9hGLM",
+      "title": "Flashover",
+      "clue": "You should take this fire with me",
+      "answer": "Teojil deuthan energy (Fire with—)",
+      "options": [
+        "Teojil deuthan energy (Fire with—)",
+        "Yeah, all I need is your poison",
+        "Daeche nuga nareul jeonguihae",
+        "Tteugeopge, watch me take off and fly (You wanna?)"
+      ]
+    },
+    {
+      "id": "bad-desire-with-or-without-you-02",
+      "youtube_id": "a2Zqdo9RbNs",
+      "title": "Bad Desire (With or Without You)",
+      "clue": "With or without you",
+      "answer": "Nareul taeuneun i beautiful fire",
+      "options": [
+        "Nal wihan paradox (Ooh)",
+        "Nareul taeuneun i beautiful fire",
+        "All anim nothing jilleobwa",
+        "Nae ujureul tongjehaetji"
+      ]
+    },
+    {
+      "id": "loose-02",
+      "youtube_id": "dkpgxb58-jM",
+      "title": "Loose",
+      "clue": "I've been waiting to get next to you",
+      "answer": "I can tell how bad you want it too",
+      "options": [
+        "Nae segyero neoreul deryeogaji",
+        "Ijen sorichyeo sorichyeo oechyeo",
+        "Jeonguihal su eopji neoraneun Miracle",
+        "I can tell how bad you want it too"
+      ]
+    },
+    {
+      "id": "royalty-02",
+      "youtube_id": "pCDN5FLQ0bw",
+      "title": "Royalty",
+      "clue": "Wanggwan ape There's no yes or no",
+      "answer": "Baby, you're so preciou-ciou-ciou-cious",
+      "options": [
+        "Baby, you're so preciou-ciou-ciou-cious",
+        "Geugoseun neoui jageun castleya",
+        "Neoege bachilge",
+        "Te o kakage the sky is bright (Woo)"
+      ]
     }
   ],
   "leaderboard": [
@@ -603,6 +863,23 @@
       "rules": [
         "The highest best score during the event period will be the winner",
         "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "ENHYPEN NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the ENHYPEN NFC Music Box.",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "prize": "NFC Music Box ENHYPEN",
+      "prize_image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
         "Min score 500 to qualify",
         "One winner per device"
       ],
