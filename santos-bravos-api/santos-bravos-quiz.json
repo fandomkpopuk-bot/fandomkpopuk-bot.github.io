@@ -914,6 +914,11 @@
   ],
   "leaderboard": [
     {
+      "name": "Emilia Amigo",
+      "country": "Chile",
+      "score": 11100
+    },
+    {
       "name": "Alejandra",
       "country": "Ecuador",
       "score": 5850
@@ -947,11 +952,6 @@
       "name": "DUALITA",
       "country": "Colombia",
       "score": 3975
-    },
-    {
-      "name": "Mairen",
-      "country": "Mexico",
-      "score": 3850
     }
   ],
   "event_list": [
