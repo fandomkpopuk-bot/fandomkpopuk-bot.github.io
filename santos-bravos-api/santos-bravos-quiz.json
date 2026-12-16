@@ -914,6 +914,16 @@
   ],
   "leaderboard": [
     {
+      "name": "Migdanyelis",
+      "country": "Brazil",
+      "score": 28100
+    },
+    {
+      "name": "Yarubis Dual",
+      "country": "Brazil",
+      "score": 11700
+    },
+    {
       "name": "Emilia Amigo",
       "country": "Chile",
       "score": 11100
@@ -929,6 +939,11 @@
       "score": 5850
     },
     {
+      "name": "Sarita",
+      "country": "Colombia",
+      "score": 5625
+    },
+    {
       "name": "Zoé Xiomara",
       "country": "Mexico",
       "score": 5050
@@ -937,21 +952,6 @@
       "name": "Kimdual",
       "country": "Mexico",
       "score": 5025
-    },
-    {
-      "name": "Sofia",
-      "country": "Venezuela",
-      "score": 4975
-    },
-    {
-      "name": "Shad23",
-      "country": "El Salvador",
-      "score": 3975
-    },
-    {
-      "name": "DUALITA",
-      "country": "Colombia",
-      "score": 3975
     }
   ],
   "event_list": [
