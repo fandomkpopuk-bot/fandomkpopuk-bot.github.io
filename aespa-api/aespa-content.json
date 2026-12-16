@@ -118,7 +118,7 @@
     }
   ],
   "config": {
-    "isAdsEnabled": false,
+    "isAdsEnabled": true,
     "maxPlayCount": 3,
     "maxViewImageCount": 4,
     "maxDownloadCount": 5,
@@ -134,13 +134,13 @@
     "isNewsEnabled": false,
     "isMembersEnabled": true,
     "adBannerInterval": 8,
-    "isMinigameEnabled": false,
+    "isMinigameEnabled": true,
     "isGalleryEnabled": false,
     "androidUpdateType": "immediate",
     "isNewGalleryEnabled": true,
     "adsType": "reward",
-    "isVideoCallEnabled": false,
-    "isChatEnabled": false
+    "isVideoCallEnabled": true,
+    "isChatEnabled": true
   },
   "announcement": {
     "id": "nfc-music-box-trivia-2027",
