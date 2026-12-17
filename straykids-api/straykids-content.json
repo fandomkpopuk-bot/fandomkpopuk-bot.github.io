@@ -291,29 +291,29 @@
     "isChatEnabled": true
   },
   "announcement": {
-    "id": "nfc-music-box-trivia-2027",
-    "badge": "🎮 NEW EVENT",
-    "title": "Stray Kids NFC Music Box Trivia is Here!",
-    "description": "The NFC Music Box event runs January 1 - January 31, 2027! You can already study the quiz right now, so you're ready to climb the leaderboard when it starts. The #1 rank wins the Stray Kids NFC Music Box.",
-    "image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_4908_4efdf609-126d-4ec0-bd9f-2c09abb84336.jpg?v=1790654210&width=3840",
+    "id": "straykids-skz-replay-2026-pt2",
+    "badge": "🎵 NEW RELEASE",
+    "title": "Stray Kids - SKZ-REPLAY 2026 Pt.2 is Out Now!",
+    "description": "Good news! Stray Kids’ new album, “SKZ-REPLAY 2026 Pt.2”, has just been released. Open your Library to listen to it and enjoy the lyrics!",
+    "image": "https://i.ytimg.com/vi/ZPdfIhRbG04/maxresdefault.jpg",
     "rewards": [
       {
+        "icon": "star",
+        "text": "Listen to SKZ-REPLAY 2026 Pt.2"
+      },
+      {
         "icon": "trophy",
-        "text": "NFC Music Box for the #1 rank"
+        "text": "Explore the new album"
       },
       {
         "icon": "timer",
-        "text": "Event period: January 1 - 31, 2027"
-      },
-      {
-        "icon": "star",
-        "text": "Study the quiz now"
+        "text": "Out now in Library"
       }
     ],
     "cta": {
-      "label": "Play Trivia Now",
+      "label": "Open Library",
       "action": "open_page",
-      "page": "Trivia"
+      "page": "Library"
     }
   },
   "gallery": [
