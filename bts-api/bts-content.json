@@ -159,10 +159,10 @@
   },
   "config": {
     "isAdsEnabled": true,
-    "maxPlayCount": 3,
+    "maxPlayCount": 4,
     "maxViewImageCount": 4,
     "maxDownloadCount": 5,
-    "maxSendChatCount": 2,
+    "maxSendChatCount": 3,
     "maxProxyLimit": 50,
     "extraDownloadSlotPerAd": 1,
     "freeAdsSessionDurationHours": 8,
