@@ -146,29 +146,15 @@
     "verifiedText": "Verified Artist"
   },
   "announcement": {
-    "id": "nfc-music-box-trivia-2027",
-    "badge": "🎮 NEW EVENT",
-    "title": "BTS NFC Music Box Trivia is Here!",
-    "description": "The NFC Music Box event runs January 1 - January 31, 2027! You can already study the quiz right now, so you're ready to climb the leaderboard when it starts. The #1 rank wins the BTS NFC Music Box.",
-    "image": "https://www.pommebyjaisy.com/cdn/shop/files/IMG_0496.jpg?v=1795383479&width=3840",
-    "rewards": [
-      {
-        "icon": "trophy",
-        "text": "NFC Music Box for the #1 rank"
-      },
-      {
-        "icon": "timer",
-        "text": "Event period: January 1 - 31, 2027"
-      },
-      {
-        "icon": "star",
-        "text": "Study the quiz now"
-      }
-    ],
+    "id": "jisso-sun-showers-release",
+    "badge": "🎵 NEW RELEASE",
+    "title": "Jisso - SUN SHOWERS",
+    "description": "Jisso's latest song SUN SHOWERS is out now! Stream it, then open your Library to keep the music going.",
+    "image": "https://i.ytimg.com/vi/REUpBcmDbTE/maxresdefault.jpg",
     "cta": {
-      "label": "Play Trivia Now",
+      "label": "Open Library",
       "action": "open_page",
-      "page": "Trivia"
+      "page": "Library"
     }
   },
   "config": {
