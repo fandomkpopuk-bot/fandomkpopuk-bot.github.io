@@ -809,6 +809,11 @@
       "score": 14100
     },
     {
+      "name": "Umairah",
+      "country": "Malaysia",
+      "score": 8125
+    },
+    {
       "name": "Hope Masaire",
       "country": "Zimbabwe",
       "score": 5400
@@ -817,11 +822,6 @@
       "name": "Diana",
       "country": "Germany",
       "score": 5250
-    },
-    {
-      "name": "Bruno",
-      "country": "Indoneaia",
-      "score": 4125
     }
   ],
   "event_list": [
