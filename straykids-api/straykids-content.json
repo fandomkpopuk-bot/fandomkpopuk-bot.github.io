@@ -266,7 +266,7 @@
     }
   ],
   "config": {
-    "isAdsEnabled": true,
+    "isAdsEnabled": false,
     "maxPlayCount": 3,
     "maxViewImageCount": 4,
     "maxDownloadCount": 5,
@@ -288,7 +288,7 @@
     "isNewGalleryEnabled": false,
     "adsType": "reward",
     "isVideoCallEnabled": false,
-    "isChatEnabled": true
+    "isChatEnabled": false
   },
   "announcement": {
     "id": "straykids-skz-replay-2026-pt2",
