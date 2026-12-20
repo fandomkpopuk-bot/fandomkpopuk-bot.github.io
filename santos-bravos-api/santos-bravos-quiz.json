@@ -929,6 +929,11 @@
       "score": 11100
     },
     {
+      "name": "Sofia",
+      "country": "Chile",
+      "score": 7150
+    },
+    {
       "name": "Alejandra",
       "country": "Ecuador",
       "score": 5850
@@ -947,11 +952,6 @@
       "name": "Zoé Xiomara",
       "country": "Mexico",
       "score": 5050
-    },
-    {
-      "name": "Kimdual",
-      "country": "Mexico",
-      "score": 5025
     }
   ],
   "event_list": [
