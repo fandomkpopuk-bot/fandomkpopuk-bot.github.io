@@ -1,0 +1,240 @@
+{
+  "band_detail": {
+    "logoLine1": "LNG",
+    "logoLine2": "SHOT",
+    "agencyLabel": "MORE VISION",
+    "verifiedText": "Verified Artist",
+    "name": "LNGSHOT (롱샷)",
+    "tagline": "4 MEMBERS • SHOT CALLERS • SHOTTIE",
+    "bio": "4-member South Korean boy group under MORE VISION: Ohyul, Ryul, Woojin and Louis. Also stylized as LONG SHOT, the name represents the underdog idea of taking a chance and succeeding as a long shot. They released the pre-debut mixtape 4SHOBOIZ MIXTAPE on Nov 5, 2025, the pre-debut single \"Saucin'\" on Dec 22, 2025, and officially debuted on Jan 13, 2026 with the EP SHOT CALLERS. Fandom SHOTTIE (샷티). Official greeting: \"It's LNGSHOT 4SHO! Hello, we are LNGSHOT!\"",
+    "infoChips": [
+      {
+        "label": "Debut:",
+        "value": "Jan 13, 2026"
+      },
+      {
+        "label": "Fandom:",
+        "value": "SHOTTIE",
+        "highlight": "rose"
+      },
+      {
+        "label": "Agency:",
+        "value": "MORE VISION"
+      },
+      {
+        "label": "",
+        "value": "SHOT CALLERS Era",
+        "highlight": "amber"
+      }
+    ],
+    "membersTitle": "Members (4)",
+    "membersHint": "Scroll for roles & profiles",
+    "members": [
+      {
+        "name": "Ohyul",
+        "stageName": "Ohyul (오율)",
+        "birthName": "Kwon Oh Yul (권오율)",
+        "initials": "OH",
+        "role": "Leader • Lead Vocalist",
+        "position": "Leader, Lead Vocalist",
+        "unit": "VOCAL LINE",
+        "featured": true,
+        "tags": "ohyul",
+        "birthDate": "Jan 21, 2006",
+        "birthPlace": "Gimpo, Gyeonggi Province, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Aquarius",
+        "chineseZodiac": "Rooster",
+        "height": "182 cm (5'11\")",
+        "bloodType": "O",
+        "mbti": "ISTP",
+        "representativeEmoji": "🐈‍⬛",
+        "archetype": "the calm center that keeps the team steady",
+        "hobbies": [
+          "Running 5 km",
+          "Playing guitar",
+          "Spicy food & jokbal"
+        ],
+        "facts": [
+          "Born in Gimpo, Gyeonggi Province, South Korea.",
+          "Has an older sister born in 2002.",
+          "Former KOZ Entertainment trainee; previously auditioned for JYP and YG.",
+          "Trained for 5 years before debut.",
+          "Credited as a co-writer of Jay Park's \"Remedy\" alongside Louis.",
+          "His charm point is his calm personality."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2024/11/Ohyul-scaled.jpg"
+      },
+      {
+        "name": "Ryul",
+        "stageName": "Ryul (률)",
+        "birthName": "Kim Ryul (김률)",
+        "initials": "RY",
+        "role": "Main Rapper",
+        "position": "Main Rapper",
+        "unit": "RAP LINE",
+        "tags": "ryul",
+        "birthDate": "Sep 18, 2006",
+        "birthPlace": "Buk-gu, Busan, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Virgo",
+        "chineseZodiac": "Dog",
+        "height": "180 cm (5'11\")",
+        "bloodType": "AB",
+        "mbti": "ESTJ",
+        "representativeEmoji": "🌰",
+        "archetype": "the playful mood maker with a strong sense of responsibility",
+        "hobbies": [
+          "Drinking water",
+          "Hanging out with his dog Coco",
+          "Eating pineapple"
+        ],
+        "facts": [
+          "Born in Buk-gu, Busan, South Korea.",
+          "Only child; his nickname is Baby Hippo.",
+          "Graduated from Hanlim Multi Art School.",
+          "Contestant on the survival show RAP:PUBLIC in 2024.",
+          "Trained for 3 years.",
+          "His charm point is his strong sense of responsibility."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2024/11/Ryul-2-scaled.jpg"
+      },
+      {
+        "name": "Woojin",
+        "stageName": "Woojin (우진)",
+        "birthName": "Jung Woo Jin (정우진)",
+        "initials": "WJ",
+        "role": "Main Dancer • Composer",
+        "position": "Main Dancer, Composer",
+        "unit": "DANCE LINE",
+        "tags": "woojin",
+        "birthDate": "Mar 8, 2008",
+        "birthPlace": "Seoul, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Pisces",
+        "chineseZodiac": "Rat",
+        "height": "177 cm (5'9.7\")",
+        "bloodType": "A",
+        "mbti": "ISTP",
+        "representativeEmoji": "🐕",
+        "archetype": "the creative spark of the team",
+        "hobbies": [
+          "Searching for new music",
+          "Dancing",
+          "Playing with cats Bank and Cloud"
+        ],
+        "facts": [
+          "Born in Seoul, South Korea.",
+          "Has a younger brother born in 2010 and a younger sister born in 2012.",
+          "Appeared in Jay Park's \"Gimme A Minute\" music video.",
+          "Trained for 6 years.",
+          "Attends Hanlim Arts High School, majoring in Practical Dance.",
+          "Former BigHit trainee; his nickname is Jin-E."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2024/11/Woojin-scaled.jpg"
+      },
+      {
+        "name": "Louis",
+        "stageName": "Louis (루이)",
+        "birthName": "Louis Elliot Jiho Jourdain (임지호)",
+        "initials": "LO",
+        "role": "Main Vocalist • Maknae",
+        "position": "Main Vocalist, Maknae",
+        "unit": "VOCAL LINE",
+        "tags": "louis",
+        "birthDate": "May 1, 2010",
+        "birthPlace": "South Korea",
+        "nationality": "Korean-French",
+        "zodiacSign": "Taurus",
+        "chineseZodiac": "Tiger",
+        "height": "187 cm (6'2\")",
+        "bloodType": "B",
+        "mbti": "INFJ",
+        "representativeEmoji": "🐘",
+        "archetype": "the soft, warm voice and giant baby maknae",
+        "hobbies": [
+          "Composing and arranging music",
+          "Listening to music",
+          "Playing with his cat Hunter"
+        ],
+        "facts": [
+          "Born in South Korea; his mom is Korean and his dad is French.",
+          "Only child; nickname Big Elephant Giant Baby.",
+          "Studied for 8 years at the Lycée Français de Seoul.",
+          "Credited as a co-writer of Jay Park's \"Remedy\" alongside Ohyul.",
+          "The tallest member.",
+          "Trained for 2 years; speaks Korean, French, English and some Spanish."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2024/11/LOUIS1-scaled.jpg"
+      }
+    ]
+  },
+  "news_list": [
+    {
+      "id": "lngshot-shot-callers-debut",
+      "category": "DEBUT",
+      "cardBadge": "NEW RELEASE",
+      "date": "Jan 13, 2026",
+      "monthLabel": "JAN 2026",
+      "source": "MORE VISION / LNGSHOT Official",
+      "title": "LNGSHOT Debut With SHOT CALLERS!",
+      "excerpt": "MORE VISION's 4-member boy group officially arrives with their debut EP and \"Moonwalkin'\" title track.",
+      "quote": "It's LNGSHOT 4SHO! Hello, we are LNGSHOT!",
+      "image": "https://i.ytimg.com/vi/HJgdT15UT4k/maxresdefault.jpg",
+      "body": [
+        "LNGSHOT officially debuted on Jan 13, 2026 with the EP SHOT CALLERS under MORE VISION.",
+        "The debut follows their pre-debut mixtape 4SHOBOIZ MIXTAPE (Nov 5, 2025) and the pre-release single \"Saucin'\" (Dec 22, 2025).",
+        "The group consists of Ohyul, Ryul, Woojin and Louis, with SHOTTIE as their official fandom name.",
+        "SHOT CALLERS includes \"Backseat\", \"Saucin'\", \"Moonwalkin'\", \"FaceTime\" and \"Never Let Go\"."
+      ]
+    }
+  ],
+  "config": {
+    "isAdsEnabled": true,
+    "maxPlayCount": 3,
+    "maxViewImageCount": 4,
+    "maxDownloadCount": 5,
+    "maxSendChatCount": 3,
+    "maxProxyLimit": 100,
+    "extraDownloadSlotPerAd": 1,
+    "freeAdsSessionDurationHours": 8,
+    "freeAdsSessionVideosRequired": 6,
+    "isDownloadEnabled": true,
+    "isLyricsEnabled": true,
+    "isSongRequestEnabled": true,
+    "isOtherAppsEnabled": true,
+    "isNewsEnabled": true,
+    "isMembersEnabled": true,
+    "adBannerInterval": 8,
+    "isMinigameEnabled": true,
+    "isGalleryEnabled": false,
+    "androidUpdateType": "immediate",
+    "isNewGalleryEnabled": false,
+    "adsType": "reward",
+    "isVideoCallEnabled": true,
+    "isChatEnabled": true
+  },
+  "announcement": {
+    "id": "lngshot-shot-callers-release",
+    "badge": "🎵 NEW RELEASE",
+    "title": "LNGSHOT - Moonwalkin'",
+    "description": "LNGSHOT's debut EP SHOT CALLERS is out now! Open your Library to keep the music going.",
+    "image": "https://i.ytimg.com/vi/HJgdT15UT4k/maxresdefault.jpg",
+    "rewards": [
+      {
+        "icon": "star",
+        "text": "Debut EP: SHOT CALLERS"
+      },
+      {
+        "icon": "music",
+        "text": "Title track: Moonwalkin'"
+      }
+    ],
+    "cta": {
+      "label": "Open Library",
+      "action": "open_page",
+      "page": "Library"
+    }
+  },
+  "gallery": []
+}

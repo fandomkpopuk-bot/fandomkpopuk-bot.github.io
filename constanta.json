@@ -80,6 +80,11 @@
         "page_redirect": "santos-bravos-stan"
     },
     {
+        "app_name": "lngshot",
+        "api_dir": "lngshot-api",
+        "page_redirect": "lngshot-stan"
+    },
+    {
         "app_name": "Other",
         "api_dir": "global-api",
         "page_redirect": "other-stan"
