@@ -216,7 +216,8 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": true
+    "isChatEnabled": true,
+    "isTrackingPasportCard": true
   },
   "announcement": {
     "id": "the-fans-lngshot-app-release",

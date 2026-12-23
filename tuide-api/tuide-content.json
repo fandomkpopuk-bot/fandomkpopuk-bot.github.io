@@ -261,7 +261,8 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": true
+    "isChatEnabled": true,
+    "isTrackingPasportCard": true
   },
   "gallery": [
     {

@@ -172,7 +172,8 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": true
+    "isChatEnabled": true,
+    "isTrackingPasportCard": true
   },
   "announcement": {
     "id": "jisso-sun-showers-release",
