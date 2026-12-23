@@ -291,29 +291,15 @@
     "isChatEnabled": true
   },
   "announcement": {
-    "id": "straykids-skz-replay-2026-pt2",
-    "badge": "🎵 NEW RELEASE",
-    "title": "Stray Kids - SKZ-REPLAY 2026 Pt.2 is Out Now!",
-    "description": "Good news! Stray Kids’ new album, “SKZ-REPLAY 2026 Pt.2”, has just been released. Open your Library to listen to it and enjoy the lyrics!",
-    "image": "https://i.ytimg.com/vi/ZPdfIhRbG04/maxresdefault.jpg",
-    "rewards": [
-      {
-        "icon": "star",
-        "text": "Listen to SKZ-REPLAY 2026 Pt.2"
-      },
-      {
-        "icon": "trophy",
-        "text": "Explore the new album"
-      },
-      {
-        "icon": "timer",
-        "text": "Out now in Library"
-      }
-    ],
+    "id": "the-fans-lngshot-app-release",
+    "badge": "🚀 NEW APP RELEASE",
+    "title": "The Fans : LNGSHOT",
+    "description": "The Fans : LNGSHOT is now available on Google Play! Download now to explore LNGSHOT songs, lyrics, member profiles, news, and trivia.",
+    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphaYSFeXMLzfCafpLl_06hjqq_9tYdemC70iRzL_1XjBasqjCZpQ_NbU5Zs8EC7FxH25Ru2hx208FcmcBrg22lPdvCBW8Qs=w240-h480-rw",
     "cta": {
-      "label": "Open Library",
-      "action": "open_page",
-      "page": "Library"
+      "label": "Download Now",
+      "action": "open_url",
+      "url": "https://play.google.com/store/apps/details?id=com.ive.uk"
     }
   },
   "gallery": [

@@ -159,15 +159,15 @@
     "isChatEnabled": true
   },
   "announcement": {
-    "id": "jisso-sun-showers-release",
-    "badge": "🎵 NEW RELEASE",
-    "title": "Jisso - SUN SHOWERS",
-    "description": "Jisso's latest song SUN SHOWERS is out now! Stream it, then open your Library to keep the music going.",
-    "image": "https://i.ytimg.com/vi/REUpBcmDbTE/maxresdefault.jpg",
+    "id": "the-fans-lngshot-app-release",
+    "badge": "🚀 NEW APP RELEASE",
+    "title": "The Fans : LNGSHOT",
+    "description": "The Fans : LNGSHOT is now available on Google Play! Download now to explore LNGSHOT songs, lyrics, member profiles, news, and trivia.",
+    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphaYSFeXMLzfCafpLl_06hjqq_9tYdemC70iRzL_1XjBasqjCZpQ_NbU5Zs8EC7FxH25Ru2hx208FcmcBrg22lPdvCBW8Qs=w240-h480-rw",
     "cta": {
-      "label": "Open Library",
-      "action": "open_page",
-      "page": "Library"
+      "label": "Download Now",
+      "action": "open_url",
+      "url": "https://play.google.com/store/apps/details?id=com.ive.uk"
     }
   },
   "gallery": [

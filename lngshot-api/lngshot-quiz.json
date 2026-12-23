@@ -1042,7 +1042,48 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "ShottieOne",
+      "country": "South Korea",
+      "score": 124500
+    },
+    {
+      "name": "Nadia",
+      "country": "Indonesia",
+      "score": 78250
+    },
+    {
+      "name": "Lucas",
+      "country": "France",
+      "score": 41600
+    },
+    {
+      "name": "Hana",
+      "country": "Japan",
+      "score": 19850
+    },
+    {
+      "name": "Mateo",
+      "country": "Brazil",
+      "score": 12400
+    },
+    {
+      "name": "Chloe",
+      "country": "United States",
+      "score": 8750
+    },
+    {
+      "name": "Mina",
+      "country": "Philippines",
+      "score": 5925
+    },
+    {
+      "name": "Arif",
+      "country": "Malaysia",
+      "score": 3450
+    }
+  ],
   "event_list": [
     {
       "id": "ev-lngshot-photocard-2026",
