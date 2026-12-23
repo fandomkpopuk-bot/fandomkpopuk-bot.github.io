@@ -169,26 +169,7 @@
       }
     ]
   },
-  "news_list": [
-    {
-      "id": "lngshot-shot-callers-debut",
-      "category": "DEBUT",
-      "cardBadge": "NEW RELEASE",
-      "date": "Jan 13, 2026",
-      "monthLabel": "JAN 2026",
-      "source": "MORE VISION / LNGSHOT Official",
-      "title": "LNGSHOT Debut With SHOT CALLERS!",
-      "excerpt": "MORE VISION's 4-member boy group officially arrives with their debut EP and \"Moonwalkin'\" title track.",
-      "quote": "It's LNGSHOT 4SHO! Hello, we are LNGSHOT!",
-      "image": "https://i.ytimg.com/vi/HJgdT15UT4k/maxresdefault.jpg",
-      "body": [
-        "LNGSHOT officially debuted on Jan 13, 2026 with the EP SHOT CALLERS under MORE VISION.",
-        "The debut follows their pre-debut mixtape 4SHOBOIZ MIXTAPE (Nov 5, 2025) and the pre-release single \"Saucin'\" (Dec 22, 2025).",
-        "The group consists of Ohyul, Ryul, Woojin and Louis, with SHOTTIE as their official fandom name.",
-        "SHOT CALLERS includes \"Backseat\", \"Saucin'\", \"Moonwalkin'\", \"FaceTime\" and \"Never Let Go\"."
-      ]
-    }
-  ],
+  "news_list": [],
   "config": {
     "isAdsEnabled": true,
     "maxPlayCount": 3,

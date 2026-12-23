@@ -1,137 +1,1082 @@
 {
-  "quiz_version": 1,
+  "quiz_version": 2,
   "quiz_list": [
+    {
+      "id": "masterpiece-01",
+      "youtube_id": "AdpDUefWcQ8",
+      "title": "Masterpiece",
+      "clue": "Let me paint you like a masterpiece (Piece)",
+      "answer": "Colors on your heart fall on me (On me)",
+      "options": [
+        "A little bit of this, a little bit of that",
+        "Urin an jjochagaji fame",
+        "Colors on your heart fall on me (On me)",
+        "Neujeumyeon jom eottae neoui dabeul gidaryeo"
+      ]
+    },
+    {
+      "id": "masterpiece-02",
+      "youtube_id": "AdpDUefWcQ8",
+      "title": "Masterpiece",
+      "clue": "Nae nune bichin neon",
+      "answer": "It's so natural",
+      "options": [
+        "MORE VISION in this thang",
+        "Pattak-pattak, saramdeul gwansim jom kkeureo watda gatda",
+        "Baby, tell me, eodideunji?",
+        "It's so natural"
+      ]
+    },
+    {
+      "id": "masterpiece-03",
+      "youtube_id": "AdpDUefWcQ8",
+      "title": "Masterpiece",
+      "clue": "Swi-swi-swish, yeah, yeah",
+      "answer": "Let me paint you like a master—",
+      "options": [
+        "Let me paint you like a master—",
+        "Fly you out, first class, only 'cause you worth that",
+        "Baby, it takes more heart, save us",
+        "No switchin' 'til we D-I-E"
+      ]
+    },
+    {
+      "id": "masterpiece-04",
+      "youtube_id": "AdpDUefWcQ8",
+      "title": "Masterpiece",
+      "clue": "Every shade of you is all I see (All I see)",
+      "answer": "Let me paint you like a masterpiece (Piece)",
+      "options": [
+        "Anin geol ara ije",
+        "2 a.m, where you at? Beep, beep",
+        "Beam me up, baby, come serve it (Serve it)",
+        "Let me paint you like a masterpiece (Piece)"
+      ]
+    },
+    {
+      "id": "bananas-01",
+      "youtube_id": "xWNIrOTJ6VA",
+      "title": "Bananas",
+      "clue": "Baby, I'll be your fan",
+      "answer": "Hold me close like you mean it",
+      "options": [
+        "Moonwalk, moonwalk",
+        "Girl, you got me up and away",
+        "Hold me close like you mean it",
+        "Uriman aneun goseuro right here"
+      ]
+    },
+    {
+      "id": "bananas-02",
+      "youtube_id": "xWNIrOTJ6VA",
+      "title": "Bananas",
+      "clue": "Woah, look at 'em, look at 'em go (Go)",
+      "answer": "Look at them lose control",
+      "options": [
+        "Need, lil' baby, know my name, I'm the real thang",
+        "You're a goddess, babe (Ayy), tteollineun moksori (Ayy)",
+        "Look at them lose control",
+        "Appreciate your design"
+      ]
+    },
+    {
+      "id": "bananas-03",
+      "youtube_id": "xWNIrOTJ6VA",
+      "title": "Bananas",
+      "clue": "Okay, this my shit (That's my—, that's my—)",
+      "answer": "Okay, okay (Come on and touch my body, touch my—)",
+      "options": [
+        "Okay, okay (Come on and touch my body, touch my—)",
+        "Swerve, swerve, neoga malhan daero",
+        "Mood hurricane, hurricane, okay, cool gogae gogae jeochyeo (Hahaha)",
+        "Fly you out, first class, only 'cause you worth that"
+      ]
+    },
+    {
+      "id": "bananas-04",
+      "youtube_id": "xWNIrOTJ6VA",
+      "title": "Bananas",
+      "clue": "Waenyamyeon naega gajigo isseunikka crown",
+      "answer": "Dari kkon jase neodo geoseullijana",
+      "options": [
+        "Dari kkon jase neodo geoseullijana",
+        "Okay, the girls go bananas",
+        "Okay, okay (Come on and touch my body, touch my—)",
+        "Oh, oh, oh, oh, oh"
+      ]
+    },
+    {
+      "id": "wanna-go-01",
+      "youtube_id": "ongNmY8Wsz8",
+      "title": "Wanna Go",
+      "clue": "Quit playin', what you sayin'?",
+      "answer": "Girl, I can take you anywhere you wanna go",
+      "options": [
+        "Girl, I can take you anywhere you wanna go",
+        "Yeolliji ana deo bogopeunde",
+        "So, we gon' keep on fighting fire with fire",
+        "(Ayy, yo, ayy, yo) Yeah, yeah"
+      ]
+    },
+    {
+      "id": "wanna-go-02",
+      "youtube_id": "ongNmY8Wsz8",
+      "title": "Wanna Go",
+      "clue": "No streamin', baby, I show speed",
+      "answer": "Nae maeumi an joeul ttae",
+      "options": [
+        "I can take you anywhere on a ride but",
+        "Nae maeumi an joeul ttae",
+        "Bakkeul naga bwa himdeul tenikka",
+        "Would you believe if I said love was free"
+      ]
+    },
+    {
+      "id": "wanna-go-03",
+      "youtube_id": "ongNmY8Wsz8",
+      "title": "Wanna Go",
+      "clue": "Neoga bogo sipeun geol (I need you)",
+      "answer": "'Cause baby, you're the GOAT, yeah, yeah",
+      "options": [
+        "Can't be talkin', no nine to five 'til I die",
+        "'Cause baby, you're the GOAT, yeah, yeah",
+        "Yeonseube jipjungi jal an doemnida",
+        "Next to you, next to you"
+      ]
+    },
+    {
+      "id": "wanna-go-04",
+      "youtube_id": "ongNmY8Wsz8",
+      "title": "Wanna Go",
+      "clue": "Keep me company, keep me company (Oh, please), keep me company",
+      "answer": "Ooh, fall in love with me, baby, keep me company",
+      "options": [
+        "Neol bol ttaen da ttokgateun reason",
+        "Ooh, fall in love with me, baby, keep me company",
+        "Baby, let's just take it slowly today (Yeah)",
+        "Michin geot manyang gasana kkeujeok, yeah"
+      ]
+    },
+    {
+      "id": "up-away-01",
+      "youtube_id": "URN8b_uSNYU",
+      "title": "Up & Away",
+      "clue": "And I, and I, and I, and I, and I, and I",
+      "answer": "Little, little, little, little, little, little",
+      "options": [
+        "Dallyeogaya dwae miraero, dwineun an bwa idaero",
+        "Little, little, little, little, little, little",
+        "It's time to stop waiting, I have to move on",
+        "You said you'd stay by my side"
+      ]
+    },
+    {
+      "id": "up-away-02",
+      "youtube_id": "URN8b_uSNYU",
+      "title": "Up & Away",
+      "clue": "This ain't a kitchen but this your season",
+      "answer": "I'm on your feed, we goin' up and away",
+      "options": [
+        "Geunikka jigeum nega mwo nuga saenggyeosseo",
+        "I'm on your feed, we goin' up and away",
+        "There goes my guilty conscience",
+        "A little bit of this, a little bit of that"
+      ]
+    },
+    {
+      "id": "up-away-03",
+      "youtube_id": "URN8b_uSNYU",
+      "title": "Up & Away",
+      "clue": "Up, up, up, up",
+      "answer": "Girl, you got me up and away",
+      "options": [
+        "So, we gon' keep on fighting fire with fire",
+        "Just gotta trust myself, uh (Trust myself)",
+        "Girl, you got me up and away",
+        "2 a.m, where you at? Beep, beep"
+      ]
+    },
+    {
+      "id": "up-away-04",
+      "youtube_id": "URN8b_uSNYU",
+      "title": "Up & Away",
+      "clue": "Maenijeohyeongi maeil pull uphaji",
+      "answer": "Changmun naerigo nan neukkyeo nalssireul",
+      "options": [
+        "Museowo mugwansim, gwansim",
+        "Let me paint you like a masterpiece",
+        "Changmun naerigo nan neukkyeo nalssireul",
+        "'Til it's over, girl, you got me up and away"
+      ]
+    },
+    {
+      "id": "beep-beep-01",
+      "youtube_id": "3kZfuNId-yA",
+      "title": "Beep Beep",
+      "clue": "2 a.m, where you at? Beep, beep",
+      "answer": "Beam me up, baby, come serve it",
+      "options": [
+        "What you talkin' about allyeojwo? (jwo)",
+        "Never leave your side, you're never too far",
+        "Beam me up, baby, come serve it",
+        "Next to you, next to you"
+      ]
+    },
+    {
+      "id": "beep-beep-02",
+      "youtube_id": "3kZfuNId-yA",
+      "title": "Beep Beep",
+      "clue": "Nae jeonhwal gidarineun neoegen sangcheoga doegetji",
+      "answer": "\"Nal saranghae?\"e dapjanghae anin deusi",
+      "options": [
+        "Four, five, six sutjareul seji",
+        "Lemme make it clear",
+        "Up, up, up, up, up, up",
+        "\"Nal saranghae?\"e dapjanghae anin deusi"
+      ]
+    },
+    {
+      "id": "beep-beep-03",
+      "youtube_id": "3kZfuNId-yA",
+      "title": "Beep Beep",
+      "clue": "Dolgo dora ttodasi neoya",
+      "answer": "Bogo sipeo, deutgo sipeo ne moksori (Yeah)",
+      "options": [
+        "We chillin' in the backseat, yeah (Uh)",
+        "She asked me if I'm okay (Okay)",
+        "Hold me close like you mean it",
+        "Bogo sipeo, deutgo sipeo ne moksori (Yeah)"
+      ]
+    },
+    {
+      "id": "beep-beep-04",
+      "youtube_id": "3kZfuNId-yA",
+      "title": "Beep Beep",
+      "clue": "They shine, they slowly blur my vision",
+      "answer": "Neol wonhae, baby, right now",
+      "options": [
+        "Restin' while I'm inside your presence",
+        "Neol wonhae, baby, right now",
+        "Who said that we won't set the world on fire",
+        "I was thinking 'bout love and thinking 'bout you"
+      ]
+    },
+    {
+      "id": "backseat-01",
+      "youtube_id": "aFFf203Klig",
+      "title": "Backseat",
+      "clue": "They don't see the work it takes, takes, takes",
+      "answer": "I've been taking my time and never hit the brakes",
+      "options": [
+        "4SHOBOIZ make it flood, light it up like",
+        "How much that necklace?",
+        "I've been taking my time and never hit the brakes",
+        "I never take a day off"
+      ]
+    },
+    {
+      "id": "backseat-02",
+      "youtube_id": "aFFf203Klig",
+      "title": "Backseat",
+      "clue": "We gon' make 'em see, woah",
+      "answer": "Malhae jwo for sure, woah, woah, oh-oh",
+      "options": [
+        "I mean what I mean, you know what I need it's backseat life",
+        "Siganeun gyesok tick-tockin', urin amado gyesok moonwalkin' (Woo)",
+        "So tell me what you want from, want from me",
+        "Malhae jwo for sure, woah, woah, oh-oh"
+      ]
+    },
+    {
+      "id": "backseat-03",
+      "youtube_id": "aFFf203Klig",
+      "title": "Backseat",
+      "clue": "Gyesok ollaganeun kkumeul kkuneun jung",
+      "answer": "I be in the backseat, always on the move",
+      "options": [
+        "Nan jimtaun neon ChatGPT hae, huh, let's get it (Let's get it)",
+        "Nah, don't pretend, just say my name",
+        "I be in the backseat, always on the move",
+        "That you're mine (That you're mine)"
+      ]
+    },
+    {
+      "id": "backseat-04",
+      "youtube_id": "aFFf203Klig",
+      "title": "Backseat",
+      "clue": "Dadeul nunchiman bojiman I say no, no (No)",
+      "answer": "Deo gaya dwae bwaya dwae, I can't play no more",
+      "options": [
+        "Pillyohan geon neo (Yeah)",
+        "Deo gaya dwae bwaya dwae, I can't play no more",
+        "Baby, it takes more heart, save us",
+        "Time is tickin', baby, ga bon jeok eomneun dero"
+      ]
+    },
+    {
+      "id": "saucin-01",
+      "youtube_id": "D-6WcpLblww",
+      "title": "Saucin",
+      "clue": "Okay, we made it, now we're here",
+      "answer": "Lemme make it clear",
+      "options": [
+        "If you take my hand, we can touch the sky",
+        "Lemme make it clear",
+        "It hits me better (Me better)",
+        "Geunde geugeot ttaemune jigeum jipjungi andwae?"
+      ]
+    },
+    {
+      "id": "saucin-02",
+      "youtube_id": "D-6WcpLblww",
+      "title": "Saucin",
+      "clue": "MORE VISION in this thang",
+      "answer": "Urin an jjochagaji fame",
+      "options": [
+        "Swi-swi-swi-swish, yeah, yeah",
+        "Urin an jjochagaji fame",
+        "I've been taking my time and never hit the brakes",
+        "(Yeah) yojeumeun hwaryeogi bujokae"
+      ]
+    },
+    {
+      "id": "saucin-03",
+      "youtube_id": "D-6WcpLblww",
+      "title": "Saucin",
+      "clue": "Geokjeong an hae, urin next step",
+      "answer": "Sauce be in my blood, sauce be in my veins",
+      "options": [
+        "Anin geol ara ije",
+        "Sauce be in my blood, sauce be in my veins",
+        "Haeya dwae deo",
+        "It's gonna be okay"
+      ]
+    },
+    {
+      "id": "saucin-04",
+      "youtube_id": "D-6WcpLblww",
+      "title": "Saucin",
+      "clue": "Dwineun eopseo amman bogo gaji",
+      "answer": "My brothers wihaeseo bachyeo prime time (Yeah)",
+      "options": [
+        "Yeah, hop in, we ridin'",
+        "'Cause you're a masterpiece",
+        "My brothers wihaeseo bachyeo prime time (Yeah)",
+        "We tear it up like an animal (Huh)"
+      ]
+    },
     {
       "id": "moonwalkin-01",
       "youtube_id": "HJgdT15UT4k",
-      "title": "Moonwalkin'",
-      "clue": "Never stopped, still going strong",
-      "answer": "My pockets still light",
+      "title": "Moonwalkin",
+      "clue": "Siganeun gyesok tick-tockin', urin amado gyesok moonwalkin' (Woo)",
+      "answer": "Nan idaerodo gwaenchanchiman neoui daedabeun ajik bulhwaksil",
       "options": [
-        "My pockets still light",
-        "But I danced like I don’t care",
-        "Moonwalkin' like Michael Jackson",
-        "Simon said I'm gonna make it"
+        "I can never let you go, go, go",
+        "Jinjja jangnan anya realro, nan maeil bondago mirror",
+        "Nan idaerodo gwaenchanchiman neoui daedabeun ajik bulhwaksil",
+        "Pull uphae to the studioe"
       ]
     },
     {
       "id": "moonwalkin-02",
       "youtube_id": "HJgdT15UT4k",
-      "title": "Moonwalkin'",
-      "clue": "My pockets still light",
-      "answer": "But I danced like I don’t care",
+      "title": "Moonwalkin",
+      "clue": "Simon said, \"I'm gonna make it\" (Oh-oh, oh-oh, oh)",
+      "answer": "Nae yeopjaril jikyeo jwo, baby (Oh, oh-oh, oh)",
       "options": [
-        "But I danced like I don’t care",
-        "Never stopped, still going strong",
-        "Hallelujah",
-        "Stay by my side, baby"
+        "Meoreojyeodo dwae, yeah (Yeah, yeah)",
+        "So, we gon' keep on fighting fire with fire",
+        "Nae yeopjaril jikyeo jwo, baby (Oh, oh-oh, oh)",
+        "Sigani heulleosseum hae, dochakagien meolgie"
       ]
     },
     {
       "id": "moonwalkin-03",
       "youtube_id": "HJgdT15UT4k",
-      "title": "Moonwalkin'",
-      "clue": "But I danced like I don’t care",
-      "answer": "Moonwalkin' like Michael Jackson",
+      "title": "Moonwalkin",
+      "clue": "(I need you) I need you too much (You, ah)",
+      "answer": "(I need you) I need you too much",
       "options": [
-        "Moonwalkin' like Michael Jackson",
-        "Hallelujah",
-        "Simon said I'm gonna make it",
-        "My pockets still light"
+        "Useumyeonseo meokdeon durui majimak yori",
+        "Keep me company, keep me company (Oh, please), keep me company",
+        "(I need you) I need you too much",
+        "You know you like it when I tell you"
       ]
     },
     {
       "id": "moonwalkin-04",
       "youtube_id": "HJgdT15UT4k",
-      "title": "Moonwalkin'",
-      "clue": "Moonwalkin' like Michael Jackson",
-      "answer": "Hallelujah",
+      "title": "Moonwalkin",
+      "clue": "I need you too much (You too much)",
+      "answer": "Siganeun gyesok tick-tockin', urin amado gyesok moonwalkin' (Moonwalkin')",
       "options": [
-        "Hallelujah",
-        "Stay by my side, baby",
-        "Never stopped, still going strong",
-        "My pockets still light"
+        "And I still hit you up at",
+        "Siganeun gyesok tick-tockin', urin amado gyesok moonwalkin' (Moonwalkin')",
+        "I say malhae jwo ije (Ooh, ooh)",
+        "Like the way you talkin' to me, girl"
       ]
     },
     {
-      "id": "moonwalkin-05",
-      "youtube_id": "HJgdT15UT4k",
-      "title": "Moonwalkin'",
-      "clue": "Hallelujah",
-      "answer": "Simon said I'm gonna make it",
+      "id": "facetime-01",
+      "youtube_id": "V5tRwughjgU",
+      "title": "FaceTime",
+      "clue": "Meoreojyeodo dwae, yeah (Yeah, yeah)",
+      "answer": "So shawty, just hit me with the FaceTime (FaceTime)",
       "options": [
-        "Simon said I'm gonna make it",
-        "Stay by my side, baby",
-        "But I danced like I don’t care",
-        "Moonwalkin' like Michael Jackson"
+        "2 a.m (2 a.m), where you at? (Where you at?) Beep, beep",
+        "Got me lovestruck your only date",
+        "So shawty, just hit me with the FaceTime (FaceTime)",
+        "Yo modeun ge da jeonghaejyeo itdago hamyeon"
       ]
     },
     {
-      "id": "saucin-01",
-      "youtube_id": "GFRu5ea_klk",
-      "title": "Saucin'",
-      "clue": "Okay, we made it, now we're here",
-      "answer": "Lemme make it clear",
+      "id": "facetime-02",
+      "youtube_id": "V5tRwughjgU",
+      "title": "FaceTime",
+      "clue": "Hotline bling",
+      "answer": "Baby, tell me, eodideunji?",
       "options": [
-        "Lemme make it clear",
-        "This that LNGSHOT bang",
-        "Welcome to ur coffin",
-        "Yeah we Michelin"
+        "Nappuniya (nappuniya)",
+        "Baby, tell me, eodideunji?",
+        "Look, museowo mugwansim, gwansim",
+        "Praying it takes more heart to make it"
       ]
     },
     {
-      "id": "saucin-02",
-      "youtube_id": "GFRu5ea_klk",
-      "title": "Saucin'",
-      "clue": "4SHOBOIZ moonwalkin’",
-      "answer": "This that LNGSHOT bang",
+      "id": "facetime-03",
+      "youtube_id": "V5tRwughjgU",
+      "title": "FaceTime",
+      "clue": "I need you now (Need you now) like right now (Like right now)",
+      "answer": "Baby, can you ring my line?",
       "options": [
-        "This that LNGSHOT bang",
-        "Welcome to ur coffin",
-        "Sniper style",
-        "Yeah we lawless"
+        "Dareun mareun pillyo eopgo, na eopsi neon honja mwohae?",
+        "Appreciate your design",
+        "Okay, we made it, now we're here",
+        "Baby, can you ring my line?"
       ]
     },
     {
-      "id": "saucin-03",
-      "youtube_id": "GFRu5ea_klk",
-      "title": "Saucin'",
-      "clue": "This that LNGSHOT bang",
-      "answer": "Welcome to ur coffin",
+      "id": "facetime-04",
+      "youtube_id": "V5tRwughjgU",
+      "title": "FaceTime",
+      "clue": "Ne apeseon losing control",
+      "answer": "(Oh, yeah) dagawa jullae, (Ayy), jom deo ppareuge (Ayy)",
       "options": [
-        "Welcome to ur coffin",
-        "Sniper style",
-        "Yeah we lawless",
-        "Yeah we Michelin"
+        "(Oh, yeah) dagawa jullae, (Ayy), jom deo ppareuge (Ayy)",
+        "I think 'bout you every night time (Night time)",
+        "Okay, this my shit (That's my—, that's my—)",
+        "We gon' make 'em see, woah"
       ]
     },
     {
-      "id": "saucin-04",
-      "youtube_id": "GFRu5ea_klk",
-      "title": "Saucin'",
-      "clue": "Sniper style",
-      "answer": "Yeah we lawless",
+      "id": "never-let-go-01",
+      "youtube_id": "sOsh_GKOny4",
+      "title": "Never Let Go",
+      "clue": "Never let me go 'cause I, 'cause I don't know (Uh, ah-ah)",
+      "answer": "What I would do if you ain't by my side?",
       "options": [
-        "Yeah we lawless",
-        "Yeah we Michelin",
-        "Lemme make it clear",
-        "This that LNGSHOT bang"
+        "Ijen jeoldaero an halge silsu",
+        "There goes my guilty conscience",
+        "What I would do if you ain't by my side?",
+        "Baby, I'm all in, jigeumeda all in"
       ]
     },
     {
-      "id": "saucin-05",
-      "youtube_id": "GFRu5ea_klk",
-      "title": "Saucin'",
-      "clue": "Yeah we lawless",
-      "answer": "Yeah we Michelin",
+      "id": "never-let-go-02",
+      "youtube_id": "sOsh_GKOny4",
+      "title": "Never Let Go",
+      "clue": "Used to talk until the morning",
+      "answer": "It's day and night, hurry now",
       "options": [
-        "Yeah we Michelin",
-        "Welcome to ur coffin",
-        "Sniper style",
-        "Lemme make it clear"
+        "They go bananas (Okay, that's my shit)",
+        "It's day and night, hurry now",
+        "Do your dance, baby, you deserve that",
+        "If love had a cost, what's the price we'd pay?"
+      ]
+    },
+    {
+      "id": "never-let-go-03",
+      "youtube_id": "sOsh_GKOny4",
+      "title": "Never Let Go",
+      "clue": "Never let go (Go, go, go)",
+      "answer": "You said I'm the only one that you need",
+      "options": [
+        "Like the way you talkin' to me (Ayy, yo; Are you ready?)",
+        "Jeonbu ssoda",
+        "Oh, oh, oh, oh, oh",
+        "You said I'm the only one that you need"
+      ]
+    },
+    {
+      "id": "never-let-go-04",
+      "youtube_id": "sOsh_GKOny4",
+      "title": "Never Let Go",
+      "clue": "(Woah, woah) Never let go",
+      "answer": "Never let go, I never",
+      "options": [
+        "I can take you anywhere on a ride but",
+        "I'ma be up in your memories",
+        "Never let go, I never",
+        "Gotta do it for my team, yeah"
+      ]
+    },
+    {
+      "id": "are-you-ready-01",
+      "youtube_id": "Zl-LzXzy4vc",
+      "title": "Are You Ready",
+      "clue": "(Ayy, yo, ayy, yo) Yeah, yeah",
+      "answer": "(Ayy, yo, ayy, yo) 'Cause you want me to be",
+      "options": [
+        "Jom deo gipge",
+        "(Ayy, yo, ayy, yo) 'Cause you want me to be",
+        "Ghosts of the past came to haunt me",
+        "Hold me close like you mean it"
+      ]
+    },
+    {
+      "id": "are-you-ready-02",
+      "youtube_id": "Zl-LzXzy4vc",
+      "title": "Are You Ready",
+      "clue": "Swerve, swerve, neoga malhan daero",
+      "answer": "Work, work, dapjangeul an handaedo",
+      "options": [
+        "Work, work, dapjangeul an handaedo",
+        "Geokjeong an hae, urin next step",
+        "Can't you see I lost everything",
+        "She asked me if I'm okay (Okay)"
+      ]
+    },
+    {
+      "id": "are-you-ready-03",
+      "youtube_id": "Zl-LzXzy4vc",
+      "title": "Are You Ready",
+      "clue": "I've been tryna tell ya it's not enough, yeah, mm",
+      "answer": "But when the time is right (Nah)",
+      "options": [
+        "But when the time is right (Nah)",
+        "Brokenhearted you fit the piece",
+        "Baby, I'll be your fan",
+        "Ijen jeoldaero an halge silsu"
+      ]
+    },
+    {
+      "id": "are-you-ready-04",
+      "youtube_id": "Zl-LzXzy4vc",
+      "title": "Are You Ready",
+      "clue": "You hit me with a lovestruck robbery",
+      "answer": "I dream about it, you're my fantasy",
+      "options": [
+        "I dream about it, you're my fantasy",
+        "Sauce be in my blood",
+        "Haeya dwae deo",
+        "You be on my mind"
+      ]
+    },
+    {
+      "id": "trust-myself-01",
+      "youtube_id": "qKtVcH37Ihs",
+      "title": "Trust Myself",
+      "clue": "Museowo mugwansim, gwansim",
+      "answer": "Ireon gihoen eopseo dasin, yeah",
+      "options": [
+        "Gyesok ollaganeun kkumeul kkuneun jung",
+        "Ireon gihoen eopseo dasin, yeah",
+        "Hyeongeun daeche eotteoke saenggakae",
+        "Always tryna test me, but I keep my stance (For sure)"
+      ]
+    },
+    {
+      "id": "trust-myself-02",
+      "youtube_id": "qKtVcH37Ihs",
+      "title": "Trust Myself",
+      "clue": "Pressure in my head",
+      "answer": "Geunde nan gyesok chajaya dwae reason",
+      "options": [
+        "Geunde nan gyesok chajaya dwae reason",
+        "I can't tell if it's a lie",
+        "It's gonna be okay",
+        "Ajikdo gabyeoun jumeoni (Woah; jumeoni), sanggwaneopdaneun deuthan nuneuro chumchwotji"
+      ]
+    },
+    {
+      "id": "trust-myself-03",
+      "youtube_id": "qKtVcH37Ihs",
+      "title": "Trust Myself",
+      "clue": "Yeah, trust myself",
+      "answer": "Look, museowo mugwansim, gwansim",
+      "options": [
+        "Look, museowo mugwansim, gwansim",
+        "Come closer, I need to hold you",
+        "She asked me if I'm okay (Okay)",
+        "I can't keep on giving you time (Ooh)"
+      ]
+    },
+    {
+      "id": "trust-myself-04",
+      "youtube_id": "qKtVcH37Ihs",
+      "title": "Trust Myself",
+      "clue": "Yojeum daebubun da cheokae",
+      "answer": "Jeoldae an sungnyeo nae gogae",
+      "options": [
+        "Yo modeun ge da jeonghaejyeo itdago hamyeon",
+        "Girl, you're on my mind (On my mind)",
+        "Siganeun gyesok tick-tockin', urin amado gyesok moonwalkin' (nan, nan)",
+        "Jeoldae an sungnyeo nae gogae"
+      ]
+    },
+    {
+      "id": "thinking-01",
+      "youtube_id": "9kvTYChGqdk",
+      "title": "Thinking",
+      "clue": "Yo, I was thinking my love",
+      "answer": "Eotteoke hal su isseo",
+      "options": [
+        "Ije al geot gata, you got me crazy",
+        "You already know (Oh)",
+        "Swi-swi-swi-swish",
+        "Eotteoke hal su isseo"
+      ]
+    },
+    {
+      "id": "thinking-02",
+      "youtube_id": "9kvTYChGqdk",
+      "title": "Thinking",
+      "clue": "I was thinking 'bout love and thinking 'bout you",
+      "answer": "Maeilmaeil neoreul saenggak jung",
+      "options": [
+        "Maeilmaeil neoreul saenggak jung",
+        "Jigeum boineun geotcheoreom, I'm ready (Oh, oh-oh, oh)",
+        "Geuttae geu sigandeuri",
+        "Nae nune bichin neon"
+      ]
+    },
+    {
+      "id": "thinking-03",
+      "youtube_id": "9kvTYChGqdk",
+      "title": "Thinking",
+      "clue": "Neol bol ttaen da ttokgateun reason",
+      "answer": "Baby girl, your face is like misul",
+      "options": [
+        "Make you crash out, oh, no, where you at?",
+        "Baby girl, your face is like misul",
+        "Uri bangsik jeoldae mot ttara hae",
+        "Like the way you talkin' to me, girl"
+      ]
+    },
+    {
+      "id": "thinking-04",
+      "youtube_id": "9kvTYChGqdk",
+      "title": "Thinking",
+      "clue": "Every day thinking 'bout you",
+      "answer": "Girl, you're on my mind",
+      "options": [
+        "Maenijeohyeongi maeil pull uphaji",
+        "2 a.m, where you at? Beep, beep",
+        "Girl, you're on my mind",
+        "I told her c'mon now, baby, please (Please)"
+      ]
+    },
+    {
+      "id": "all-good-01",
+      "youtube_id": "Xs8JrAhxLBk",
+      "title": "All Good",
+      "clue": "(Ooh, woah-woah",
+      "answer": "Baby, I don't want to do you wrong)",
+      "options": [
+        "(Ayy, yo, ayy, yo) 'Cause you want me to be",
+        "Never let go, I never",
+        "You said I'm the only one that you need",
+        "Baby, I don't want to do you wrong)"
+      ]
+    },
+    {
+      "id": "all-good-02",
+      "youtube_id": "Xs8JrAhxLBk",
+      "title": "All Good",
+      "clue": "Nan geunyang wonhae let's have fun",
+      "answer": "He said again, \"let's have fun\"",
+      "options": [
+        "He said again, \"let's have fun\"",
+        "Baby, can you ring my line?",
+        "Everyday with you is a movie",
+        "Timjangnim hoksi tonghwa ganeunghasingayo?"
+      ]
+    },
+    {
+      "id": "all-good-03",
+      "youtube_id": "Xs8JrAhxLBk",
+      "title": "All Good",
+      "clue": "Geunyang han beonman please, hype me up",
+      "answer": "Raep animyeon dap eopdago",
+      "options": [
+        "Raep animyeon dap eopdago",
+        "Dareun bangsigeuro two step",
+        "It's gonna be all good",
+        "Jigeum eodie naneun jibinde"
+      ]
+    },
+    {
+      "id": "all-good-04",
+      "youtube_id": "Xs8JrAhxLBk",
+      "title": "All Good",
+      "clue": "Nan jimtaun neon ChatGPT hae, huh, let's get it (Let's get it)",
+      "answer": "Joeun maeumeuro moiji",
+      "options": [
+        "Cheoncheonhi, cheoncheonhi, cheoncheonhi",
+        "Trust myself, uh",
+        "Sauce be in my blood",
+        "Joeun maeumeuro moiji"
+      ]
+    },
+    {
+      "id": "ejeh-01",
+      "youtube_id": "vrRFS1EN5NM",
+      "title": "Ejeh",
+      "clue": "Soloyeotgil barae",
+      "answer": "Nareul gatgo non geoyeotdamyeon",
+      "options": [
+        "Ghosts of the past came to haunt me",
+        "Nareul gatgo non geoyeotdamyeon",
+        "There goes my guilty conscience",
+        "Ooh, fall in love with me, baby, keep me company"
+      ]
+    },
+    {
+      "id": "ejeh-02",
+      "youtube_id": "vrRFS1EN5NM",
+      "title": "Ejeh",
+      "clue": "Algo bwatdeoni geojinmarine",
+      "answer": "Nareul saranghae? nareul joahae?",
+      "options": [
+        "Sauce be in my blood",
+        "Let me paint you like a masterpiece (Piece)",
+        "Don't you go away",
+        "Nareul saranghae? nareul joahae?"
+      ]
+    },
+    {
+      "id": "ejeh-03",
+      "youtube_id": "vrRFS1EN5NM",
+      "title": "Ejeh",
+      "clue": "Brokenhearted you fit the piece",
+      "answer": "She asked me if I'm okay (Okay)",
+      "options": [
+        "She said I don't wanna",
+        "She asked me if I'm okay (Okay)",
+        "I dream about it, you're my fantasy",
+        "Let me know your mokjeokji"
+      ]
+    },
+    {
+      "id": "ejeh-04",
+      "youtube_id": "vrRFS1EN5NM",
+      "title": "Ejeh",
+      "clue": "Gibun pureo oneulttara yunanhi deo yeppeo",
+      "answer": "Geureonde wae jakku ullyeodaeneun neoui haendeupon",
+      "options": [
+        "Geureonde wae jakku ullyeodaeneun neoui haendeupon",
+        "What I would do if you ain't by my side?",
+        "(Freeze) mudae wieseon shinin'",
+        "Worth nothing but valued at everything"
+      ]
+    },
+    {
+      "id": "next-2-u-01",
+      "youtube_id": "UiWzYvtDGqU",
+      "title": "Next 2 U",
+      "clue": "Nareul nochimyeon an dwae jeongmal",
+      "answer": "Ne yeope inneun saram",
+      "options": [
+        "Maeil bappasseo na yeogin eodiyeo",
+        "Ne yeope inneun saram",
+        "Sauce be in my blood, sauce be in my veins",
+        "Yeah, uri team wihaeseo"
+      ]
+    },
+    {
+      "id": "next-2-u-02",
+      "youtube_id": "UiWzYvtDGqU",
+      "title": "Next 2 U",
+      "clue": "Maeil bam naneun yeonseupae",
+      "answer": "Je t'aime, te amo, I love you",
+      "options": [
+        "Where you at? dangjang juso bulleo jwo",
+        "I caught you but you never caught me",
+        "I need you now (Need you now) like right now (Like right now)",
+        "Je t'aime, te amo, I love you"
+      ]
+    },
+    {
+      "id": "next-2-u-03",
+      "youtube_id": "UiWzYvtDGqU",
+      "title": "Next 2 U",
+      "clue": "Call me when you feel okay",
+      "answer": "Baby, I just need to know, yeah",
+      "options": [
+        "Baby, I just need to know, yeah",
+        "Nae manggajyeodo dwae",
+        "I sungan sesang modeun geon",
+        "Eotteoke bomyeon naega jeillo meosisseo"
+      ]
+    },
+    {
+      "id": "next-2-u-04",
+      "youtube_id": "UiWzYvtDGqU",
+      "title": "Next 2 U",
+      "clue": "Why'd you think I shouldn't get a chance (Get a chance)",
+      "answer": "Do you still look at me as a friend",
+      "options": [
+        "Swi-swi-swish, yeah",
+        "Do you still look at me as a friend",
+        "Miss you so bad, take my phone out",
+        "Sauce be in my blood, I got it right"
+      ]
+    },
+    {
+      "id": "my-side-01",
+      "youtube_id": "eq0VrfBw4CM",
+      "title": "My Side",
+      "clue": "Yeah, last time",
+      "answer": "You said you'd stay by my side",
+      "options": [
+        "Yeah, neolpyeoya dwae spectrum",
+        "I've been taking my time and never hit the brakes",
+        "Bakkwiryeogo noryeogeul haedo deo naeun geol wonhae",
+        "You said you'd stay by my side"
+      ]
+    },
+    {
+      "id": "my-side-02",
+      "youtube_id": "eq0VrfBw4CM",
+      "title": "My Side",
+      "clue": "Natseoreo sajin sogui neon",
+      "answer": "Nareul dasi ana jwosseum hae silteorado, yeah, eh",
+      "options": [
+        "Thanks for the hours, thanks for the days",
+        "Nareul dasi ana jwosseum hae silteorado, yeah, eh",
+        "Guji singyeong sseul pillyoneun eopseo sasireun",
+        "Baby, I'll be your fan"
+      ]
+    },
+    {
+      "id": "my-side-03",
+      "youtube_id": "eq0VrfBw4CM",
+      "title": "My Side",
+      "clue": "It's gonna be okay",
+      "answer": "Don't you go away",
+      "options": [
+        "No switchin' 'til we D-I-E",
+        "Four, five, six sutjareul seji",
+        "'Til it's over, girl, you got me up and away",
+        "Don't you go away"
+      ]
+    },
+    {
+      "id": "my-side-04",
+      "youtube_id": "eq0VrfBw4CM",
+      "title": "My Side",
+      "clue": "Neoga malhae jwotdeon mal jeonbu da",
+      "answer": "Gieokae neoneun anieotgetjiman",
+      "options": [
+        "Now with you, now with you",
+        "Gieokae neoneun anieotgetjiman",
+        "They go bananas (Okay, that's my shit)",
+        "We're gonna make it one day, yeah (Yeah)"
+      ]
+    },
+    {
+      "id": "beep-beep-carol-remix-01",
+      "youtube_id": "7GTAcYGse1w",
+      "title": "Beep Beep (Carol Remix)",
+      "clue": "2 a.m, where you at? Beep, beep",
+      "answer": "Beam me up, baby, come serve it",
+      "options": [
+        "And I still hit you up at",
+        "Neon naege hangsang priceless",
+        "Forget about the time for tonight, it's just you and me (You and me)",
+        "Beam me up, baby, come serve it"
+      ]
+    },
+    {
+      "id": "beep-beep-carol-remix-02",
+      "youtube_id": "7GTAcYGse1w",
+      "title": "Beep Beep (Carol Remix)",
+      "clue": "Nae jeonhwal gidarineun neoegen sangcheoga doegetji",
+      "answer": "\"Nal saranghae?\"e dapjanghae anin deusi",
+      "options": [
+        "\"Nal saranghae?\"e dapjanghae anin deusi",
+        "Take my hand and don't you run away, away",
+        "Uh, trust myself",
+        "Let me paint you like a masterpiece (Piece)"
+      ]
+    },
+    {
+      "id": "beep-beep-carol-remix-03",
+      "youtube_id": "7GTAcYGse1w",
+      "title": "Beep Beep (Carol Remix)",
+      "clue": "Dolgo dora ttodasi neoya",
+      "answer": "Bogo sipeo, deutgo sipeo ne moksori (Yeah)",
+      "options": [
+        "My blood be where the sauce is (Sauce)",
+        "Don't leave me 'cause you're all that I know",
+        "Bogo sipeo, deutgo sipeo ne moksori (Yeah)",
+        "Let's shine enough tonight, no need for lighters"
+      ]
+    },
+    {
+      "id": "beep-beep-carol-remix-04",
+      "youtube_id": "7GTAcYGse1w",
+      "title": "Beep Beep (Carol Remix)",
+      "clue": "They shine, they slowly blur my vision",
+      "answer": "Neol wonhae, baby, right now",
+      "options": [
+        "Neol bol ttaen da ttokgateun reason",
+        "Neol wonhae, baby, right now",
+        "Little, little, little, little, little, little",
+        "Why'd you think I shouldn't get a chance (Get a chance)"
+      ]
+    },
+    {
+      "id": "fire-with-fire-01",
+      "youtube_id": "AwLPd2_yPVo",
+      "title": "Fire With Fire",
+      "clue": "If love had a cost, what's the price we'd pay?",
+      "answer": "What would you give to take the pain away?",
+      "options": [
+        "Jeoldae an sungnyeo nae gogae",
+        "What would you give to take the pain away?",
+        "Let me go 'cause I'll fly, fly, fly",
+        "My brothers wihaeseo bachyeo prime time (Yeah)"
+      ]
+    },
+    {
+      "id": "fire-with-fire-02",
+      "youtube_id": "AwLPd2_yPVo",
+      "title": "Fire With Fire",
+      "clue": "Baby, it takes more heart, save us",
+      "answer": "Praying it takes more heart to make it",
+      "options": [
+        "Haeya dwae deo",
+        "I feel like I'm the chosen one yeah",
+        "Praying it takes more heart to make it",
+        "The girls go bananas"
+      ]
+    },
+    {
+      "id": "fire-with-fire-03",
+      "youtube_id": "AwLPd2_yPVo",
+      "title": "Fire With Fire",
+      "clue": "Yo modeun ge da jeonghaejyeo itdago hamyeon",
+      "answer": "Naega hal mareun nothin' that's nonsense",
+      "options": [
+        "Sauce be in my blood",
+        "Naega hal mareun nothin' that's nonsense",
+        "I think 'bout you every night time (Night time)",
+        "Neoneun tto boran deusi"
+      ]
+    },
+    {
+      "id": "fire-with-fire-04",
+      "youtube_id": "AwLPd2_yPVo",
+      "title": "Fire With Fire",
+      "clue": "Neodo aljana I'll become famous",
+      "answer": "I feel like I'm the chosen one yeah",
+      "options": [
+        "Dochakkkajin ajik neomu meolji",
+        "I feel like I'm the chosen one yeah",
+        "Brother where you at?",
+        "Ryul he is my bro"
+      ]
+    },
+    {
+      "id": "guilty-conscience-01",
+      "youtube_id": "czN88EeOA88",
+      "title": "Guilty Conscience",
+      "clue": "My mind won't let me rest, voice in my head",
+      "answer": "I hear what it says, I can't trust a thing",
+      "options": [
+        "I need you now (You now) like right now (Right now)",
+        "Dochakkkajin ajik neomu meolji",
+        "I hear what it says, I can't trust a thing",
+        "Swerve, swerve, neoga malhan daero"
+      ]
+    },
+    {
+      "id": "guilty-conscience-02",
+      "youtube_id": "czN88EeOA88",
+      "title": "Guilty Conscience",
+      "clue": "I don't wanna think nothin' bad",
+      "answer": "This time I won't, this time I won't",
+      "options": [
+        "Won't ever take a backseat tho",
+        "This time I won't, this time I won't",
+        "2 a.m, no destination",
+        "(Yeah) sigani eopseo mani"
+      ]
+    },
+    {
+      "id": "guilty-conscience-03",
+      "youtube_id": "czN88EeOA88",
+      "title": "Guilty Conscience",
+      "clue": "Ghosts of the past came to haunt me",
+      "answer": "I caught you but you never caught me",
+      "options": [
+        "Sandeomiya munje da throw off",
+        "I caught you but you never caught me",
+        "2 a.m, where you at? Beep, beep",
+        "I be doin' my thing, woah, woah"
+      ]
+    },
+    {
+      "id": "guilty-conscience-04",
+      "youtube_id": "czN88EeOA88",
+      "title": "Guilty Conscience",
+      "clue": "No, I won't let you stay",
+      "answer": "Thanks for the hours, thanks for the days",
+      "options": [
+        "This that LNGSHOT (Bang)",
+        "Why do we forget and take for granted now",
+        "Thanks for the hours, thanks for the days",
+        "So shawty, just hit me with the FaceTime (FaceTime; FaceTime)"
       ]
     }
   ],
   "leaderboard": [],
-  "event_list": []
+  "event_list": [
+    {
+      "id": "ev-lngshot-photocard-2026",
+      "title": "LNGSHOT Photocard Set Race: Best Score Wins",
+      "description": "Collect your best score from September to December 2026! The highest best score during the event period will be the winner and take home the LNGSHOT Photocard Set.",
+      "image": "https://i.ytimg.com/vi/HJgdT15UT4k/maxresdefault.jpg",
+      "prize": "Photocard Set LNGSHOT",
+      "prize_image": "https://i.ytimg.com/vi/HJgdT15UT4k/maxresdefault.jpg",
+      "start_date": "2026-09-01",
+      "end_date": "2026-12-31",
+      "rules": [
+        "The highest best score during the event period will be the winner",
+        "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-nfc-music-box-2027",
+      "title": "LNGSHOT NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the LNGSHOT NFC Music Box.",
+      "image": "https://sc04.alicdn.com/kf/H125fb6ec197f45209be68b0585376254I.png",
+      "prize": "NFC Music Box LNGSHOT",
+      "prize_image": "https://sc04.alicdn.com/kf/H125fb6ec197f45209be68b0585376254I.png",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    }
+  ]
 }
