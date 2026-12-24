@@ -1012,6 +1012,11 @@
       "score": 3850
     },
     {
+      "name": "Tergel",
+      "country": "Mongolia",
+      "score": 2950
+    },
+    {
       "name": "Ishanika",
       "country": "India",
       "score": 2050
@@ -1025,11 +1030,6 @@
       "name": "Jana",
       "country": "Yemen",
       "score": 1725
-    },
-    {
-      "name": "mai",
-      "country": "Philippines",
-      "score": 1600
     }
   ],
   "event_list": [
