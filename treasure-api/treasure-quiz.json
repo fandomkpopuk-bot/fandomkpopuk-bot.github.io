@@ -235,5 +235,83 @@
         "You're the only one, my treasure"
       ]
     }
+  ],
+  "leaderboard": [
+    {
+      "name": "TeumeOne",
+      "country": "South Korea",
+      "score": 124500
+    },
+    {
+      "name": "Nadia",
+      "country": "Indonesia",
+      "score": 78250
+    },
+    {
+      "name": "Haru",
+      "country": "Japan",
+      "score": 41600
+    },
+    {
+      "name": "Lucas",
+      "country": "France",
+      "score": 19850
+    },
+    {
+      "name": "Mateo",
+      "country": "Brazil",
+      "score": 12400
+    },
+    {
+      "name": "Chloe",
+      "country": "United States",
+      "score": 8750
+    },
+    {
+      "name": "Mina",
+      "country": "Philippines",
+      "score": 5925
+    },
+    {
+      "name": "Arif",
+      "country": "Malaysia",
+      "score": 3450
+    }
+  ],
+  "event_list": [
+    {
+      "id": "ev-treasure-photocard-2026",
+      "title": "TREASURE Photocard Set Race: Best Score Wins",
+      "description": "Collect your best score from September to December 2026! The highest best score during the event period will be the winner and take home the TREASURE Photocard Set.",
+      "image": "https://i.ytimg.com/vi/eBrvBlnhR9c/maxresdefault.jpg",
+      "prize": "Photocard Set TREASURE",
+      "prize_image": "https://i.ytimg.com/vi/eBrvBlnhR9c/maxresdefault.jpg",
+      "start_date": "2026-09-01",
+      "end_date": "2026-12-31",
+      "rules": [
+        "The highest best score during the event period will be the winner",
+        "Unlimited runs during the event period September 1 - December 31, 2026",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    },
+    {
+      "id": "ev-treasure-nfc-music-box-2027",
+      "title": "TREASURE NFC Music Box Giveaway: #1 Rank Wins",
+      "description": "Climb to the top of the leaderboard from January 1 to January 31, 2027! The #1 ranked player at the end of the event period will take home the TREASURE NFC Music Box.",
+      "image": "https://sc04.alicdn.com/kf/H125fb6ec197f45209be68b0585376254I.png",
+      "prize": "NFC Music Box TREASURE",
+      "prize_image": "https://sc04.alicdn.com/kf/H125fb6ec197f45209be68b0585376254I.png",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "rules": [
+        "The #1 rank on the leaderboard at the end of the event period will be the winner",
+        "Unlimited runs during the event period January 1 - January 31, 2027",
+        "Min score 500 to qualify",
+        "One winner per device"
+      ],
+      "min_score": 500
+    }
   ]
 }
