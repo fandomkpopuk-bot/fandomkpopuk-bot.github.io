@@ -208,5 +208,18 @@
         "21:FA:02:17:34:DF:4D:AA:A0:C7:1C:35:4C:31:23:57:72:F8:98:43:EA:81:5F:02:3C:63:16:92:DA:A3:F6:0D"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.twice.fans",
+      "sha256_cert_fingerprints": [
+        "5B:41:E9:72:DE:A4:F0:00:D8:04:13:FD:2E:1B:D9:C4:0A:F5:1B:EE:CB:80:71:0F:7A:7B:36:89:42:C8:97:92"
+      ]
+    }
   }
 ]
