@@ -1,0 +1,464 @@
+{
+  "band_detail": {
+    "logoLine1": "TREA",
+    "logoLine2": "SURE",
+    "agencyLabel": "YG ENTERTAINMENT",
+    "verifiedText": "Verified Artist",
+    "name": "TREASURE (트레저)",
+    "tagline": "10 MEMBERS • TEUME • YG TREASURE BOX",
+    "bio": "10-member South Korean boy group formed by YG Entertainment through the survival show YG Treasure Box: Choi Hyunsuk, Jihoon, Yoshi, Junkyu, Yoon Jaehyuk, Asahi, Doyoung, Haruto, Park Jeongwoo, and So Junghwan. They officially debuted on August 7, 2020 with the single album The First Step: Chapter One and title track 'BOY'. Fandom: TREASURE MAKER (TEUME). Official greeting: 'Find Your Treasure! Hello, we are TREASURE!'",
+    "infoChips": [
+      {
+        "label": "Debut:",
+        "value": "Aug 7, 2020"
+      },
+      {
+        "label": "Fandom:",
+        "value": "TEUME",
+        "highlight": "rose"
+      },
+      {
+        "label": "Agency:",
+        "value": "YG ENTERTAINMENT"
+      },
+      {
+        "label": "",
+        "value": "LAST NIGHT Era",
+        "highlight": "amber"
+      }
+    ],
+    "membersTitle": "Members (10)",
+    "membersHint": "Scroll for roles & profiles",
+    "members": [
+      {
+        "name": "Choi Hyunsuk",
+        "stageName": "Choi Hyunsuk (최현석)",
+        "birthName": "Choi Hyun-suk (최현석)",
+        "englishName": "Choi Daniel",
+        "initials": "HS",
+        "role": "Leader • Main Rapper • Main Dancer",
+        "position": "Leader, Main Rapper, Main Dancer, Vocalist",
+        "unit": "RAP LINE",
+        "featured": true,
+        "tags": "hyunsuk",
+        "birthDate": "Apr 21, 1999",
+        "birthPlace": "Daegu, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Taurus",
+        "chineseZodiac": "Rabbit",
+        "height": "170.7 cm (5'7\")",
+        "bloodType": "A",
+        "mbti": "ENFP",
+        "representativeEmoji": "🦔",
+        "archetype": "the fearless leader and hip-hop trendsetter",
+        "hobbies": [
+          "Fashion & shopping",
+          "Playing soccer",
+          "Producing music"
+        ],
+        "facts": [
+          "Former contestant on MIXNINE where he ranked 5th.",
+          "Trained at YG Entertainment for about 3 years before debut.",
+          "Known for his love of fashion, streetwear, and soccer.",
+          "Role models include BIGBANG members, Zico, and Mino.",
+          "Co-leader of TREASURE alongside Jihoon."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Choi-Hyunsuk-TREASURE-2.jpg"
+      },
+      {
+        "name": "Jihoon",
+        "stageName": "Jihoon (지훈)",
+        "birthName": "Park Ji-hoon (박지훈)",
+        "englishName": "Jun Park",
+        "initials": "JH",
+        "role": "Leader • Main Dancer • Lead Vocalist",
+        "position": "Leader, Main Dancer, Lead Vocalist",
+        "unit": "DANCE LINE",
+        "featured": true,
+        "tags": "jihoon",
+        "birthDate": "Mar 14, 2000",
+        "birthPlace": "Busan, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Pisces",
+        "chineseZodiac": "Dragon",
+        "height": "178 cm (5'10\")",
+        "bloodType": "B",
+        "mbti": "ENTJ-T",
+        "representativeEmoji": "🐶",
+        "archetype": "the energetic co-leader and variety ace",
+        "hobbies": [
+          "Photography",
+          "Working out",
+          "Listening to music"
+        ],
+        "facts": [
+          "Born in Busan, South Korea.",
+          "Member of TREASURE's first sub-unit T5.",
+          "Co-leader of TREASURE alongside Choi Hyunsuk.",
+          "Known for his great sense of humor and variety show skills.",
+          "Can hold his breath for over a minute and a half."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Jihoon-TREASURE-2.jpg"
+      },
+      {
+        "name": "Yoshi",
+        "stageName": "Yoshi (요시)",
+        "birthName": "Kanemoto Yoshinori (金本芳典)",
+        "koreanName": "Kim Bang-jeon (김방전)",
+        "initials": "YS",
+        "role": "Main Rapper • Vocalist",
+        "position": "Main Rapper, Vocalist",
+        "unit": "RAP LINE",
+        "featured": false,
+        "tags": "yoshi",
+        "birthDate": "May 15, 2000",
+        "birthPlace": "Kobe, Hyogo Prefecture, Japan",
+        "nationality": "Japanese",
+        "zodiacSign": "Taurus",
+        "chineseZodiac": "Dragon",
+        "height": "179 cm (5'10.5\")",
+        "bloodType": "A",
+        "mbti": "INFP",
+        "representativeEmoji": "🐯",
+        "archetype": "the poetic lyricist and artistic soul",
+        "hobbies": [
+          "Skateboarding",
+          "Beatboxing",
+          "Writing lyrics & composing"
+        ],
+        "facts": [
+          "Born in Kobe, Japan.",
+          "Heavily involved in writing and composing music for TREASURE.",
+          "Part of TREASURE's hip-hop unit VolKno with Hyunsuk and Haruto.",
+          "Can beatbox, skateboard, and draw anime-style art.",
+          "Known as a gentle and caring older brother figure in the group."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/02/Yoshi-TREASURE-2.jpg"
+      },
+      {
+        "name": "Junkyu",
+        "stageName": "Junkyu (준규)",
+        "birthName": "Kim Jun-kyu (김준규)",
+        "englishName": "David Kim",
+        "initials": "JK",
+        "role": "Main Vocalist • Visual",
+        "position": "Main Vocalist, Visual",
+        "unit": "VOCAL LINE",
+        "featured": true,
+        "tags": "junkyu",
+        "birthDate": "Sep 9, 2000",
+        "birthPlace": "Chungju, North Chungcheong, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Virgo",
+        "chineseZodiac": "Dragon",
+        "height": "178 cm (5'10\")",
+        "bloodType": "O",
+        "mbti": "INFP",
+        "representativeEmoji": "🐨",
+        "archetype": "the sweet-voiced koala with a radiant smile",
+        "hobbies": [
+          "Playing video games",
+          "Songwriting",
+          "Taking care of his cats"
+        ],
+        "facts": [
+          "Member of TREASURE's first sub-unit T5.",
+          "Widely recognized for his distinct, sweet vocals and koala-like charm.",
+          "Was a child model before becoming a YG trainee.",
+          "Composes and produces tracks including T5's 'MOVE'.",
+          "Shares close chemistry with co-leader Jihoon."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Junkyu-TREASURE-2.jpg"
+      },
+      {
+        "name": "Yoon Jaehyuk",
+        "stageName": "Yoon Jaehyuk (윤재혁)",
+        "birthName": "Yoon Jae-hyuk (윤재혁)",
+        "englishName": "Kevin Yoon",
+        "initials": "JH",
+        "role": "Rapper • Vocalist",
+        "position": "Rapper, Vocalist",
+        "unit": "VOCAL LINE",
+        "featured": false,
+        "tags": "jaehyuk",
+        "birthDate": "Jul 23, 2001",
+        "birthPlace": "Yongin, Gyeonggi-do, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Leo",
+        "chineseZodiac": "Snake",
+        "height": "178 cm (5'10\")",
+        "bloodType": "O",
+        "mbti": "INFP",
+        "representativeEmoji": "🦁",
+        "archetype": "the warm, expressive charmer of the stage",
+        "hobbies": [
+          "Skateboarding",
+          "Playing soccer",
+          "Listening to music"
+        ],
+        "facts": [
+          "Member of TREASURE's first sub-unit T5.",
+          "Street-casted by YG Entertainment right after school.",
+          "Previously received casting offers from SM, JYP, CUBE, Woollim, Pledis, and Yuehua.",
+          "He is left-handed.",
+          "Known for being sweet, playful, and attentive to members and TEUME."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Yoon-Jaehyuk-TREASURE-2.jpg"
+      },
+      {
+        "name": "Asahi",
+        "stageName": "Asahi (아사히)",
+        "birthName": "Hamada Asahi (浜田朝光)",
+        "initials": "AS",
+        "role": "Lead Vocalist • Producer",
+        "position": "Lead Vocalist, Producer",
+        "unit": "VOCAL LINE",
+        "featured": true,
+        "tags": "asahi",
+        "birthDate": "Aug 20, 2001",
+        "birthPlace": "Osaka, Japan",
+        "nationality": "Japanese",
+        "zodiacSign": "Leo",
+        "chineseZodiac": "Snake",
+        "height": "172 cm (5'7.5\")",
+        "bloodType": "AB",
+        "mbti": "INFP",
+        "representativeEmoji": "🤖",
+        "archetype": "the deadpan genius producer and artist",
+        "hobbies": [
+          "Composing music",
+          "Drawing & painting",
+          "Playing soccer"
+        ],
+        "facts": [
+          "Born in Osaka, Japan.",
+          "Taught himself how to compose songs in middle school.",
+          "Composed TREASURE hits like 'ORANGE', 'THANK YOU', and 'LAST NIGHT'.",
+          "Known for his deadpan humor and artistic drawing skills.",
+          "His motto is 'Good attitude, good mood, good music.'"
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/02/Asahi-TREASURE-2.jpg"
+      },
+      {
+        "name": "Doyoung",
+        "stageName": "Doyoung (도영)",
+        "birthName": "Kim Do-young (김도영)",
+        "initials": "DY",
+        "role": "Main Dancer • Vocalist",
+        "position": "Main Dancer, Vocalist",
+        "unit": "DANCE LINE",
+        "featured": false,
+        "tags": "doyoung",
+        "birthDate": "Dec 4, 2003",
+        "birthPlace": "Seoul, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Sagittarius",
+        "chineseZodiac": "Goat",
+        "height": "177 cm (5'9.5\")",
+        "bloodType": "B",
+        "mbti": "ENTJ",
+        "representativeEmoji": "🐰",
+        "archetype": "the sharp-moving dance prodigy and fashionista",
+        "hobbies": [
+          "Skateboarding",
+          "Swimming",
+          "Playing basketball"
+        ],
+        "facts": [
+          "Member of TREASURE's first sub-unit T5.",
+          "Started dancing at age 11 and danced with Def Skool crew alongside Junkyu.",
+          "Known as the group's fashionista with nicknames 'Dobby' and 'Baby Rabbit'.",
+          "Allergic to apples (his lips swell if he eats them).",
+          "Joined YG Entertainment in 2015."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Doyoung-TREASURE-2.jpg"
+      },
+      {
+        "name": "Haruto",
+        "stageName": "Haruto (하루토)",
+        "birthName": "Watanabe Haruto (渡辺温斗)",
+        "initials": "HR",
+        "role": "Main Rapper • Visual",
+        "position": "Main Rapper, Visual",
+        "unit": "RAP LINE",
+        "featured": true,
+        "tags": "haruto",
+        "birthDate": "Apr 5, 2004",
+        "birthPlace": "Fukuoka, Japan",
+        "nationality": "Japanese",
+        "zodiacSign": "Aries",
+        "chineseZodiac": "Monkey",
+        "height": "183 cm (6'0\")",
+        "bloodType": "B",
+        "mbti": "ISFP",
+        "representativeEmoji": "🦋",
+        "archetype": "the deep-voiced visual rapper",
+        "hobbies": [
+          "Listening to hip-hop",
+          "Writing rap lyrics",
+          "Watching movies"
+        ],
+        "facts": [
+          "First official member to be announced for TREASURE.",
+          "Recognized for his signature deep, low-toned rapping voice.",
+          "Became one of the youngest idols registered on KOMCA for songwriting.",
+          "His mom is a huge fan of BIGBANG.",
+          "Tallest member of TREASURE."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Haruto-TREASURE-2.jpg"
+      },
+      {
+        "name": "Park Jeongwoo",
+        "stageName": "Park Jeongwoo (박정우)",
+        "birthName": "Park Jeong-woo (박정우)",
+        "initials": "JW",
+        "role": "Main Vocalist",
+        "position": "Main Vocalist",
+        "unit": "VOCAL LINE",
+        "featured": true,
+        "tags": "jeongwoo",
+        "birthDate": "Sep 28, 2004",
+        "birthPlace": "Iksan, North Jeolla, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Libra",
+        "chineseZodiac": "Monkey",
+        "height": "181 cm (5'11\")",
+        "bloodType": "O",
+        "mbti": "ISFP",
+        "representativeEmoji": "🐺",
+        "archetype": "the soulful powerhouse vocalist and mood-maker",
+        "hobbies": [
+          "Listening to music",
+          "Fashion",
+          "Eating delicious food"
+        ],
+        "facts": [
+          "Powerhouse main vocalist who showcased his talent on King of Mask Singer.",
+          "Attended the same dance academy (IB Music Academy) in Iksan as Junghwan.",
+          "Passed YG audition just two days after joining his academy.",
+          "Known as a major mood-maker with an infectious laugh.",
+          "Graduated from School of Performing Arts Seoul (SOPA)."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/Park-Jeongwoo-TREASURE-2.jpg"
+      },
+      {
+        "name": "So Junghwan",
+        "stageName": "So Junghwan (소정환)",
+        "birthName": "So Jung-hwan (소정환)",
+        "initials": "JH",
+        "role": "Lead Dancer • Vocalist • Maknae",
+        "position": "Lead Dancer, Vocalist, Maknae",
+        "unit": "DANCE LINE",
+        "featured": false,
+        "tags": "junghwan",
+        "birthDate": "Feb 18, 2005",
+        "birthPlace": "Iksan, North Jeolla, South Korea",
+        "nationality": "Korean",
+        "zodiacSign": "Aquarius",
+        "chineseZodiac": "Rooster",
+        "height": "180.3 cm (5'11\")",
+        "bloodType": "B",
+        "mbti": "ENFP",
+        "representativeEmoji": "🐮",
+        "archetype": "the acrobatic maknae with endless growth",
+        "hobbies": [
+          "Taekwondo",
+          "Acrobatics",
+          "Playing soccer"
+        ],
+        "facts": [
+          "TREASURE's maknae (youngest member) and part of sub-unit T5.",
+          "Former child actor and model who appeared in numerous commercials.",
+          "Holds a 4th dan black belt in Taekwondo and was in K-Tigers.",
+          "Exceptionally skilled in acrobatics and tumbling.",
+          "Graduated from School of Performing Arts Seoul (SOPA)."
+        ],
+        "image": "https://kprofiles.com/wp-content/uploads/2019/01/So-Junghwan-TREASURE-2.jpg"
+      }
+    ]
+  },
+  "news_list": [
+    {
+      "id": "treasure-last-night-2024",
+      "category": "COMEBACK",
+      "cardBadge": "NEW SINGLE",
+      "date": "Dec 5, 2024",
+      "monthLabel": "DEC 2024",
+      "source": "YG Entertainment / TREASURE Official",
+      "title": "TREASURE Glows Under Starry Skies With Digital Single 'LAST NIGHT'",
+      "excerpt": "A bright, melodic new chapter co-written by Asahi, Choi Hyunsuk, Yoshi, and Haruto.",
+      "quote": "TEUME, let's make every night shine together!",
+      "image": "https://i.ytimg.com/vi/eBrvBlnhR9c/maxresdefault.jpg",
+      "body": [
+        "TREASURE has unveiled their digital single 'LAST NIGHT', bringing a warm, romantic, and upbeat energy to fans worldwide.",
+        "Members Asahi, Choi Hyunsuk, Yoshi, and Haruto participated in writing the lyrics, showcasing the group's signature self-producing charm.",
+        "The music video highlights youthful moments under city lights and starry skies, celebrating the bond between TREASURE and TEUME."
+      ]
+    },
+    {
+      "id": "treasure-king-kong-2024",
+      "category": "RELEASE",
+      "cardBadge": "MV OUT NOW",
+      "date": "May 28, 2024",
+      "monthLabel": "MAY 2024",
+      "source": "YG Entertainment",
+      "title": "TREASURE Unleashes High-Impact Performance In 'KING KONG'",
+      "excerpt": "Explosive choreography and powerhouse vocals take center stage in TREASURE's bold single.",
+      "quote": "Feel the energy of TREASURE on stage!",
+      "image": "https://i.ytimg.com/vi/kYvVq8u_V2E/maxresdefault.jpg",
+      "body": [
+        "TREASURE dropped the cinematic digital single 'KING KONG', featuring intense basslines and dynamic stage formations.",
+        "Following their REBOOT world tour success, the 10-member group continues to showcase their live performance prowess."
+      ]
+    }
+  ],
+  "config": {
+    "isAdsEnabled": true,
+    "maxPlayCount": 3,
+    "maxViewImageCount": 4,
+    "maxDownloadCount": 5,
+    "maxSendChatCount": 3,
+    "maxProxyLimit": 100,
+    "extraDownloadSlotPerAd": 1,
+    "freeAdsSessionDurationHours": 8,
+    "freeAdsSessionVideosRequired": 6,
+    "isDownloadEnabled": true,
+    "isLyricsEnabled": true,
+    "isSongRequestEnabled": true,
+    "isOtherAppsEnabled": true,
+    "isNewsEnabled": true,
+    "isMembersEnabled": true,
+    "adBannerInterval": 8,
+    "isMinigameEnabled": true,
+    "isGalleryEnabled": false,
+    "androidUpdateType": "immediate",
+    "isNewGalleryEnabled": false,
+    "adsType": "reward",
+    "isVideoCallEnabled": true,
+    "isChatEnabled": true,
+    "isTrackingPasportCard": true
+  },
+  "announcement": {
+    "id": "treasure-last-night-release",
+    "badge": "🎵 NEW RELEASE",
+    "title": "TREASURE - LAST NIGHT",
+    "description": "TREASURE's digital single 'LAST NIGHT' is out now! Open your Library to stream and read full lyrics.",
+    "image": "https://i.ytimg.com/vi/eBrvBlnhR9c/maxresdefault.jpg",
+    "rewards": [
+      {
+        "icon": "star",
+        "text": "10 Member Profiles Updated"
+      },
+      {
+        "icon": "music",
+        "text": "Full Lyrics & Trivia Ready"
+      }
+    ],
+    "cta": {
+      "label": "Open Library",
+      "action": "open_page",
+      "page": "Library"
+    }
+  },
+  "gallery": []
+}

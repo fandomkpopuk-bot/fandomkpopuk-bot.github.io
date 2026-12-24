@@ -85,6 +85,11 @@
         "page_redirect": "lngshot-stan"
     },
     {
+        "app_name": "treasure",
+        "api_dir": "treasure-api",
+        "page_redirect": "treasure-stan"
+    },
+    {
         "app_name": "Other",
         "api_dir": "global-api",
         "page_redirect": "other-stan"
