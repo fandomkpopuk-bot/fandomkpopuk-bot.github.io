@@ -2,237 +2,731 @@
   "quiz_version": 2,
   "quiz_list": [
     {
-      "id": "boy-01",
-      "youtube_id": "JSAfPh1A25E",
-      "title": "BOY",
-      "clue": "Ooh, tell me what you want from me",
-      "answer": "Jogeum deo dagawa jwo baby",
+      "id": "if-i-01",
+      "youtube_id": "qfmC3_KLtGI",
+      "title": "IF I",
+      "clue": "What if I did something that's unforgivable",
+      "answer": "Hiding my potential like it's criminal",
       "options": [
-        "Jogeum deo dagawa jwo baby",
-        "You're the only one, my treasure",
-        "Born to love ya, bona bona",
-        "Say hello to a brand new day"
+        "Jangson an ttajyeo uriga ollyeo gachigwan",
+        "Hiding my potential like it's criminal",
+        "Nae mame muldeun saekchil",
+        "Gotta lose control 'cause it's now or never"
       ]
     },
     {
-      "id": "boy-02",
-      "youtube_id": "JSAfPh1A25E",
-      "title": "BOY",
-      "clue": "Naega neoui namjaga doeeojulge",
-      "answer": "Eonjena ne gyeote isseojulge",
+      "id": "if-i-02",
+      "youtube_id": "qfmC3_KLtGI",
+      "title": "IF I",
+      "clue": "Ain't nobody ever gonna forget my name",
+      "answer": "Bullets ricochet it don't matter, I know where the battle is",
       "options": [
-        "We're going straight to you",
-        "Eonjena ne gyeote isseojulge",
-        "Byeolbit arae binnadeon uri dul",
-        "Feel the power inside"
+        "Bullets ricochet it don't matter, I know where the battle is",
+        "Nae mameun algesseo",
+        "Nallina (nallina)",
+        "Haneureul gareumyeo ireumeul nallida iseungeul jeonbu da meogeulkka?"
       ]
     },
     {
-      "id": "i-love-you-01",
-      "youtube_id": "aG3oqMui-J4",
-      "title": "I LOVE YOU",
-      "clue": "Neol saranghae, neol saranghae",
-      "answer": "Nae modeun geol da julge",
+      "id": "if-i-03",
+      "youtube_id": "qfmC3_KLtGI",
+      "title": "IF I",
+      "clue": "Mask on, brain gone, hate the game",
+      "answer": "Don't play nice",
       "options": [
-        "Nae modeun geol da julge",
-        "Pedal to the metal, jikjin",
-        "I just wanna be your boy",
-        "Under the starlight, just you and me"
+        "Don't play nice",
+        "Feel it in your chest",
+        "Zoom, zoom (So fast), zoom, zoom (So fast)",
+        "Nan daeum dangye wiro can't stop anymore"
       ]
     },
     {
-      "id": "i-love-you-02",
-      "youtube_id": "aG3oqMui-J4",
-      "title": "I LOVE YOU",
-      "clue": "Cheoeum bon sunganbuteo ppajyeobeoryeosseo",
-      "answer": "Neoui nunbit soge gadhyeobeoryeosseo",
+      "id": "if-i-04",
+      "youtube_id": "qfmC3_KLtGI",
+      "title": "IF I",
+      "clue": "I make you jump, jump",
+      "answer": "I make you jump, jump, everybody",
       "options": [
-        "Neoui nunbit soge gadhyeobeoryeosseo",
-        "Simjangi teojil deut dallyeoga",
-        "Uri hamkke kkeutkkaji ga",
-        "Follow the rhythm, feel the beat"
+        "Every day neowa (neowa) isseumyeon",
+        "I'll do anything",
+        "Guji bareonhaji mareo, I don't wanna, wanna, wanna, wanna wait",
+        "I make you jump, jump, everybody"
       ]
     },
     {
-      "id": "mmm-01",
-      "youtube_id": "fW-niLioV-0",
-      "title": "MMM",
-      "clue": "Let me treasure you, treasure you, treasure you",
-      "answer": "Mmm, mmm, mmm",
+      "id": "zoom-zoom-01",
+      "youtube_id": "nSKPJ2UmnqU",
+      "title": "ZOOM ZOOM",
+      "clue": "TREASURE is back",
+      "answer": "T-I-T-A-N, I hit the gas and get there fast, I got that",
       "options": [
-        "Mmm, mmm, mmm",
-        "Hello, hello, hello",
-        "Jikjin, jikjin, jikjin",
-        "Bona bona, bona bona"
+        "Nae haruga 1nyeoni doego",
+        "Over and over again",
+        "T-I-T-A-N, I hit the gas and get there fast, I got that",
+        "Pillyo eopseo neoman isseum mansa da okay"
       ]
     },
     {
-      "id": "mmm-02",
-      "youtube_id": "fW-niLioV-0",
-      "title": "MMM",
-      "clue": "Meomchuji ma, keep going on",
-      "answer": "Urimanui rideume matgyeo bwa",
+      "id": "zoom-zoom-02",
+      "youtube_id": "nSKPJ2UmnqU",
+      "title": "ZOOM ZOOM",
+      "clue": "Gotta lose control, we could fly forever",
+      "answer": "Just let go, feel it in your soul",
       "options": [
-        "Urimanui rideume matgyeo bwa",
-        "It's alright, jal doel geoya",
-        "Neomani nae jeonbuya",
-        "We're unstoppable tonight"
+        "Geunyeodeureun gwanyeok, simjangeul matchwo, fire, fire, fire, bang",
+        "I'm floating away-ay-ay-ay-ay",
+        "Just let go, feel it in your soul",
+        "Over and over again"
       ]
     },
     {
-      "id": "my-treasure-01",
-      "youtube_id": "95b6Xogwccg",
-      "title": "MY TREASURE",
-      "clue": "It's alright, jal doel geoya",
-      "answer": "Oneulboda naeiri deo binna",
+      "id": "zoom-zoom-03",
+      "youtube_id": "nSKPJ2UmnqU",
+      "title": "ZOOM ZOOM",
+      "clue": "Said, \"Woah,\" heavy, seting, gaesi, ready, setty, gone",
+      "answer": "Mot meomchwo get me going, get me going and I go, go, go, go",
       "options": [
-        "Oneulboda naeiri deo binna",
-        "Geochimeopsi dallyeoga ne gyeote",
-        "Oneul bamdo neoreul geuryeo bwa",
-        "Ije nae soneul jaba bwa"
+        "You gon' jump (Jump), jump",
+        "Mot meomchwo get me going, get me going and I go, go, go, go",
+        "Don't take it away-ay-ay-ay-ay",
+        "Yeah we like to party, yeah we like to party"
       ]
     },
     {
-      "id": "my-treasure-02",
-      "youtube_id": "95b6Xogwccg",
-      "title": "MY TREASURE",
-      "clue": "Don't worry, everything will be okay",
-      "answer": "Bitnaneun neol wihae noraehae",
+      "id": "zoom-zoom-04",
+      "youtube_id": "nSKPJ2UmnqU",
+      "title": "ZOOM ZOOM",
+      "clue": "I go from zero to a hundred in a minute",
+      "answer": "Neon seoneul neomeosseo nae gamjeongen eopseo limit",
       "options": [
-        "Bitnaneun neol wihae noraehae",
-        "Neoreul wihae taeonasseo nan",
-        "Gakkai wa, feel the vibe tonight",
-        "All I need is you, nae soneul jabajwo"
+        "If I, if I, if I, if I come, no doubt, they gonna",
+        "Son nochi aneulge",
+        "Jeoldae nan nochi aneulge",
+        "Neon seoneul neomeosseo nae gamjeongen eopseo limit"
       ]
     },
     {
-      "id": "jikjin-01",
-      "youtube_id": "G3IfWppzoGM",
-      "title": "JIKJIN",
-      "clue": "Neoreul hyanghae jikjin",
-      "answer": "Pedal to the metal, jikjin",
+      "id": "nally-na-01",
+      "youtube_id": "GCedXwbwMfQ",
+      "title": "NALLY-NA",
+      "clue": "Nalli-nalli-nallina we like to party",
+      "answer": "Yeah we like to party, yeah we like to party",
       "options": [
-        "Pedal to the metal, jikjin",
-        "Like King Kong, bang-bang, higher and higher",
-        "Last night, neowa naui iyagi",
-        "Oraen gidarim kkeute mannasseo"
+        "Neowa nae last night",
+        "Up in the stars, that's where we are tonight",
+        "Yeah we like to party, yeah we like to party",
+        "If I say go (Go)"
       ]
     },
     {
-      "id": "jikjin-02",
-      "youtube_id": "G3IfWppzoGM",
-      "title": "JIKJIN",
-      "clue": "No brakes, just full speed ahead",
-      "answer": "Simjang soriga keojyeoga",
+      "id": "nally-na-02",
+      "youtube_id": "GCedXwbwMfQ",
+      "title": "NALLY-NA",
+      "clue": "Guji bol pillyo eopseo jeogi nunchi",
+      "answer": "Sumjineun mara not dangerous",
       "options": [
-        "Simjang soriga keojyeoga",
-        "Urin gyeolguk useul geoya",
-        "Sesang kkeutkkaji hamkkehae",
-        "I sungan modeun geol georeobolge"
+        "Horror I got what she want, uh",
+        "Geunalbuteo jigeumkkaji micheo mothaesseotdeon mal",
+        "Sumjineun mara not dangerous",
+        "Geuge nae sesanginikka"
       ]
     },
     {
-      "id": "hello-01",
-      "youtube_id": "hGz5n2E_kWw",
-      "title": "HELLO",
-      "clue": "Where you've been all my life",
-      "answer": "Hello, hello, hello",
+      "id": "nally-na-03",
+      "youtube_id": "GCedXwbwMfQ",
+      "title": "NALLY-NA",
+      "clue": "Oneul bam (oneul bam)",
+      "answer": "Nallina (nallina)",
       "options": [
-        "Hello, hello, hello",
-        "I just wanna be your boy",
-        "You're my treasure, my treasure",
-        "Born to love ya, bona bona"
+        "If I say go (Go)",
+        "Nallina (nallina)",
+        "Nae mameun algesseo",
+        "Over and over again"
       ]
     },
     {
-      "id": "hello-02",
-      "youtube_id": "hGz5n2E_kWw",
-      "title": "HELLO",
-      "clue": "Say hello to a brand new day",
-      "answer": "Neowa na hamkkemyeon duryeopji ana",
+      "id": "nally-na-04",
+      "youtube_id": "GCedXwbwMfQ",
+      "title": "NALLY-NA",
+      "clue": "360 wanbyeokae two, bust it down",
+      "answer": "She told me naege \"ppeogi ga\" bulge mandeun Korea",
       "options": [
-        "Neowa na hamkkemyeon duryeopji ana",
-        "Meomchul su eopseo nan neo bakke molla",
-        "Haru jongil ne saenggakppuniya",
-        "Yeongwonhi nae maeum soge nama"
+        "She told me naege \"ppeogi ga\" bulge mandeun Korea",
+        "When we can live again, live again right",
+        "Dalbit arae naeireul geuryeobonda",
+        "Get up, get up, rock your body (Oh)"
       ]
     },
     {
-      "id": "bona-bona-01",
-      "youtube_id": "Vl0XJ7fbcWI",
-      "title": "BONA BONA",
-      "clue": "Born to love ya, bona bona",
-      "answer": "Neoreul wihae taeonasseo nan",
+      "id": "danger-01",
+      "youtube_id": "DIxRlfHq9Fo",
+      "title": "DANGER",
+      "clue": "Balgeoreuma sallyeo, deo ppalli dallyeo, tongue is syatgeon, ayy",
+      "answer": "Geunyeodeureun gwanyeok, simjangeul matchwo, fire, fire, fire, bang",
       "options": [
-        "Neoreul wihae taeonasseo nan",
-        "Geochimeopsi nareul heundeureo nwa",
-        "Nareul bichwojun geon baro neo",
-        "Hamkke georeoga uri hamkke"
+        "She told me naege \"ppeogi ga\" bulge mandeun Korea",
+        "Don't know where we're going but I don't even care",
+        "Geunyeodeureun gwanyeok, simjangeul matchwo, fire, fire, fire, bang",
+        "Naui sarangui gyejeol"
       ]
     },
     {
-      "id": "bona-bona-02",
-      "youtube_id": "Vl0XJ7fbcWI",
-      "title": "BONA BONA",
-      "clue": "Tteugeopge taoreuneun bulkkotcheoreom",
-      "answer": "Nae mameul sumgil su eopseo",
+      "id": "danger-02",
+      "youtube_id": "DIxRlfHq9Fo",
+      "title": "DANGER",
+      "clue": "Ibeonen eodiro gamnikka gonbangwa sawadikap segyereul naldaga jigureul tteonalkka, woah",
+      "answer": "Haneureul gareumyeo ireumeul nallida iseungeul jeonbu da meogeulkka?",
       "options": [
-        "Nae mameul sumgil su eopseo",
-        "Neoui nunbichi nareul ikkeureo",
-        "Siseoneun gojeongdwae isseo neoege",
-        "Chagaun baram bureooneun bam"
+        "Gogae heundeureo michin geot gachi",
+        "Haneureul gareumyeo ireumeul nallida iseungeul jeonbu da meogeulkka?",
+        "Pillyo eopseo neoman isseum mansa da okay",
+        "I found you, come to me"
+      ]
+    },
+    {
+      "id": "danger-03",
+      "youtube_id": "DIxRlfHq9Fo",
+      "title": "DANGER",
+      "clue": "What you want from me, pay the price for me",
+      "answer": "You're never gonna let me go, go, go, yeah",
+      "options": [
+        "And I'm ready, set, go",
+        "You're never gonna let me go, go, go, yeah",
+        "Nan oneul bam neol mosineun Romeo",
+        "Heart is confused"
+      ]
+    },
+    {
+      "id": "danger-04",
+      "youtube_id": "DIxRlfHq9Fo",
+      "title": "DANGER",
+      "clue": "Gogaegogae kkeudeok majinoseoneuro julleomgi",
+      "answer": "Gongnye buryeo heogijin nae nalkaroun songgonni?",
+      "options": [
+        "Gyeolguk neoya (neoya) neoya",
+        "Da sareureureureu",
+        "Gongnye buryeo heogijin nae nalkaroun songgonni?",
+        "Naeeojul teni naegero wayo"
+      ]
+    },
+    {
+      "id": "everything-01",
+      "youtube_id": "SP3pp3omsDM",
+      "title": "EVERYTHING",
+      "clue": "Gyejeoreul itgo pieonan jeo kkotcheoreom",
+      "answer": "Neon naege unmyeongcheoreom dagawatji (dagawatji)",
+      "options": [
+        "Sindeuldo jiltuhamyeo naege malhae",
+        "Neon naege unmyeongcheoreom dagawatji (dagawatji)",
+        "Natseoldeon geudaeui hyanggineun ije",
+        "I'm still alone, missing home"
+      ]
+    },
+    {
+      "id": "everything-02",
+      "youtube_id": "SP3pp3omsDM",
+      "title": "EVERYTHING",
+      "clue": "Saranghaneunde mwo iyuga inni?",
+      "answer": "Nae mam kkeullineun goseun it's you",
+      "options": [
+        "Nae mam kkeullineun goseun it's you",
+        "Gotta shake the ground",
+        "Nega dalla hagido jeone nege jun sarang",
+        "Joyonghan bam bonaen nal"
+      ]
+    },
+    {
+      "id": "everything-03",
+      "youtube_id": "SP3pp3omsDM",
+      "title": "EVERYTHING",
+      "clue": "Please don't fall away, ooh",
+      "answer": "I want nobody else, you're my ride or die",
+      "options": [
+        "Badajugil bara gidoro kkuk dama",
+        "Binna boyeo, my baby",
+        "My love is gravity",
+        "I want nobody else, you're my ride or die"
+      ]
+    },
+    {
+      "id": "everything-04",
+      "youtube_id": "SP3pp3omsDM",
+      "title": "EVERYTHING",
+      "clue": "Ne apeseon nan hogu",
+      "answer": "Jebal ireogo eodi gaji ma",
+      "options": [
+        "Blindly, my syopiseu jeonbu da beorim ne jonjaega imi nae outfit",
+        "That's a heart attack, that's a heart attack",
+        "Jebal ireogo eodi gaji ma",
+        "Honjaseo himdeureohaji ma"
+      ]
+    },
+    {
+      "id": "paradise-01",
+      "youtube_id": "gZNQs3jA7aE",
+      "title": "PARADISE",
+      "clue": "Tteonaboja uri eodideun eodironga (Yeah)",
+      "answer": "Seolleme jam mot iruneun ginginbam",
+      "options": [
+        "Hamkke duri gaja jukji ana",
+        "Seolleme jam mot iruneun ginginbam",
+        "Ujuui byeoreul dameun neoui",
+        "After crying on my shoulder (Crying on my shoulder)"
+      ]
+    },
+    {
+      "id": "paradise-02",
+      "youtube_id": "gZNQs3jA7aE",
+      "title": "PARADISE",
+      "clue": "Over and over again",
+      "answer": "Over and over again (Hey)",
+      "options": [
+        "Sexy, sexy, sexy, we gon' kill it, kill it",
+        "If I jump (Jump)",
+        "Over and over again (Hey)",
+        "Uriga doerira yeongyeol gori"
+      ]
+    },
+    {
+      "id": "paradise-03",
+      "youtube_id": "gZNQs3jA7aE",
+      "title": "PARADISE",
+      "clue": "Tonight, you are so beautiful",
+      "answer": "You are paradise",
+      "options": [
+        "I wanna pop, pop, baby let's get down to business",
+        "Put 'em up, put 'em up, hey, hit me one more time",
+        "Ginagin gidarimui kkeuteul hyanghaeseo",
+        "You are paradise"
+      ]
+    },
+    {
+      "id": "paradise-04",
+      "youtube_id": "gZNQs3jA7aE",
+      "title": "PARADISE",
+      "clue": "Nae soneul jaba, baby girl",
+      "answer": "Nebeoraendeu wiro here we go",
+      "options": [
+        "Oh-woah-oh-woah-oh-woah",
+        "You and me, we mean something",
+        "Jinju manyang binnadeora",
+        "Nebeoraendeu wiro here we go"
+      ]
+    },
+    {
+      "id": "now-forever-01",
+      "youtube_id": "-3NRu9GB8zs",
+      "title": "NOW FOREVER",
+      "clue": "Don't know where we're going but I don't even care",
+      "answer": "Talking like we got a million hours for wasting",
+      "options": [
+        "Talking like we got a million hours for wasting",
+        "Gotongmajeodo seuchyeo jinagajyo",
+        "I don't chase, I attract, too loud, too fast",
+        "What you want? You got it"
+      ]
+    },
+    {
+      "id": "now-forever-02",
+      "youtube_id": "-3NRu9GB8zs",
+      "title": "NOW FOREVER",
+      "clue": "The smile won't leave my face",
+      "answer": "No nothing compares to us and gravity's envious",
+      "options": [
+        "No nothing compares to us and gravity's envious",
+        "Oneul bam dareun haneul arae",
+        "Put 'em up, put 'em up, hey, hit me one more time",
+        "Sareureureureu da sareureureureu"
+      ]
+    },
+    {
+      "id": "now-forever-03",
+      "youtube_id": "-3NRu9GB8zs",
+      "title": "NOW FOREVER",
+      "clue": "It's butterflies, all the time",
+      "answer": "And I'm ready, set, go",
+      "options": [
+        "I'll never believe it, no",
+        "Mandeureo too hot, uri dulman aneun bimil",
+        "And I'm ready, set, go",
+        "Hiding my potential like it's criminal"
+      ]
+    },
+    {
+      "id": "now-forever-04",
+      "youtube_id": "-3NRu9GB8zs",
+      "title": "NOW FOREVER",
+      "clue": "Let this feeling be never over",
+      "answer": "Up in the sky, just you and I tonight",
+      "options": [
+        "Dari doeeo julge (Yosh)",
+        "Sexy, sexy, sexy, we gon' kill it, kill it",
+        "Up in the sky, just you and I tonight",
+        "Nega wonhal modeun geol dameun nan ne one of one"
+      ]
+    },
+    {
+      "id": "treasure-better-than-me-special-film-01",
+      "youtube_id": "e5llkCmysGY",
+      "title": "TREASURE - ‘BETTER THAN ME’ SPECIAL FILM",
+      "clue": "I'm still alone, missing home",
+      "answer": "Every song I hear, I'm thinking 'bout you",
+      "options": [
+        "Every song I hear, I'm thinking 'bout you",
+        "I go from zero to a hundred in a minute",
+        "Orakgarakan nalssiui mameun mollado",
+        "Sindeuldo jiltuhamyeo naege malhae"
+      ]
+    },
+    {
+      "id": "treasure-better-than-me-special-film-02",
+      "youtube_id": "e5llkCmysGY",
+      "title": "TREASURE - ‘BETTER THAN ME’ SPECIAL FILM",
+      "clue": "No matter what you say",
+      "answer": "He'll never take my place",
+      "options": [
+        "Hit 'em with a blackout",
+        "Baby, you're my treasure",
+        "He'll never take my place",
+        "Dol gatdeon nae mamdo"
+      ]
+    },
+    {
+      "id": "treasure-better-than-me-special-film-03",
+      "youtube_id": "e5llkCmysGY",
+      "title": "TREASURE - ‘BETTER THAN ME’ SPECIAL FILM",
+      "clue": "Jump through the fire and set you free?",
+      "answer": "It's obvious to see",
+      "options": [
+        "Mwodeunji haejul su isseo nega wonhandamyeon",
+        "It's obvious to see",
+        "Jeo daldo byeoldeuldo neoege jiltuhan",
+        "Yeongwonhi geudaereul haengbokage haejundago"
+      ]
+    },
+    {
+      "id": "treasure-better-than-me-special-film-04",
+      "youtube_id": "e5llkCmysGY",
+      "title": "TREASURE - ‘BETTER THAN ME’ SPECIAL FILM",
+      "clue": "(Oh) It's too much",
+      "answer": "When it's all up in my face but I just can't fight",
+      "options": [
+        "Oh, nan ne sarange sumswieo",
+        "Jeo daldo byeoldeuldo neoege jiltuhan",
+        "When it's all up in my face but I just can't fight",
+        "Nae mongmareun yoksime teojin hongsu"
+      ]
+    },
+    {
+      "id": "shock-01",
+      "youtube_id": "u_hpZueWI9g",
+      "title": "SHOCK",
+      "clue": "Bang, bang, let the drums attack",
+      "answer": "Better stay back when we hit the map",
+      "options": [
+        "Eoreo beorin deut",
+        "Better stay back when we hit the map",
+        "Modeun geol jeonbu da",
+        "I make 'em jump, jump"
+      ]
+    },
+    {
+      "id": "shock-02",
+      "youtube_id": "u_hpZueWI9g",
+      "title": "SHOCK",
+      "clue": "We the stun gun, shot ya droppin' dead, teolsseok",
+      "answer": "Son tte statice cheolsseok, nallyeobeoryeo detonate, firework",
+      "options": [
+        "Nalli-nalli-nallina we like to party",
+        "One, two, three, four",
+        "Gotta shake the ground",
+        "Son tte statice cheolsseok, nallyeobeoryeo detonate, firework"
+      ]
+    },
+    {
+      "id": "shock-03",
+      "youtube_id": "u_hpZueWI9g",
+      "title": "SHOCK",
+      "clue": "We bring the shock, shock",
+      "answer": "We make you shock, sho-shock, sho-shock",
+      "options": [
+        "Da noganaerige Yeah",
+        "We make you shock, sho-shock, sho-shock",
+        "Tamnaeji ma namui tteogeul",
+        "Gijeok gateun neol mannago (Ooh)"
+      ]
+    },
+    {
+      "id": "shock-04",
+      "youtube_id": "u_hpZueWI9g",
+      "title": "SHOCK",
+      "clue": "(Blow up) Don't have enemies, heulleoneomchiji feel my energy",
+      "answer": "(We power up) Bass thump the bomb, three, two, one",
+      "options": [
+        "Geunyeodeureun gwanyeok, simjangeul matchwo, fire, fire, fire, bang",
+        "(We power up) Bass thump the bomb, three, two, one",
+        "That's a heart attack, that's a heart attack",
+        "Dallyeo run, run, run, run, run (Go, go, go, let's go)"
       ]
     },
     {
       "id": "king-kong-01",
-      "youtube_id": "kYvVq8u_V2E",
+      "youtube_id": "RiLdxgHYzU8",
       "title": "KING KONG",
-      "clue": "Like King Kong, bang-bang, simjangi ttwieo",
-      "answer": "Geochimeopsi nareul heundeureo nwa",
+      "clue": "Girl, you so fire",
+      "answer": "Nae simjie on it (Yeah, huh)",
       "options": [
-        "Geochimeopsi nareul heundeureo nwa",
-        "Unmyeongcheoreom kkeullyeoga",
-        "Ije soneul nochi aneulge",
-        "Keuge sori chyeo bwa sesange"
+        "Nae simjie on it (Yeah, huh)",
+        "Nune bageun crystal, yeah, yeah",
+        "Who that animal? I'm a bissan animal",
+        "Neukkimi up, ollawa"
       ]
     },
     {
       "id": "king-kong-02",
-      "youtube_id": "kYvVq8u_V2E",
+      "youtube_id": "RiLdxgHYzU8",
       "title": "KING KONG",
-      "clue": "We're unstoppable tonight",
-      "answer": "Feel the power inside",
+      "clue": "Now we gotta get our game on",
+      "answer": "Gotta shake the ground",
       "options": [
-        "Feel the power inside",
-        "Follow the rhythm, feel the beat",
-        "Hold up, wait a minute, listen to my heart",
-        "Under the starlight, just you and me"
+        "Gotta shake the ground",
+        "Turned my shadow into halo",
+        "Every day neowa (neowa) isseumyeon",
+        "Nae mame muldeun saekchil"
+      ]
+    },
+    {
+      "id": "king-kong-03",
+      "youtube_id": "RiLdxgHYzU8",
+      "title": "KING KONG",
+      "clue": "Nega wonhandaero olla kkokjitjeom, uh",
+      "answer": "Hamkke duri gaja jukji ana",
+      "options": [
+        "Jeo byeorirado ttajulge",
+        "I make you jump, jump",
+        "Hamkke duri gaja jukji ana",
+        "Dying, dying, dying, dying, dying, dying for you"
+      ]
+    },
+    {
+      "id": "king-kong-04",
+      "youtube_id": "RiLdxgHYzU8",
+      "title": "KING KONG",
+      "clue": "I'm holding (I'm waiting)",
+      "answer": "I'm running (I'm fading)",
+      "options": [
+        "Said, \"Woah,\" heavy, seting, gaesi, ready, setty, gone",
+        "One shot, blackout, flatline",
+        "Mot neukkin yeongpotideul jari biwo jeori ga",
+        "I'm running (I'm fading)"
+      ]
+    },
+    {
+      "id": "yellow-01",
+      "youtube_id": "ynQ9clpw3GY",
+      "title": "YELLOW",
+      "clue": "Neoui misoreul cheoeum bon geunare",
+      "answer": "Maeumi muldeuneun ge neukkyeojyeosseo",
+      "options": [
+        "Movin' to the left",
+        "Talking like we got a million hours for wasting",
+        "Maeumi muldeuneun ge neukkyeojyeosseo",
+        "Misoreul geuryeo gayo"
+      ]
+    },
+    {
+      "id": "yellow-02",
+      "youtube_id": "ynQ9clpw3GY",
+      "title": "YELLOW",
+      "clue": "Nae mam saekkkareun",
+      "answer": "YELLOW, YELLOW, YELLOW",
+      "options": [
+        "I'd hit the pause button",
+        "Nawa chumchuneun baramdo",
+        "I'm floating away-ay-ay-ay-ay",
+        "YELLOW, YELLOW, YELLOW"
+      ]
+    },
+    {
+      "id": "yellow-03",
+      "youtube_id": "ynQ9clpw3GY",
+      "title": "YELLOW",
+      "clue": "Eonjebuteonga neol mannagoseoya",
+      "answer": "Memareun mam deulkkotcheoreom pieonasseo nan",
+      "options": [
+        "Do it, here we go, bass drum",
+        "Hamkke duri gaja jukji ana",
+        "Memareun mam deulkkotcheoreom pieonasseo nan",
+        "You drive me crazy"
+      ]
+    },
+    {
+      "id": "yellow-04",
+      "youtube_id": "ynQ9clpw3GY",
+      "title": "YELLOW",
+      "clue": "Everything all right",
+      "answer": "Uri durui haengjin",
+      "options": [
+        "Oneureun oneurigo naeil geokjeongeun jibeochiwo",
+        "Son nochi aneulge",
+        "Uri durui haengjin",
+        "Na yeogi ne yeope isseulge"
+      ]
+    },
+    {
+      "id": "saruru-01",
+      "youtube_id": "pGo1QUXoBy8",
+      "title": "SARURU",
+      "clue": "Himdeureojil ttaen",
+      "answer": "Hangsang nareul bulleojullae",
+      "options": [
+        "I'm lost in the colours, perfection uncovered",
+        "Movin' to the left",
+        "Hangsang nareul bulleojullae",
+        "Got sparks runnin' through my veins"
+      ]
+    },
+    {
+      "id": "saruru-02",
+      "youtube_id": "pGo1QUXoBy8",
+      "title": "SARURU",
+      "clue": "Neomu gwiyeoun geol",
+      "answer": "Jeoldae nan nochi aneulge",
+      "options": [
+        "They yelling and yelling in fear",
+        "Jeoldae nan nochi aneulge",
+        "Every song I hear, I'm thinking 'bout you",
+        "Neon naege unmyeongcheoreom dagawatji (dagawatji)"
+      ]
+    },
+    {
+      "id": "saruru-03",
+      "youtube_id": "pGo1QUXoBy8",
+      "title": "SARURU",
+      "clue": "Kkongkkong eoreobuteun momdo",
+      "answer": "Gudeobeorin maeumdo",
+      "options": [
+        "Nega wonhandaero olla kkokjitjeom, uh",
+        "One shot, blackout, flatline",
+        "Gudeobeorin maeumdo",
+        "Heart cold, head strong, got the fame"
+      ]
+    },
+    {
+      "id": "saruru-04",
+      "youtube_id": "pGo1QUXoBy8",
+      "title": "SARURU",
+      "clue": "Orakgarakan nalssiui mameun mollado",
+      "answer": "Nae mameun algesseo",
+      "options": [
+        "Jump through the fire and set you free?",
+        "Talking like we got a million hours for wasting",
+        "Yeah we like to party, yeah we like to party",
+        "Nae mameun algesseo"
+      ]
+    },
+    {
+      "id": "whatever-whenever-01",
+      "youtube_id": "TZAiytYTBHY",
+      "title": "WHATEVER, WHENEVER",
+      "clue": "Meonameon gireul georeo dochakan",
+      "answer": "Geudaeran jongchakji",
+      "options": [
+        "Nalli-nalli-nallina we like to party",
+        "Turned my shadow into halo",
+        "Badajugil bara gidoro kkuk dama",
+        "Geudaeran jongchakji"
+      ]
+    },
+    {
+      "id": "whatever-whenever-02",
+      "youtube_id": "TZAiytYTBHY",
+      "title": "WHATEVER, WHENEVER",
+      "clue": "Yeongwonhi geudaereul haengbokage haejundago",
+      "answer": "Amuri himdeun nari wado",
+      "options": [
+        "One, two, three, four",
+        "Amuri himdeun nari wado",
+        "Hangsang nareul bulleojullae",
+        "My love is gravity"
+      ]
+    },
+    {
+      "id": "whatever-whenever-03",
+      "youtube_id": "TZAiytYTBHY",
+      "title": "WHATEVER, WHENEVER",
+      "clue": "Modeun geol jeonbu da",
+      "answer": "Naeeojul teni naegero wayo",
+      "options": [
+        "Naeeojul teni naegero wayo",
+        "Nae mam kkeullineun goseun it's you",
+        "Neon seoneul neomeosseo nae gamjeongen eopseo limit",
+        "Movin' to the left"
+      ]
+    },
+    {
+      "id": "whatever-whenever-04",
+      "youtube_id": "TZAiytYTBHY",
+      "title": "WHATEVER, WHENEVER",
+      "clue": "Mameun ne sarangeul bochae",
+      "answer": "Aejiganhan gamjeongiram neomgyeotgetji But",
+      "options": [
+        "Aejiganhan gamjeongiram neomgyeotgetji But",
+        "Geureonde neoneun ttan goseul bwa, na",
+        "'Cause I'm better under pressure (Ah-ah)",
+        "Sarangeul alge doen geon modu ne deok"
       ]
     },
     {
       "id": "last-night-01",
-      "youtube_id": "eBrvBlnhR9c",
+      "youtube_id": "cJ_qROVBUZ8",
       "title": "LAST NIGHT",
-      "clue": "Last night, neowa hamkke haessdeon geu bam",
-      "answer": "Byeolbit arae binnadeon uri dul",
+      "clue": "Bamhaneul soge jeo byeol hana",
+      "answer": "Yudok dotboige binna",
       "options": [
-        "Byeolbit arae binnadeon uri dul",
-        "Neol hyanghan nae mameun meomchuji ana",
-        "Kkeutkkaji neol jikyeojulge",
-        "Neol hyanghae dallyeoganeun i gil"
+        "Yudok dotboige binna",
+        "Oh, I need you, babe",
+        "He ain't better than me (No)",
+        "Cheot mannamin geotcheoreom seollege uri"
       ]
     },
     {
       "id": "last-night-02",
-      "youtube_id": "eBrvBlnhR9c",
+      "youtube_id": "cJ_qROVBUZ8",
       "title": "LAST NIGHT",
-      "clue": "Dasi hanbeon geu nallo doragago sipeo",
-      "answer": "Under the starlight, just you and me",
+      "clue": "Naneun neoui geu yeommoseubi byeolboda",
+      "answer": "Binna boyeo, my baby",
       "options": [
-        "Under the starlight, just you and me",
-        "We're going straight to you",
-        "Hello, hello, my love",
-        "You're the only one, my treasure"
+        "Feel it in your chest",
+        "Binna boyeo, my baby",
+        "I make 'em jump, jump",
+        "La-la-la-la-la-la-la-la-la-la-la-la"
+      ]
+    },
+    {
+      "id": "last-night-03",
+      "youtube_id": "cJ_qROVBUZ8",
+      "title": "LAST NIGHT",
+      "clue": "Jeo byeorirado ttajulge",
+      "answer": "Yeah, uriui seolletdeon bam",
+      "options": [
+        "Yeah, uriui seolletdeon bam",
+        "I love this gravity",
+        "Whenever you, you want",
+        "Dallyeo run, run, run, run, run (Go, go, go, let's go)"
+      ]
+    },
+    {
+      "id": "last-night-04",
+      "youtube_id": "cJ_qROVBUZ8",
+      "title": "LAST NIGHT",
+      "clue": "Badajugil bara gidoro kkuk dama",
+      "answer": "Nan oneul bam neol mosineun Romeo",
+      "options": [
+        "Nan oneul bam neol mosineun Romeo",
+        "Wanna get some more (Break it down now)",
+        "You say go (Go)",
+        "'Cause we're up in spa-a-a-a-ace"
       ]
     }
   ],
