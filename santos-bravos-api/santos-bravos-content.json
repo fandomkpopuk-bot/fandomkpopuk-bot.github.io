@@ -258,7 +258,7 @@
     "isMinigameEnabled": true,
     "isGalleryEnabled": false,
     "androidUpdateType": "immediate",
-    "isNewGalleryEnabled": false,
+    "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
@@ -286,5 +286,51 @@
       "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
     }
   },
-  "gallery": []
+  "gallery": [
+    {
+      "title": "DUAL Gallery 1",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_EP_Cover.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/STBV_DUAL_concept_photo_Kenneth_1-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Kenneth_02.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Gabi_Alejandro_Kenneth.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Gabi.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Drew.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/STBV_DUAL_concept_photo_Drew_1-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/Site-favicon.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Kauê_02.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_BTS_-_Alejandro_02.webp"
+      ]
+    },
+    {
+      "title": "DUAL Gallery 2",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/DUAL_BTS_-_Drew_02.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/DUAL_Physical_Version_Contents_2.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/STBV_DUAL_concept_photo_Gabi_1-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/Santos_Bravos_Wordmark.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/DUAL_Physical_Version_Tracklist.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/STBV_DUAL_concept_photo_Alejandro_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/STBV_DUAL_concept_photo_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/DUAL_Logo.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/STBV_DUAL_concept_photo_Gabi_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-2/STBV_DUAL_concept_photo_1-1.webp"
+      ]
+    },
+    {
+      "title": "DUAL Gallery 3",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/STBV_DUAL_concept_photo_1-2.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/STBV_DUAL_concept_photo_Kauê_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/DUAL_Physical_Version_Inclusions_Preview.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/DUAL_BTS_-_SANTOS_BRAVOS.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/DUAL_Physical_Version_Contents_1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/DUAL_BTS_-_Drew_Kauê.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/STBV_DUAL_concept_photo_Kenneth_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/STBV_DUAL_concept_photo_Drew_2-1.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/DUAL_BTS_-_Kauê.webp",
+        "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-3/STBV_DUAL_concept_photo_2-2.webp"
+      ]
+    }
+  ]
 }
