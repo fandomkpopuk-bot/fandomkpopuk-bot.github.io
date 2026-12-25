@@ -285,35 +285,113 @@
     "isMinigameEnabled": true,
     "isGalleryEnabled": false,
     "androidUpdateType": "immediate",
-    "isNewGalleryEnabled": false,
+    "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "straykids-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New Stray Kids Gallery Photos",
+    "description": "Fresh Stray Kids teaser images and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-1pjuxq-2.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "Stray Kids 'SUIATSU' Teaser Images"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "Dicon by Dispatch - Stray Kids for D'FESTA THE ORIGIN Issue Covers"
+      },
+      {
+        "icon": "sparkles",
+        "text": "Latest member live photos"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "gallery": [
+    {
+      "title": "Stray Kids 'SUIATSU' Teaser Images",
+      "api_url": "https://kpopping.com/kpics/stray-kids-suiatsu-teaser-images",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1790978062101-vtq7qf-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1790978062113-n32twu-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-2r9227-4.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-2szlx6-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-4fcezf-6.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-5ndiym-7.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-bu6v0c-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-defwkp-5.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-f22h8w-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791218051177-ol8250-3.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-cznkod-6.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-e1y794-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-eybug9-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-hyl94p-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-ic0jlp-7.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-rurn1p-4.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-xaskvi-5.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791384541846-yxf0s3-3.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791553998932-66wa6p-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791553998932-mh5o0s-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791553998932-yt3fva-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1791554141492-jri3i9-3.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-1zqypm-12.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-3rmdv9-5.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-4fmduz-11.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-8jhjmf-6.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-8npn8x-10.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-8r9ghy-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-fgx4g8-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-jd33zf-14.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-jtkln7-9.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-odbf5a-13.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-pw2t61-15.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-q97mp9-8.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-qj2fzz-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-svkp5r-7.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-tasapl-3.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-suiatsu-teaser-images/1792118552120-x3tulh-4.webp"
+      ]
+    },
+    {
+      "title": "Dicon by Dispatch - Stray Kids for D'FESTA THE ORIGIN Issue Covers",
+      "api_url": "https://kpopping.com/kpics/dicon-by-dispatch-stray-kids-for-dfesta-the-origin-issue-covers",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-1586km-10.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-1pjuxq-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-39tprx-7.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-btozg9-11.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-c4o2if-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-dhg8b9-9.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-gdfw9c-6.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-jdk5ec-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-scl6xs-3.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-uue5my-8.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-veql83-5.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769335121-vzcnzs-4.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-1ln6ps-6.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-2xif9j-11.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-36bvgm-5.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-c175po-4.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-fguwvz-0.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-hr3za8-7.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-i6xj41-10.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-pwo7qf-9.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-ug89od-2.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-unoz4m-1.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-vg07f2-8.webp",
+        "https://fandomkpopuk-bot.github.io/straykids-asset/dicon-by-dispatch-stray-kids-for-d-festa-the-origin-issue-covers/1793769525575-yhrcwq-3.webp"
+      ]
+    },
     {
       "title": "261007 Felix Instagram Update",
       "api_url": "https://kpopping.com/kpics/261007-felix-instagram-update",

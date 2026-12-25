@@ -2200,6 +2200,22 @@
       "youtube_id": "nzI3QSotFtM",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/nzI3QSotFtM.mp3",
       "image": "https://i.ytimg.com/vi/nzI3QSotFtM/maxresdefault.jpg"
+    },
+    {
+      "title": "NOTHING LEFT",
+      "release_date": "2026-12-25",
+      "album": "-",
+      "artist": "ATEEZ",
+      "tags": [
+        "ateez"
+      ],
+      "latin_lyric": null,
+      "korean_lyric": null,
+      "english_lyric": null,
+      "popularity": 46000,
+      "youtube_id": "JYsuIfz0Qis",
+      "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/JYsuIfz0Qis.mp3",
+      "image": "https://i.ytimg.com/vi/JYsuIfz0Qis/maxresdefault.jpg"
     }
   ]
 }
