@@ -150,25 +150,29 @@
     }
   ],
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "katseye-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New KATSEYE Gallery Photos",
+    "description": "Fresh KATSEYE Instagram updates and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/katseye-asset/261125-katseye-instagram-update/1795584325289-62gqrr-0.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "261125 KATSEYE Instagram Update"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "261025 KATSEYE at THE WILDWORLD TOUR in New York"
+      },
+      {
+        "icon": "image",
+        "text": "260919 KATSEYE SNS Update"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "config": {

@@ -239,25 +239,29 @@
     }
   ],
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "babymonster-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New BABYMONSTER Gallery Photos",
+    "description": "Fresh BABYMONSTER Instagram updates and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796372618456-bmpnxa-2.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "261204 Babymonster Instagram Update [B-MOMENT]"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "261214 BABYMONSTER for adidas adiSignature Collection"
+      },
+      {
+        "icon": "image",
+        "text": "(SCAN) BABYMONSTER \"CHOOM\" Album"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "config": {
@@ -287,6 +291,45 @@
     "isTrackingPasportCard": true
   },
   "gallery": [
+    {
+      "title": "261204 Babymonster Instagram Update [B-MOMENT]",
+      "api_url": "https://kpopping.com/kpics/261204-babymonster-instagram-update-b-moment",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796372618456-bmpnxa-2.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796372618456-u0val3-1.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796372618456-vivall-0.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880478-e9oyo1-0.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-1ijkxs-6.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-57xg72-2.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-7tmnlt-8.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-81q1o8-1.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-8fi6cd-9.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-gv13zv-12.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-i55wgy-3.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-k1zjrs-7.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-l9tsnk-13.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-ll2zsf-5.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-mf6apt-4.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-vyys6p-10.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-zcumdt-14.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796373880479-zpubs4-11.webp"
+      ]
+    },
+    {
+      "title": "261214 BABYMONSTER for adidas adiSignature Collection",
+      "api_url": "https://kpopping.com/kpics/261214-babymonster-for-adidas-adisignature-collection",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-6t2tzx-6.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-8awybt-3.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-8lhz5r-5.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-aditra-1.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-fgmdz3-0.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-jmxm2y-2.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-r908nj-4.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-sh64vk-7.webp",
+        "https://fandomkpopuk-bot.github.io/babymonster-asset/261214-babymonster-for-adidas-adisignature-collection/1797248176813-xitdni-8.webp"
+      ]
+    },
     {
       "title": "(SCAN) BABYMONSTER \"CHOOM\" Album",
       "api_url": "https://kpopping.com/kpics/scan-babymonster-choom-album",

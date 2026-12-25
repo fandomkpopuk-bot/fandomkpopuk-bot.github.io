@@ -236,25 +236,29 @@
     ]
   },
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "hearts2hearts-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New Hearts2Hearts Gallery Photos",
+    "description": "Fresh Hearts2Hearts Instagram updates and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-0at9tw-5.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "261225 Hearts2Hearts Instagram Updates"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "261213 Hearts2Hearts Instagram Updates"
+      },
+      {
+        "icon": "image",
+        "text": "261218 MAMA Awards Twitter Update with Hearts2Hearts"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "news_list": [
@@ -323,6 +327,95 @@
   },
   "gallery": [
     {
+      "title": "261225 Hearts2Hearts Instagram Updates",
+      "api_url": "https://kpopping.com/kpics/261225-hearts2hearts-instagram-updates",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-0at9tw-5.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-1gaygh-14.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-4cui63-8.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-5eib9s-13.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-6qclm8-12.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-6swum3-27.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-778obm-10.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-b349j7-6.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-dwphy3-17.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-fwpo96-2.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-gecyy0-1.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-h23i8n-24.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-hyml8w-23.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-i3ry3u-0.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-iybc6i-29.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-m0jg09-31.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-o135l5-28.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-obuavc-18.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-p368im-15.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-qtsynp-30.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-r7t9se-21.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-s20cys-9.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-s76oj4-19.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-s8ngxx-26.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-sf3j52-11.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-tg7ov8-7.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-v82nmx-20.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-x36c9d-4.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-x7t87u-16.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-xmgd4z-25.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-ymimgk-3.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261225-hearts2hearts-instagram-updates/1798131107639-z9voec-22.webp"
+      ]
+    },
+    {
+      "title": "261213 Hearts2Hearts Instagram Updates",
+      "api_url": "https://kpopping.com/kpics/261213-hearts2hearts-instagram-updates",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-00tbma-6.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-21f331-5.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-2d12sw-20.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-2jg7af-7.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-4pes68-2.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-5ymliu-4.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-auzxtm-1.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-ee4r87-10.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-g29fcv-18.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-hg60pf-15.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-rajy4m-12.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-rphxrg-17.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-sfl5ym-14.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-svmohn-13.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-sw3kn0-16.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-ui2743-0.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-uwqpoj-8.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-xfpmyy-19.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-xsqguw-3.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261213-hearts2hearts-instagram-updates/1797094743338-ymsvc2-9.webp"
+      ]
+    },
+    {
+      "title": "261218 MAMA Awards Twitter Update with Hearts2Hearts",
+      "api_url": "https://kpopping.com/kpics/261218-mama-awards-twitter-update-with-hearts2hearts",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-09jb09-18.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-1qi6jt-11.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-39ucvc-0.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-3emfcr-9.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-60kyn7-3.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-9ftsa0-13.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-bd23eg-7.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-h3wos8-16.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-hquake-14.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-hvuqzp-15.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-n120xy-2.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-pdt35n-17.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-rmhee5-1.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-rmhi4n-4.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-umgcdm-8.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-y9b2zf-5.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-yzpbzm-10.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-z4rlyf-12.webp",
+        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261218-mama-awards-twitter-update-with-hearts2hearts/1797605985505-z9zaiy-6.webp"
+      ]
+    },
+    {
       "title": "261005 Jiwoo in New York",
       "api_url": "https://kpopping.com/kpics/261005-jiwoo-in-new-york",
       "photo_collection": [
@@ -335,30 +428,6 @@
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-jiwoo-in-new-york/1791301123116-dny33i-6.webp",
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-jiwoo-in-new-york/1791301123116-badhoh-7.webp",
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-jiwoo-in-new-york/1791301123116-w30da0-8.webp"
-      ]
-    },
-    {
-      "title": "261005 Ian in New York",
-      "api_url": "https://kpopping.com/kpics/261005-ian-in-new-york",
-      "photo_collection": [
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-ahetxt-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-v5cotn-1.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-1e9wt9-2.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-f60fvd-3.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-qkpg7w-4.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-iu6wea-5.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-7ngsva-6.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302223919-hzqkrz-7.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302307153-6g1adz-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791302307153-kbtrid-1.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791311421379-kowcp1-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-b44qm3-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-c5cugd-1.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-y0hj8z-2.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-hdsox0-3.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-ybafr9-4.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-jzpwmw-5.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/261005-ian-in-new-york/1791384604530-girst2-6.webp"
       ]
     },
     {
@@ -381,91 +450,6 @@
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260918-mnet-plus-twitter-update-with-hearts2hearts/1789743998911-vzic5m-7.webp",
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260918-mnet-plus-twitter-update-with-hearts2hearts/1789743998911-xycdr3-14.webp",
         "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260918-mnet-plus-twitter-update-with-hearts2hearts/1789743998911-zp5k8k-5.webp"
-      ]
-    },
-    {
-      "title": "260910 Kia Instagram Update with Hearts2Hearts Moonride Behind Photos",
-      "api_url": "https://kpopping.com/kpics/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos",
-      "photo_collection": [
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133728-swsagx-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-41e396-14.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-71anuo-12.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-7ps81n-2.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-9yiz13-4.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-c9ylyf-10.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-ei5d3z-11.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-eyk62d-9.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-j38bic-13.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-kv6api-6.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-lmu97s-8.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-o3m2h9-5.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-ogqq1r-15.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-qtc2jp-3.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-rz3tt5-16.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-uxlqbo-17.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-v2hfp5-7.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-vn4aoh-18.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-xxgbzq-19.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260910-kia-instagram-update-with-hearts2hearts-moonride-behind-photos/1789079133729-zafpyi-1.webp"
-      ]
-    },
-    {
-      "title": "260908 Hearts2Hearts Instagram Update",
-      "api_url": "https://kpopping.com/kpics/260908-hearts2hearts-instagram-update",
-      "photo_collection": [
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-00yow3-1.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-10thwz-21.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-461b9f-4.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-4w7epf-29.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-8kzitf-23.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-a4wv4l-26.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-ah1qva-12.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-amaj4m-6.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-bsmq4a-11.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-bu4bxl-15.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-e0xgg0-28.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-efiodm-25.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-hlrfcy-31.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-iflhcl-30.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-jr8kbw-16.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-keh7qq-19.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-kiq3cq-18.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-mikgw6-14.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-mprbkk-7.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-o6wwj3-17.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-ozfhsw-24.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-q0h9yr-2.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-q96lxg-13.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-qfqk3l-10.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-sptqdp-5.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-u6gm1m-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-uo0def-8.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-uvxh8v-3.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-x1drcq-22.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-xgbjz4-20.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-ycw364-27.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260908-hearts2hearts-instagram-update/1788859561318-yp1u30-9.webp"
-      ]
-    },
-    {
-      "title": "260920 Hearts2Hearts Instagram Update",
-      "api_url": "https://kpopping.com/kpics/260920-hearts2hearts-instagram-update",
-      "photo_collection": [
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-v1g4qy-0.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-2puoh0-1.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-7g5xdo-2.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-vjtcly-3.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-16tkys-4.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-t9r356-5.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-k2rhr2-6.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-qwf5y0-7.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-uof1qr-8.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-vecesv-9.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-6xfcmu-10.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-itj11o-11.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-hj80tz-12.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-mm868y-13.webp",
-        "https://fandomkpopuk-bot.github.io/hearts2hearts-asset/260920-hearts2hearts-instagram-update/1789907985425-itx70a-14.webp"
       ]
     }
   ]

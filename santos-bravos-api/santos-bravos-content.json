@@ -265,25 +265,29 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "santos-bravos-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New Santos Bravos Gallery Photos",
+    "description": "Fresh Santos Bravos Instagram updates and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_EP_Cover.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "DUAL Gallery 1"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "DUAL Gallery 2"
+      },
+      {
+        "icon": "image",
+        "text": "DUAL Gallery 3"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "gallery": [
