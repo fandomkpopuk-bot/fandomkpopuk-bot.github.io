@@ -290,15 +290,25 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "the-fans-lngshot-app-release",
-    "badge": "🚀 NEW APP RELEASE",
-    "title": "The Fans : LNGSHOT",
-    "description": "The Fans : LNGSHOT is now available on Google Play! Download now to explore LNGSHOT songs, lyrics, member profiles, news, and trivia.",
-    "image": "https://i.ytimg.com/vi/jvsm7OPyPoI/sddefault.jpg",
+    "id": "treasure-new-app-launch-2026",
+    "badge": "✨ NEW APP",
+    "title": "TREASURE Stan App is Out Now!",
+    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
+    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "rewards": [
+      {
+        "icon": "music",
+        "text": "Full TREASURE Songs & Lyrics"
+      },
+      {
+        "icon": "star",
+        "text": "10 Member Profiles & Quiz"
+      }
+    ],
     "cta": {
       "label": "Download Now",
       "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.ive.uk"
+      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
     }
   },
   "gallery": [

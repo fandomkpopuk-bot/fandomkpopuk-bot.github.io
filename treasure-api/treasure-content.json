@@ -439,25 +439,25 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "treasure-last-night-release",
-    "badge": "🎵 NEW RELEASE",
-    "title": "TREASURE - LAST NIGHT",
-    "description": "TREASURE's digital single 'LAST NIGHT' is out now! Open your Library to stream and read full lyrics.",
-    "image": "https://i.ytimg.com/vi/eBrvBlnhR9c/maxresdefault.jpg",
+    "id": "treasure-new-app-launch-2026",
+    "badge": "✨ NEW APP",
+    "title": "TREASURE Stan App is Out Now!",
+    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
+    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
     "rewards": [
       {
-        "icon": "star",
-        "text": "10 Member Profiles Updated"
+        "icon": "music",
+        "text": "Full TREASURE Songs & Lyrics"
       },
       {
-        "icon": "music",
-        "text": "Full Lyrics & Trivia Ready"
+        "icon": "star",
+        "text": "10 Member Profiles & Quiz"
       }
     ],
     "cta": {
-      "label": "Open Library",
-      "action": "open_page",
-      "page": "Library"
+      "label": "Download Now",
+      "action": "open_url",
+      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
     }
   },
   "gallery": []
