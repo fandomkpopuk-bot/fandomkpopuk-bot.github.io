@@ -146,26 +146,30 @@
     "verifiedText": "Verified Artist"
   },
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "chat-idol-available-2026",
+    "badge": "💬 Chat",
+    "title": "Chat With Your Idol Is Back!",
+    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "message-circle",
+        "text": "Chat with your idol anytime"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "sparkles",
+        "text": "Fresh replies waiting for you"
+      },
+      {
+        "icon": "heart",
+        "text": "Make their day — and yours"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
-    }
+      "label": "Start Chatting",
+      "action": "open_page",
+      "page": "Home"
+    },
+    "image": "https://fandomkpopuk-bot.github.io/bts-asset/bts-normal-mv-photo-sketch/1789798447143-055gyo-1.webp"
   },
   "config": {
     "isAdsEnabled": true,
@@ -190,7 +194,7 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": false,
+    "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "news_list": [

@@ -239,30 +239,30 @@
     }
   ],
   "announcement": {
-    "id": "babymonster-gallery-update-2026-12",
-    "badge": "📸 Gallery",
-    "title": "New BABYMONSTER Gallery Photos",
-    "description": "Fresh BABYMONSTER Instagram updates and live photos are now available in the gallery. Take a look!",
-    "image": "https://fandomkpopuk-bot.github.io/babymonster-asset/261204-babymonster-instagram-update-b-moment/1796372618456-bmpnxa-2.webp",
+    "id": "chat-idol-available-2026",
+    "badge": "💬 Chat",
+    "title": "Chat With Your Idol Is Back!",
+    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
     "rewards": [
       {
-        "icon": "image",
-        "text": "261204 Babymonster Instagram Update [B-MOMENT]"
+        "icon": "message-circle",
+        "text": "Chat with your idol anytime"
       },
       {
-        "icon": "image",
-        "text": "261214 BABYMONSTER for adidas adiSignature Collection"
+        "icon": "sparkles",
+        "text": "Fresh replies waiting for you"
       },
       {
-        "icon": "image",
-        "text": "(SCAN) BABYMONSTER \"CHOOM\" Album"
+        "icon": "heart",
+        "text": "Make their day — and yours"
       }
     ],
     "cta": {
-      "label": "View Gallery",
+      "label": "Start Chatting",
       "action": "open_page",
-      "page": "Gallery"
-    }
+      "page": "Home"
+    },
+    "image": "https://kprofiles.com/wp-content/uploads/2022/12/Ruka-4.jpg"
   },
   "config": {
     "isAdsEnabled": true,
@@ -287,7 +287,7 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": false,
+    "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "gallery": [

@@ -261,34 +261,34 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": false,
+    "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "santos-bravos-gallery-update-2026-12",
-    "badge": "📸 Gallery",
-    "title": "New Santos Bravos Gallery Photos",
-    "description": "Fresh Santos Bravos Instagram updates and live photos are now available in the gallery. Take a look!",
-    "image": "https://fandomkpopuk-bot.github.io/santos-bravos-asset/dual-gallery-1/DUAL_EP_Cover.webp",
+    "id": "chat-idol-available-2026",
+    "badge": "💬 Chat",
+    "title": "Chat With Your Idol Is Back!",
+    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
     "rewards": [
       {
-        "icon": "image",
-        "text": "DUAL Gallery 1"
+        "icon": "message-circle",
+        "text": "Chat with your idol anytime"
       },
       {
-        "icon": "image",
-        "text": "DUAL Gallery 2"
+        "icon": "sparkles",
+        "text": "Fresh replies waiting for you"
       },
       {
-        "icon": "image",
-        "text": "DUAL Gallery 3"
+        "icon": "heart",
+        "text": "Make their day — and yours"
       }
     ],
     "cta": {
-      "label": "View Gallery",
+      "label": "Start Chatting",
       "action": "open_page",
-      "page": "Gallery"
-    }
+      "page": "Home"
+    },
+    "image": "https://kprofiles.com/wp-content/uploads/2026/01/drew-1-533x800.webp"
   },
   "gallery": [
     {

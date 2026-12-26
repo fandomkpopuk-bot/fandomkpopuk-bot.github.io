@@ -150,30 +150,30 @@
     }
   ],
   "announcement": {
-    "id": "katseye-gallery-update-2026-12",
-    "badge": "📸 Gallery",
-    "title": "New KATSEYE Gallery Photos",
-    "description": "Fresh KATSEYE Instagram updates and live photos are now available in the gallery. Take a look!",
-    "image": "https://fandomkpopuk-bot.github.io/katseye-asset/261125-katseye-instagram-update/1795584325289-62gqrr-0.webp",
+    "id": "chat-idol-available-2026",
+    "badge": "💬 Chat",
+    "title": "Chat With Your Idol Is Back!",
+    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
     "rewards": [
       {
-        "icon": "image",
-        "text": "261125 KATSEYE Instagram Update"
+        "icon": "message-circle",
+        "text": "Chat with your idol anytime"
       },
       {
-        "icon": "image",
-        "text": "261025 KATSEYE at THE WILDWORLD TOUR in New York"
+        "icon": "sparkles",
+        "text": "Fresh replies waiting for you"
       },
       {
-        "icon": "image",
-        "text": "260919 KATSEYE SNS Update"
+        "icon": "heart",
+        "text": "Make their day — and yours"
       }
     ],
     "cta": {
-      "label": "View Gallery",
+      "label": "Start Chatting",
       "action": "open_page",
-      "page": "Gallery"
-    }
+      "page": "Home"
+    },
+    "image": "https://fandomkpopuk-bot.github.io/katseye-asset/260723-katseye-instagram-update/1787522359957-mcph3j-5.webp"
   },
   "config": {
     "isAdsEnabled": true,
@@ -198,7 +198,7 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": false,
+    "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "gallery": [

@@ -156,34 +156,34 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": false,
+    "isChatEnabled": true,
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "cortis-gallery-update-2026-12",
-    "badge": "📸 Gallery",
-    "title": "New CORTIS Gallery Photos",
-    "description": "Fresh CORTIS Instagram updates and live photos are now available in the gallery. Take a look!",
-    "image": "https://fandomkpopuk-bot.github.io/cortis-asset/261225-cortis-instagram-update/1798172105956-44e485-12.webp",
+    "id": "chat-idol-available-2026",
+    "badge": "💬 Chat",
+    "title": "Chat With Your Idol Is Back!",
+    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
     "rewards": [
       {
-        "icon": "image",
-        "text": "261225 Cortis Instagram Update"
-      },
-      {
-        "icon": "image",
-        "text": "261207 Cortis Instagram Update"
+        "icon": "message-circle",
+        "text": "Chat with your idol anytime"
       },
       {
         "icon": "sparkles",
-        "text": "Latest member live photos"
+        "text": "Fresh replies waiting for you"
+      },
+      {
+        "icon": "heart",
+        "text": "Make their day — and yours"
       }
     ],
     "cta": {
-      "label": "View Gallery",
+      "label": "Start Chatting",
       "action": "open_page",
-      "page": "Gallery"
-    }
+      "page": "Home"
+    },
+    "image": "https://fandomkpopuk-bot.github.io/cortis-asset/cortis-rock-in-japan-festival-2026-photo-sketch/1790318297701-wwq0qr-0.webp"
   },
   "gallery": [
     {
