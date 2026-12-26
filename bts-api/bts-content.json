@@ -190,7 +190,7 @@
     "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
-    "isChatEnabled": true,
+    "isChatEnabled": false,
     "isTrackingPasportCard": true
   },
   "news_list": [
