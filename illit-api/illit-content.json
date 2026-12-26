@@ -182,25 +182,29 @@
     }
   ],
   "announcement": {
-    "id": "treasure-new-app-launch-2026",
-    "badge": "✨ NEW APP",
-    "title": "TREASURE Stan App is Out Now!",
-    "description": "Stream TREASURE hits, read full lyrics, play TEUME Trivia, and explore all 10 member profiles!",
-    "image": "https://kprofiles.com/wp-content/uploads/2019/02/TREASURE_Shock.webp",
+    "id": "illit-gallery-update-2026-12",
+    "badge": "📸 Gallery",
+    "title": "New ILLIT Gallery Photos",
+    "description": "Fresh ILLIT Instagram updates and live photos are now available in the gallery. Take a look!",
+    "image": "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-1bvfhq-2.webp",
     "rewards": [
       {
-        "icon": "music",
-        "text": "Full TREASURE Songs & Lyrics"
+        "icon": "image",
+        "text": "260110 ILLIT at Music&Drama Fansign"
       },
       {
-        "icon": "star",
-        "text": "10 Member Profiles & Quiz"
+        "icon": "image",
+        "text": "260124 ILLIT at ICN Airport"
+      },
+      {
+        "icon": "image",
+        "text": "261014 ARTBOX SNS Update With ILLIT"
       }
     ],
     "cta": {
-      "label": "Download Now",
-      "action": "open_url",
-      "url": "https://play.google.com/store/apps/details?id=com.twice.fans"
+      "label": "View Gallery",
+      "action": "open_page",
+      "page": "Gallery"
     }
   },
   "config": {
@@ -230,6 +234,79 @@
     "isTrackingPasportCard": true
   },
   "gallery": [
+    {
+      "title": "260110 ILLIT at Music&Drama Fansign",
+      "api_url": "https://kpopping.com/kpics/260110-illit-at-musicdrama-fansign",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-1bvfhq-2.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-5994nr-3.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-6wdflc-1.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-br7yd3-7.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-fdq4uj-4.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-gi08zu-6.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-gzvgt0-11.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-i3lr84-5.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-infh28-12.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-lpwdr7-9.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-o3igvx-0.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-xere89-10.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260110-illit-at-music-drama-fansign/1798139610210-xiwjx8-8.webp"
+      ]
+    },
+    {
+      "title": "260124 ILLIT at ICN Airport",
+      "api_url": "https://kpopping.com/kpics/260124-illit-at-icn-airport",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815979-13cw57-0.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-08wz6f-14.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-1c5bjl-16.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-5akqub-19.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-7f26bn-13.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-8v6ohg-21.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-ayh06q-4.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-cvcffq-6.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-dtqjti-10.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-f8y5ee-2.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-h8uv2q-22.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-hjchgx-1.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-hszmi6-11.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-j2qe9x-20.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-jm16zn-23.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-k59ene-12.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-l3gfde-17.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-okknfj-7.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-qf1cte-24.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-r5rjcm-3.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-tzlyke-5.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-uxndu8-15.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-vgoakc-9.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-wqd2xu-18.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798147815983-y19v81-8.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-0vkrqy-3.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-21df62-17.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-2exk6b-7.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-3zrpdy-6.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-4r9e1j-10.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-5qj9bk-1.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-8rig17-8.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-bdncuq-0.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-bogi2f-13.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-bv3lhm-11.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-cyj4rw-12.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-etr1hz-15.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-j55cnu-5.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-ldwyjt-9.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-p2xvpq-18.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-q45zg8-4.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-q7sjid-14.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-uud8s8-2.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798150537627-xx80bl-16.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798160172039-bhzaib-3.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798160172039-blhtqg-1.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798160172039-wgwrsf-0.webp",
+        "https://fandomkpopuk-bot.github.io/illit-asset/260124-illit-at-icn-airport/1798160172039-x0aimt-2.webp"
+      ]
+    },
     {
       "title": "261014 ARTBOX SNS Update With ILLIT",
       "api_url": "https://kpopping.com/kpics/261014-artbox-sns-update-with-illit",
