@@ -18,6 +18,13 @@
                 "https://media.tenor.com/WtGWMcXoABEAAAAM/cortis-martin.gif",
                 "https://media.tenor.com/bQn4v6fnfMYAAAAM/cortis-martin-cortis.gif",
                 "https://media.tenor.com/Jj983AonUkgAAAAM/martin-cortis.gif"
+            ],
+            "stories": [
+                {
+                    "id": "martin-sunflower-fanmeeting",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/martin-sunflower-fanmeeting.jpg",
+                    "title": "Post-fanmeeting sunflower mode! Thanks for today, COER 🌻💛"
+                }
             ]
         },
         {
@@ -39,6 +46,13 @@
                 "https://media.tenor.com/_YivWuaVDcAAAAA1/cortis-cortis-james-james-cortisjames-zhaoyufan-cortisgif-jamesgif.webp",
                 "https://media.tenor.com/HxfOqDHW6ocAAAA1/crtsfiles-james.webp",
                 "https://media.tenor.com/yH5Ucgr5HU0AAAA1/james-cortis.webp"
+            ],
+            "stories": [
+                {
+                    "id": "james-france-alley",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/james-france-alley.webp",
+                    "title": "Cleaning up a little red mess in a quiet alley in France 😅🧻"
+                }
             ]
         },
         {
@@ -61,6 +75,13 @@
                 "https://media.tenor.com/MZBFTrj2ei4AAAAM/juhoon-cortis.gif",
                 "https://media.tenor.com/P9BechlpStYAAAA1/cortis-cortis-juhoon.webp",
                 "https://media.tenor.com/knomgrOEKlYAAAAm/kim-hong-pow.webp"
+            ],
+            "stories": [
+                {
+                    "id": "juhoon-france-pier",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/juhoon-france-pier.jpg",
+                    "title": "Chilling by the pier in France 🌊📸"
+                }
             ]
         },
         {
@@ -97,6 +118,13 @@
                 "https://media.tenor.com/3F2Hny1FoSIAAAA1/keonho-cortis.webp",
                 "https://media.tenor.com/j9g_xUNBaegAAAA1/cortis-keonho-keonho.webp",
                 "https://media.tenor.com/JH7bc3ehmTUAAAAM/cute-keonho-cortis-cortis.gif"
+            ],
+            "stories": [
+                {
+                    "id": "keonho-paris-morning",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/keonho-paris-morning.webp",
+                    "title": "Good morning from the rooftops of Paris ☀️🇫🇷📷"
+                }
             ]
         },
         {
@@ -329,7 +357,13 @@
                 "https://media.tenor.com/LeYdymcsL0UAAAAM/chan-bang-chan.gif",
                 "https://media.tenor.com/-ljaTIwL-NgAAAAM/stray-kids-bang-chan.gif"
             ],
-            "stories": []
+            "stories": [
+                {
+                    "id": "bangchan-italy-night",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/bangchan-italy-night.webp",
+                    "title": "Late-night walk back from the gym in Italy 🏋️‍♂️🌙"
+                }
+            ]
         },
         {
             "idol_name": "Lee Know",
@@ -366,7 +400,13 @@
                 "https://media.tenor.com/dV93zq0WZ0EAAAAM/hyunjin-shock-hyunjin-disgusted.gif",
                 "https://media.tenor.com/VRvO_mc7Hs0AAAAM/skz-stray-kids.gif"
             ],
-            "stories": []
+            "stories": [
+                {
+                    "id": "hyunjin-italy-lake",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/hyunjin-italy-lake.jpg",
+                    "title": "Evening breeze by the lake in Italy 🇮🇹🌙✨"
+                }
+            ]
         },
         {
             "idol_name": "Changbin",
@@ -477,6 +517,13 @@
                 "https://media.tenor.com/Th02ZE09TKIAAAAM/katseye.gif",
                 "https://media.tenor.com/ozx6PiRNftIAAAAM/daniela-katseye-katseye-daniela.gif",
                 "https://media.tenor.com/0h2Pat7oIZ0AAAAM/katseye-sophia.gif"
+            ],
+            "stories": [
+                {
+                    "id": "daniela-new-outfit",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/daniela-new-outfit.jpg",
+                    "title": "Trying out a new fit today, what do we think? 🤎👖"
+                }
             ]
         },
         {
@@ -1254,7 +1301,19 @@
                 "Gym"
             ],
             "image_url": "https://kprofiles.com/wp-content/uploads/2022/12/Ahyeon-5.jpg",
-            "video_url": ""
+            "video_url": "",
+            "stickers": [
+                "https://media.tenor.com/LeIXqWHJK-oAAAAM/%D8%A7%D9%87%D9%8A%D9%88%D9%86.gif",
+                "https://media.tenor.com/0Ybsu5jUApcAAAA1/babymonster-ahyeon.webp",
+                "https://media.tenor.com/XOjtNyrmTSIAAAAM/ahyeon-babymonster-babymonster-i-like-it-mv.gif"
+            ],
+            "stories": [
+                {
+                    "id": "ahyeon-asia-tour",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/ahyeon-asia-tour.webp",
+                    "title": "Unforgettable nights on our Asia tour! Love you guys 🎤💙"
+                }
+            ]
         },
         {
             "idol_name": "Rami",
