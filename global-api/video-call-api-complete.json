@@ -255,6 +255,18 @@
                 "https://s3.getstickerpack.com/storage/uploads/sticker-pack/felix-stray-kids-stray-sunshine/sticker_3.gif?4cd59f541de8e49e80cb4b9d1c61a3a9&d=200x200",
                 "https://s3.getstickerpack.com/storage/uploads/sticker-pack/felix-stray-kids-stray-sunshine/sticker_1.gif?4cd59f541de8e49e80cb4b9d1c61a3a9&d=200x200",
                 "https://s3.getstickerpack.com/storage/uploads/sticker-pack/felix-stray-kids-stray-sunshine/sticker_22.gif?4cd59f541de8e49e80cb4b9d1c61a3a9&d=200x200"
+            ],
+            "stories": [
+                {
+                    "id": "felix1insta",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/261007-felix-instagram-update/1791316842034-olcw8h-1.webp",
+                    "title": "Marry Chrismast"
+                },
+                {
+                    "id": "felix2insta",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/261007-felix-instagram-update/1791316842034-olcw8h-1.webp",
+                    "title": "Marry Chrismast 2"
+                }
             ]
         },
         {
