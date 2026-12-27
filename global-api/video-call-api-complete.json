@@ -333,7 +333,19 @@
                 "Fashion"
             ],
             "image_url": "https://fandomkpopuk-bot.github.io/straykids-asset/hyunjin-x-guess-2026-fall-campaign/1789061130405-1i4mcv-0.webp",
-            "video_url": "https://artetis.my.id/mp4/hyunjin.mp4"
+            "video_url": "https://artetis.my.id/mp4/hyunjin.mp4",
+            "stories": [
+                {
+                    "id": "Hyunjin1",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast"
+                },
+                {
+                    "id": "Hyunjin2",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast 2"
+                }
+            ]
         },
         {
             "idol_name": "Changbin",
@@ -347,7 +359,19 @@
                 "Gym"
             ],
             "image_url": "https://kprofiles.com/wp-content/uploads/2017/11/CHANGBIN-4-640x800.jpeg",
-            "video_url": ""
+            "video_url": "",
+            "stories": [
+                {
+                    "id": "Changbin1",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast"
+                },
+                {
+                    "id": "Changbin2",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast 2"
+                }
+            ]
         },
         {
             "idol_name": "Han",
