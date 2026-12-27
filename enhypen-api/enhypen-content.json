@@ -281,6 +281,7 @@
     "adsType": "reward",
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
+    "isStoriesEnabled": true,
     "isTrackingPasportCard": true
   },
   "gallery": [
