@@ -281,7 +281,19 @@
                 "Cooking"
             ],
             "image_url": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
-            "video_url": "https://artetis.my.id/mp4/chans.mp4"
+            "video_url": "https://artetis.my.id/mp4/chans.mp4",
+            "stories": [
+                {
+                    "id": "bangchan1",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast"
+                },
+                {
+                    "id": "bangchan2",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast 2"
+                }
+            ]
         },
         {
             "idol_name": "Lee Know",
@@ -295,7 +307,19 @@
                 "Movies"
             ],
             "image_url": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-yuebtv-7.webp",
-            "video_url": "https://artetis.my.id/mp4/cortis-video/leeknow.mp4"
+            "video_url": "https://artetis.my.id/mp4/cortis-video/leeknow.mp4",
+            "stories": [
+                {
+                    "id": "leeknow1",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast"
+                },
+                {
+                    "id": "leeknow2",
+                    "image": "https://fandomkpopuk-bot.github.io/straykids-asset/stray-kids-this-that-special-website-reward/1785958800405-l067oh-3.webp",
+                    "title": "Marry Chrismast 2"
+                }
+            ]
         },
         {
             "idol_name": "Hyunjin",
