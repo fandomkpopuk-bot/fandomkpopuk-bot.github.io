@@ -1,79 +1,122 @@
-# CTA Constata — Announcement Lightbox
+# Panduan Redirect `AnnouncementLightbox` (`cta.action` & `page`)
 
-> Sumber: `ADS.md` §13, `types/content.ts`, `UI/content/announcement.ts`, `UI/screens/HomeScreen.tsx`.
+Dokumen ini menjadi acuan format JSON untuk field `announcement.cta` pada payload `API_ENDPOINT_CONTENT` (di-parse oleh `UI/content/announcement.ts` dan dieksekusi di `UI/screens/HomeScreen.tsx`).
 
-## 1. Kontrak
+---
 
-Key `announcement` di `API_ENDPOINT_CONTENT`. Validasi `validateAnnouncement()`:
-
-- Wajib: `id` + `title` (trimmed, non-empty). Invalid/absen = `null` = no popup.
-- Opsional degradasi ke empty: `badge`, `description`, `image`, `start_date`, `end_date`.
-- `rewards`: array, filter `text` non-empty, cap 3 (`ANNOUNCEMENT_MAX_REWARDS`). Display-only, tanpa claim logic.
-- `cta.action`: `'open_page'` (default) | `'open_url'`. Nilai lain = fallback `open_page`.
-- `cta.page`: harus ada di registry, selain itu = `undefined` (CTA jadi no-op, lightbox hanya ditutup).
-- `cta.params`: object string map saja (`Record<string,string>`), else `undefined`.
-- `cta.url`: trimmed, empty = `undefined`.
-- Show rule `shouldShowAnnouncement()`: ada `id` + belum ada di `seenIds` (`announcementStore`, persist `announcement-storage`).
-- Trigger `HomeScreen`: mount + delay 1200ms, sekali per mount. CTA engage = close + `markSeen(id)` dulu baru navigasi.
-
-## 2. Registry `AnnouncementPage`
-
-| `page` | Target | `params` | Handler (`HomeScreen.handleAnnouncementCta`) |
-|---|---|---|---|
-| `Trivia` | `openGame()` (GameModal) | — | langsung `openGame()` |
-| `Event` | stack `Event` | `{ "eventId": "<id>" }` | `navigate('Event', params)` |
-| `NewsDetail` | stack `NewsDetail` | `{ "articleId": "<id>" }` | `navigate('NewsDetail', params)` |
-| `MemberProfile` | stack `MemberProfile` | `{ "name": "<member name>" }` | `navigate('MemberProfile', params)`, resolve case-insensitive ke `bandDetail.members` |
-| `NowPlaying` | stack `NowPlaying` | — | `navigate('NowPlaying', {})` |
-| `FullLyrics` | stack `FullLyrics` | — | `navigate('FullLyrics', {})` |
-| `Library` | tab `Library` | — | `navigate('MainTabs', { screen: 'Library' })` |
-| `Home` | — (no-op) | — | close saja |
-| `Gallery` | tab `Gallery` | — | ⚠️ ada di `types/content.ts` tapi belum di `PAGES` validator → saat ini di-drop jadi `undefined` |
-
-## 3. Sample payload penuh
+## 1. Struktur Dasar `announcement.cta`
 
 ```json
-{
-  "announcement": {
-    "id": "trivia-launch-01",
-    "badge": "✨ What's New",
-    "title": "Guess The Lyrics Trivia",
-    "description": "Test your skills in quick lyric rounds!",
-    "image": "https://example.com/hero.jpg",
-    "rewards": [
-      { "icon": "timer", "text": "2 free runs every day" },
-      { "icon": "trophy", "text": "Top scores on this device" }
-    ],
-    "cta": {
-      "label": "Play Trivia Now",
-      "action": "open_page",
-      "page": "Trivia"
+"announcement": {
+  "id": "promo-stories-2026-12",
+  "badge": "NEW FEATURE",
+  "title": "Idol Stories is Live!",
+  "description": "Check out the latest daily stories and react directly in AI Chat.",
+  "image": "https://example.com/banner.jpg",
+  "rewards": [
+    { "icon": "circle-slice-8", "text": "Daily idol photo updates" }
+  ],
+  "cta": {
+    "label": "View Stories",
+    "action": "open_page",
+    "page": "FakeChat",
+    "params": {
+      "initialTab": "stories"
     }
+  },
+  "start_date": "2026-12-01",
+  "end_date": "2027-01-31"
+}
+```
+
+- **`action`**: `"open_page"` (buka layar di dalam aplikasi) atau `"open_url"` (buka link eksternal `cta.url` via browser/store).
+- **`page`**: Wajib salah satu nilai yang terdaftar di `AnnouncementPage` (`types/content.ts` & `UI/content/announcement.ts`). Nilai di luar daftar akan diabaikan oleh validator (`page: undefined`).
+- **`params`**: Objek opsional `Record<string, string>` yang diteruskan sebagai `route.params` ke layar tujuan.
+
+---
+
+## 2. Daftar Lengkap Target `page` (`open_page`)
+
+### A. Tab Utama (`MainTabs`)
+
+| `page` | Deskripsi | `params` Opsional | Prasyarat Feature Flag |
+|---|---|---|---|
+| `Home` | Menutup lightbox dan tetap di Home | — | — |
+| `Library` | Pindah ke tab **Music / Library** | — | — |
+| `Gallery` | Pindah ke tab **Photo / Gallery** | — | `isNewGalleryEnabled: true` |
+| `FakeChat` | Pindah ke tab **Fake Chat** | `{ "initialTab": "logs" \| "chat" \| "stories" \| "contacts" }` | `isVideoCallEnabled: true` atau `isChatEnabled: true` |
+
+### B. Stack Screens & Aksi Khusus
+
+| `page` | Deskripsi | `params` | Catatan |
+|---|---|---|---|
+| `Trivia` | Membuka **Arcade Game** (*Guess The Lyrics*) | — | Lewat `openGame()` (mengikuti kuota run / ad toll); butuh `isMinigameEnabled: true` |
+| `Event` | Membuka halaman detail **Event** | `{ "eventId": "<id_event>" }` | `eventId` dari `event_list[].id` |
+| `NewsDetail` | Membuka artikel **News** | `{ "articleId": "<id_artikel>" }` | `articleId` dari `news_list[].id` |
+| `MemberProfile` | Membuka profil **Member** | `{ "name": "<nama_member>" }` | Cocok case-insensitive ke `band_detail.members` |
+| `ChatRoom` | Langsung masuk **AI Chat Room** idol | `{ "memberName": "<idol_name>" }` | Cocok case-insensitive ke `video_call_list` |
+| `StoryViewer` | Langsung buka fullscreen **Idol Stories** | `{ "initialIdolName": "<idol_name>" }` | Idol harus punya array `stories` di `video_call_list` |
+| `FanPassport` | Membuka **My Fan Passport** | — | Untuk entry point resmi, aktifkan `isTrackingPasportCard: true` |
+| `NowPlaying` | Membuka layar **Now Playing** | — | Memutar `activeSong` saat ini |
+| `FullLyrics` | Membuka layar **Full Lyrics** | — | Menampilkan lirik `activeSong` (butuh `isLyricsEnabled: true`) |
+
+---
+
+## 3. Contoh JSON Siap Pakai
+
+### Buka Tab `Stories` di `FakeChat`
+```json
+"cta": {
+  "label": "See Idol Stories",
+  "action": "open_page",
+  "page": "FakeChat",
+  "params": {
+    "initialTab": "stories"
   }
 }
 ```
 
-## 4. Varian `cta` (`open_page`)
-
+### Buka Fullscreen Story Idol Tertentu (`StoryViewer`)
 ```json
-{ "label": "Play Now", "action": "open_page", "page": "Trivia" }
-{ "label": "Join Event", "action": "open_page", "page": "Event", "params": { "eventId": "summer-race-01" } }
-{ "label": "Read News", "action": "open_page", "page": "NewsDetail", "params": { "articleId": "aespa-kiss-n-tell-2026" } }
-{ "label": "View Profile", "action": "open_page", "page": "MemberProfile", "params": { "name": "Karina" } }
-{ "label": "Open Library", "action": "open_page", "page": "Library" }
-{ "label": "Open Player", "action": "open_page", "page": "NowPlaying" }
-{ "label": "View Lyrics", "action": "open_page", "page": "FullLyrics" }
-{ "label": "Got It", "action": "open_page", "page": "Home" }
-```
-
-## 5. Pembanding `open_url`
-
-```json
-{
-  "label": "Download Now",
-  "action": "open_url",
-  "url": "https://play.google.com/store/apps/details?id=com.babymonster.lyrics"
+"cta": {
+  "label": "Watch Felix's Story",
+  "action": "open_page",
+  "page": "StoryViewer",
+  "params": {
+    "initialIdolName": "Felix"
+  }
 }
 ```
 
-Gagal `Linking.openURL()` = popup error `Failed to open link.`.
+### Buka AI Chat Langsung dengan Idol (`ChatRoom`)
+```json
+"cta": {
+  "label": "Chat with Felix",
+  "action": "open_page",
+  "page": "ChatRoom",
+  "params": {
+    "memberName": "Felix"
+  }
+}
+```
+
+### Buka Event Score-Race (`Event`)
+```json
+"cta": {
+  "label": "Join Giveaway",
+  "action": "open_page",
+  "page": "Event",
+  "params": {
+    "eventId": "december-2026"
+  }
+}
+```
+
+### Buka Link Eksternal (`open_url`)
+```json
+"cta": {
+  "label": "Download New App",
+  "action": "open_url",
+  "url": "https://play.google.com/store/apps/details?id=com.example.app"
+}
+```

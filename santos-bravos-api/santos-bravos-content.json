@@ -266,30 +266,31 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "chat-idol-available-2026",
-    "badge": "💬 Chat",
-    "title": "Chat With Your Idol Is Back!",
-    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
+    "id": "promo-stories-2026-12",
+    "badge": "NEW FEATURE",
+    "title": "WhatsApp Idol Stories is Live!",
+    "description": "Get closer to SANTOS BRAVOS! Check out daily idol stories and comment directly on their moments.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzAtBXIejrF8Iltz-pPtBvG9vtq0T3hRzfyzkDCLtBfKzD9SavVk1qgtM&s=10",
     "rewards": [
       {
-        "icon": "message-circle",
-        "text": "Chat with your idol anytime"
+        "icon": "circle-slice-8",
+        "text": "Daily idol photo stories"
       },
       {
-        "icon": "sparkles",
-        "text": "Fresh replies waiting for you"
-      },
-      {
-        "icon": "heart",
-        "text": "Make their day — and yours"
+        "icon": "comment-text-outline",
+        "text": "React & comment on stories"
       }
     ],
     "cta": {
-      "label": "Start Chatting",
+      "label": "View Stories",
       "action": "open_page",
-      "page": "Home"
+      "page": "FakeChat",
+      "params": {
+        "initialTab": "stories"
+      }
     },
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AQQRJUy8rBEoKIBPNo8gElpv_us9jtE-kK273wtq8vnRl0DhDUDP0W2o&s=10"
+    "start_date": "2026-12-01",
+    "end_date": "2027-01-31"
   },
   "gallery": [
     {
