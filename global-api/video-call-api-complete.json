@@ -216,6 +216,13 @@
                 "https://media.tenor.com/gRze9Dqn2dAAAAA1/jungkook-zoning-out-jungkook-stare.webp",
                 "https://media.tenor.com/wniyYTd9jYkAAAA1/kpop-boys-kpop-men.webp",
                 "https://media.tenor.com/XgUbjqDF8GgAAAA1/jungkook-jk.webp"
+            ],
+            "stories": [
+                {
+                    "id": "jungkook-after-gym",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/jungkook-after-gym.webp",
+                    "title": "Post-workout mirror selfie at the gym 💪🖤"
+                }
             ]
         },
         {
@@ -497,7 +504,20 @@
                 "Painting"
             ],
             "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3dGBeQGmzpPDOrbmNuhHYafc0AN2knhM--B-3Z1cQUA&s=10",
-            "video_url": "https://artetis.my.id/mp4/manon.mp4"
+            "video_url": "https://artetis.my.id/mp4/manon.mp4",
+            "stickers": [
+                "https://media.tenor.com/WDnpf9V64qgAAAAM/manon-katseye.gif",
+                "https://media.tenor.com/gx2SEdJAVT8AAAAM/flying-kiss-katseye.gif",
+                "https://media.tenor.com/EklMTeobzoQAAAAM/foryoonchae-manon-weirded-tf-out.gif",
+                "https://media.tenor.com/ynOoxhTJ79AAAAA1/manon-side-eye.webp"
+            ],
+            "stories": [
+                {
+                    "id": "manon-river-bridge",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/manon-river-bridge.jpg",
+                    "title": "Taking in the fresh air by the river under the bridge 🌊🌿"
+                }
+            ]
         },
         {
             "idol_name": "Daniela",
@@ -613,6 +633,13 @@
                 "https://media.tenor.com/af541w3W0bkAAAAM/h2h-carmen-cute.gif",
                 "https://media.tenor.com/_ri6cC5MRPgAAAA1/hearts2hearts-carmen.webp",
                 "https://media.tenor.com/gqtXHgEGyRsAAAAM/hearts2hearts-carmen.gif"
+            ],
+            "stories": [
+                {
+                    "id": "carmen-idols-table",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/carmen-idols-table.webp",
+                    "title": "Heading into Idol's Table! Wish me luck & cheer for me 💕🎬"
+                }
             ]
         },
         {
@@ -1170,6 +1197,13 @@
                 "https://media.tenor.com/7vOe0aqs5X4AAAAM/alejandro-santos-bravos.gif",
                 "https://media.tenor.com/yWgq1lUULUwAAAAM/alejandro-aramburu-alejandro-arambur%C3%BA.gif",
                 "https://media.tenor.com/XvHt_ysp6KsAAAA1/alejandro-aramburu-santos-bravos.webp"
+            ],
+            "stories": [
+                {
+                    "id": "alejandro-after-swim",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/alejandro-after-swim.jpg",
+                    "title": "Quick selfie right after a swim 🏊‍♂️☀️"
+                }
             ]
         },
         {
@@ -1287,6 +1321,13 @@
                 "https://media.tenor.com/lR7Z2sOwWTMAAAA1/baemon-babymonster.webp",
                 "https://media.tenor.com/mkIrfsDrHhEAAAAM/asa-baemon.gif",
                 "https://media.tenor.com/4IBkRpJQS3kAAAAM/enami-asa-asa.gif"
+            ],
+            "stories": [
+                {
+                    "id": "asa-belgium-cafe",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/asa-belgium-cafe.jpg",
+                    "title": "Stopped by this cute café in Belgium ☕🇧🇪"
+                }
             ]
         },
         {
@@ -1355,7 +1396,14 @@
                 "Shopping"
             ],
             "image_url": "https://kprofiles.com/wp-content/uploads/2022/12/Chiquita-4.jpg",
-            "video_url": ""
+            "video_url": "",
+            "stories": [
+                {
+                    "id": "chiquita-korea-mall",
+                    "image": "https://fandomkpopuk-bot.github.io/global/assets-stories/chiquita-korea-mall.webp",
+                    "title": "Strolling around the mall in Korea today 🛍️🇰🇷✨"
+                }
+            ]
         },
         {
             "idol_name": "Seohee",
