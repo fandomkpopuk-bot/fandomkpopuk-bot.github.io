@@ -304,7 +304,7 @@
     "maxPlayCount": 3,
     "maxViewImageCount": 10,
     "maxDownloadCount": 5,
-    "maxSendChatCount": 2,
+     "maxSendChatCount": 3,
     "maxProxyLimit": 100,
     "extraDownloadSlotPerAd": 1,
     "freeAdsSessionDurationHours": 8,
