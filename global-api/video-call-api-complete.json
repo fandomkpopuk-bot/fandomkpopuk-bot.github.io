@@ -778,6 +778,20 @@
             "video_url": "https://artetis.my.id/mp4/cortis-video/jungwon.mp4"
         },
         {
+            "idol_name": "Heeseung",
+            "name_group": "ENHYPEN",
+            "nationality": "South Korean",
+            "position": "Soloist • Main Vocalist • Center • Ex-Member • ENHYPEN",
+            "news": "",
+            "hobbies": [
+                "Songwriting",
+                "Gaming",
+                "Basketball"
+            ],
+            "image_url": "https://kprofiles.com/wp-content/uploads/2020/08/HEESEUNG-600x800.jpeg",
+            "video_url": ""
+        },
+        {
             "idol_name": "Jay",
             "name_group": "ENHYPEN",
             "nationality": "Korean-American",
