@@ -141,7 +141,7 @@
     "maxPlayCount": 3,
     "maxViewImageCount": 10,
     "maxDownloadCount": 5,
-     "maxSendChatCount": 3,
+    "maxSendChatCount": 3,
     "maxProxyLimit": 100,
     "extraDownloadSlotPerAd": 1,
     "freeAdsSessionDurationHours": 8,
@@ -222,22 +222,6 @@
         "https://fandomkpopuk-bot.github.io/newjeans-asset/newjeans-4th-anniversary/1784649277704-b0yzyv-25.webp",
         "https://fandomkpopuk-bot.github.io/newjeans-asset/newjeans-4th-anniversary/1784649277704-uap74s-26.webp",
         "https://fandomkpopuk-bot.github.io/newjeans-asset/newjeans-4th-anniversary/1784649277704-k07zdx-27.webp"
-      ]
-    },
-    {
-      "title": "220812 NewJeans - Music Bank Commute Her",
-      "api_url": "https://kpopping.com/kpics/220812-newjeans-music-bank-commute",
-      "photo_collection": [
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388015-bfyr9q-0.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-k7krq2-1.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-tvlwut-2.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-3nvyfo-3.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-9j0rbb-4.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-ems5ng-5.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-btbytj-6.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-g0k1h9-7.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-wvovsw-8.webp",
-        "https://fandomkpopuk-bot.github.io/newjeans-asset/220812-newjeans-music-bank-commute/1770821388016-g83o6k-9.webp"
       ]
     },
     {
