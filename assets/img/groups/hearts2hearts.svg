@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff1f2" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff1f2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="240" fill="url(#bg)"/>
+  <circle cx="320" cy="120" r="150" fill="url(#glow)" opacity="0.45"/>
+  
+          <circle cx="240" cy="120" r="90" fill="#fff" opacity="0.12"/>
+          <circle cx="400" cy="120" r="90" fill="#fff" opacity="0.12"/>
+          <g transform="translate(275,118) scale(0.95)">
+            <path d="M0 32 C0 32 -36 10 -36 -14 C-36 -28 -25 -38 -13 -38 C-5 -38 0 -33 0 -27 C0 -33 5 -38 13 -38 C25 -38 36 -28 36 -14 C36 10 0 32 0 32Z" fill="#ffffff" opacity="0.92"/>
+          </g>
+          <g transform="translate(365,126) scale(0.8)">
+            <path d="M0 32 C0 32 -36 10 -36 -14 C-36 -28 -25 -38 -13 -38 C-5 -38 0 -33 0 -27 C0 -33 5 -38 13 -38 C25 -38 36 -28 36 -14 C36 10 0 32 0 32Z" fill="#ffe4e6" opacity="0.88"/>
+          </g>
+        
+</svg>
