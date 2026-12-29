@@ -138,7 +138,7 @@
     "maxPlayCount": 3,
     "maxViewImageCount": 6,
     "maxDownloadCount": 5,
-     "maxSendChatCount": 3,
+    "maxSendChatCount": 3,
     "maxProxyLimit": 100,
     "extraDownloadSlotPerAd": 1,
     "freeAdsSessionDurationHours": 8,
@@ -188,6 +188,32 @@
     "end_date": "2027-01-31"
   },
   "gallery": [
+    {
+      "title": "261222 CORTIS Instagram Update",
+      "api_url": "https://kpopping.com/kpics/261222-cortis-instagram-update",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-3bz2ig-0.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-k97ibq-1.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-p7yl17-2.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-b9b0xr-3.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-als0zk-4.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-iqzjdd-5.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-b452zy-6.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-gqnzvs-7.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-naoicn-8.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-j4nx9g-9.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-ib6thr-10.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-uzihqu-11.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-44tfds-12.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-0a8kin-13.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-k1bpw8-14.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-o32uv5-15.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-bwikv2-16.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-1wcxpm-17.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-1btrde-18.webp",
+        "https://fandomkpopuk-bot.github.io/cortis-asset/261222-cortis-instagram-update/1798209238685-bg5iq1-19.webp"
+      ]
+    },
     {
       "title": "261207 Cortis Instagram Update",
       "api_url": "https://kpopping.com/kpics/261207-cortis-instagram-update",
