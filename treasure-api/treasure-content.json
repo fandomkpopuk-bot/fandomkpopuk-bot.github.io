@@ -415,7 +415,7 @@
   "config": {
     "isAdsEnabled": true,
     "maxPlayCount": 3,
-    "maxViewImageCount": 10,
+    "maxViewImageCount": 6,
     "maxDownloadCount": 5,
      "maxSendChatCount": 3,
     "maxProxyLimit": 100,
