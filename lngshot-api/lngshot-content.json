@@ -209,7 +209,7 @@
     "isMinigameEnabled": true,
     "isGalleryEnabled": false,
     "androidUpdateType": "immediate",
-    "isNewGalleryEnabled": false,
+    "isNewGalleryEnabled": true,
     "adsType": "reward",
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
@@ -242,5 +242,52 @@
     },
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AQQRJUy8rBEoKIBPNo8gElpv_us9jtE-kK273wtq8vnRl0DhDUDP0W2o&s=10"
   },
-  "gallery": []
+  "gallery": [
+    {
+      "title": "BAPE® × Jay Park & LNGSHOT (4SHOBOIZ Vol. 2: 4SHOVILLE) Limited Collection",
+      "api_url": "https://kpopping.com/kpics/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-8trsxq-11.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-6ltu1o-9.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-4xvayg-10.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-2t8zlp-6.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-wp8vhp-7.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-r545it-8.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-glyv29-0.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-lzf3zg-1.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-qmsirf-2.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-8vvtt2-3.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-k1yoiv-4.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/bape-jay-park-lngshot-4shoboiz-vol-2-4shoville-limited-collection/1792042603504-lmc95i-5.webp"
+      ]
+    },
+    {
+      "title": "261117 LNGSHOT Twitter/X Update",
+      "api_url": "https://kpopping.com/kpics/261117-lngshot-twitterx-update",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-x0v9xq-0.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-y72zcz-1.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-s9lkf0-2.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-cb0kgc-3.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-em52vb-4.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-cp9ao4-5.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-brhdi3-6.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261117-lngshot-twitter-x-update/1794928449582-tbhf00-7.webp"
+      ]
+    },
+    {
+      "title": "261116 4shoboiz (LNGSHOT) Instagram Update",
+      "api_url": "https://kpopping.com/kpics/261116-4shoboiz-lngshot-instagram-update",
+      "photo_collection": [
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-zr03jq-0.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-gysc4y-1.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-g5nxfd-2.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-jaek4s-3.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-xnfz0m-4.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-zp66ak-5.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-ufomy9-6.webp",
+        "https://fandomkpopuk-bot.github.io/lngshot-asset/261116-4shoboiz-lngshot-instagram-update/1794826558543-mbe93c-7.webp"
+      ]
+    }
+  ]
 }
