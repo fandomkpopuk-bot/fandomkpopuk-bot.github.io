@@ -414,6 +414,7 @@
   ],
   "config": {
     "isAdsEnabled": true,
+    "isBiasBondEnabled": true,
     "maxPlayCount": 3,
     "maxViewImageCount": 6,
     "maxDownloadCount": 5,
