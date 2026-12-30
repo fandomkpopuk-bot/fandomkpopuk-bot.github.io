@@ -1563,15 +1563,20 @@
     }
   ],
   "leaderboard": [
-     {
+    {
       "name": "Emma Laurent",
       "country": "France",
-      "score": 19800
+      "score": 29800
     },
     {
       "name": "Sama Yeodoongie",
       "country": "Saudi Arabia",
-      "score": 15800
+      "score": 27275
+    },
+    {
+      "name": "choi",
+      "country": "Saudi Arabia",
+      "score": 3900
     },
     {
       "name": "Yuyu",
