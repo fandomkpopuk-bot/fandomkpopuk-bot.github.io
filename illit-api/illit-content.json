@@ -213,6 +213,7 @@
     "maxPlayCount": 3,
     "maxViewImageCount": 6,
     "maxDownloadCount": 5,
+    "maxGalerryDownload": 3,
     "maxSendChatCount": 3,
     "maxProxyLimit": 200,
     "extraDownloadSlotPerAd": 1,
