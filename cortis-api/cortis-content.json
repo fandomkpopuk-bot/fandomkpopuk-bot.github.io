@@ -160,7 +160,12 @@
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
     "isStoriesEnabled": true,
-    "isTrackingPasportCard": true
+    "isTrackingPasportCard": true,
+    "isNewArcadeGame": true
+  },
+  "arcade_floating_data": {
+    "image": "https://fandomkpopuk-bot.github.io/global/arcade-game/idol_cleanup_fab.png",
+    "baseUrl": "https://daebak.artetis.my.id/games/idol-cleanup/"
   },
   "announcement": {
     "id": "promo-stories-2026-12",
