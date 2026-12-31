@@ -268,7 +268,7 @@
     "isAdsEnabled": true,
     "isBiasBondEnabled": true,
     "maxPlayCount": 3,
-    "maxViewImageCount": 6,
+    "maxViewImageCount": 10,
     "maxDownloadCount": 5,
     "maxGalerryDownload": 3,
     "maxSendChatCount": 3,
