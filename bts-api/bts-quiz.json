@@ -1562,53 +1562,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Yuki Takahashi",
-      "country": "Japan",
-      "score": 222850
-    },
-    {
-      "name": "Army OT7",
-      "country": "Egypt",
-      "score": 196650
-    },
-    {
-      "name": "Christy",
-      "country": "Benin",
-      "score": 116975
-    },
-    {
-      "name": "ArmyJin",
-      "country": "Indonesia",
-      "score": 41200
-    },
-    {
-      "name": "Christy",
-      "country": "Benin",
-      "score": 40525
-    },
-    {
-      "name": "Justmethv",
-      "country": "India",
-      "score": 27625
-    },
-    {
-      "name": "Jiveeka Ghadshi",
-      "country": "India",
-      "score": 15800
-    },
-    {
-      "name": "Tajiokmirmoksa",
-      "country": "India",
-      "score": 14025
-    },
-    {
-      "name": "Pekstar",
-      "country": "Tanzania",
-      "score": 9975
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

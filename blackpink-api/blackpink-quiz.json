@@ -1081,53 +1081,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Chloe Bennett",
-      "country": "United States",
-      "score": 73700
-    },
-    {
-      "name": "Jeoli",
-      "country": "India",
-      "score": 68575
-    },
-    {
-      "name": "Minji",
-      "country": "Türkiye",
-      "score": 10450
-    },
-    {
-      "name": "Minji",
-      "country": "Türkiye",
-      "score": 7025
-    },
-    {
-      "name": "Eldest_1437",
-      "country": "Pakistan 🇵🇰",
-      "score": 6175
-    },
-    {
-      "name": "Roma",
-      "country": "Egypt",
-      "score": 6000
-    },
-    {
-      "name": "Blink",
-      "country": "Pakistan",
-      "score": 4775
-    },
-    {
-      "name": "Ava",
-      "country": "Australia",
-      "score": 4125
-    },
-    {
-      "name": "Jinéka",
-      "country": "India",
-      "score": 2850
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

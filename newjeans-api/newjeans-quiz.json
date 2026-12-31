@@ -652,48 +652,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Rina Sato",
-      "country": "Japan",
-      "score": 2425
-    },
-    {
-      "name": "Lavender",
-      "country": "Malaysia",
-      "score": 2175
-    },
-    {
-      "name": "Nitsu",
-      "country": "Indonesia",
-      "score": 1675
-    },
-    {
-      "name": "Olivia",
-      "country": "Philippines",
-      "score": 1575
-    },
-    {
-      "name": "eno phamz",
-      "country": "Indonesia",
-      "score": 1350
-    },
-    {
-      "name": "Dahye",
-      "country": "Brazil",
-      "score": 1100
-    },
-    {
-      "name": "Meowth",
-      "country": "Brazil",
-      "score": 1075
-    },
-    {
-      "name": "True NJ stan",
-      "country": "Russian Federation",
-      "score": 1025
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

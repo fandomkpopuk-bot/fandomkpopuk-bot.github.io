@@ -652,58 +652,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Nabila Azzahra",
-      "country": "Indonesia",
-      "score": 1940425
-    },
-    {
-      "name": "Shofie salsabila",
-      "country": "Indonesia",
-      "score": 1714025
-    },
-    {
-      "name": "Hidup Jokowi",
-      "country": "Indonesia",
-      "score": 1407575
-    },
-    {
-      "name": "alunna cute lohh",
-      "country": "Indonesia",
-      "score": 1307575
-    },
-    {
-      "name": "Sipa",
-      "country": "Indonesia",
-      "score": 253950
-    },
-    {
-      "name": "Azkiya",
-      "country": "Indonesia",
-      "score": 107275
-    },
-    {
-      "name": "Syifa",
-      "country": "Indonesia",
-      "score": 50575
-    },
-    {
-      "name": "Hyuuuerll",
-      "country": "Indonesia",
-      "score": 32200
-    },
-    {
-      "name": "Salma",
-      "country": "Indonesia",
-      "score": 20050
-    },
-    {
-      "name": "Zahea",
-      "country": "Indonesia",
-      "score": 16450
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

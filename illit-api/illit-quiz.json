@@ -977,53 +977,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Soraia Silva",
-      "country": "Portugal",
-      "score": 152175
-    },
-    {
-      "name": "Celestia",
-      "country": "Francé",
-      "score": 139850
-    },
-    {
-      "name": "Kelly",
-      "country": "Ecuador",
-      "score": 84925
-    },
-    {
-      "name": "Try Ayu Risca",
-      "country": "Indonesia",
-      "score": 15225
-    },
-    {
-      "name": "Farah Zya",
-      "country": "Malaysia",
-      "score": 14725
-    },
-    {
-      "name": "Nat",
-      "country": "Estonia",
-      "score": 6400
-    },
-    {
-      "name": "Anikka",
-      "country": "Philippines",
-      "score": 6025
-    },
-    {
-      "name": "芦屋",
-      "country": "Belgium",
-      "score": 6000
-    },
-    {
-      "name": "gigi",
-      "country": "Venezuela",
-      "score": 3700
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-illit-photocard-2026",

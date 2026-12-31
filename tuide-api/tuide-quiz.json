@@ -912,38 +912,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Bea Santos",
-      "country": "Philippines",
-      "score": 1650
-    },
-    {
-      "name": "Tergel",
-      "country": "Mongolia",
-      "score": 1400
-    },
-    {
-      "name": "Mokw",
-      "country": "Serbia",
-      "score": 1325
-    },
-    {
-      "name": "nobii",
-      "country": "Indonesia",
-      "score": 1200
-    },
-    {
-      "name": "Lisa",
-      "country": "Serbia",
-      "score": 975
-    },
-    {
-      "name": "Julia",
-      "country": "Brazil",
-      "score": 925
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-tuide-photocard-2026",

@@ -912,53 +912,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Valeria Gomez",
-      "country": "Colombia",
-      "score": 32125
-    },
-    {
-      "name": "Migdanyelis",
-      "country": "Brazil",
-      "score": 28100
-    },
-    {
-      "name": "Yarubis Dual",
-      "country": "Brazil",
-      "score": 11700
-    },
-    {
-      "name": "Emilia Amigo",
-      "country": "Chile",
-      "score": 11100
-    },
-    {
-      "name": "Sofia",
-      "country": "Chile",
-      "score": 7150
-    },
-    {
-      "name": "Alejandra",
-      "country": "Ecuador",
-      "score": 5850
-    },
-    {
-      "name": "Sharol",
-      "country": "Colombia",
-      "score": 5850
-    },
-    {
-      "name": "Sarita",
-      "country": "Colombia",
-      "score": 5625
-    },
-    {
-      "name": "Zoé Xiomara",
-      "country": "Mexico",
-      "score": 5050
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-santos-bravos-photocard-2026",

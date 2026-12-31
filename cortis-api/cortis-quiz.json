@@ -574,53 +574,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Minji Kim",
-      "country": "South Korea",
-      "score": 149900
-    },
-    {
-      "name": "Yurin",
-      "country": "Viet Nam",
-      "score": 140700
-    },
-    {
-      "name": "Hidaya",
-      "country": "Morocco",
-      "score": 138975
-    },
-    {
-      "name": "Ibtisam",
-      "country": "Myanmar",
-      "score": 136800
-    },
-    {
-      "name": "Carissa",
-      "country": "Indonesia",
-      "score": 16825
-    },
-    {
-      "name": "Kai",
-      "country": "Saudi Arabia",
-      "score": 9200
-    },
-    {
-      "name": "seichi",
-      "country": "Philippines",
-      "score": 8175
-    },
-    {
-      "name": "Kim Althea",
-      "country": "Philippines",
-      "score": 7350
-    },
-    {
-      "name": "mai",
-      "country": "Philippines",
-      "score": 5450
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

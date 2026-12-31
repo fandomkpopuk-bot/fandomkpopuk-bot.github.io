@@ -268,30 +268,34 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "promo-stories-2026-12",
-    "badge": "NEW FEATURE",
-    "title": "WhatsApp Idol Stories is Live!",
-    "description": "Get closer to SANTOS BRAVOS! Check out daily idol stories and comment directly on their moments.",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzAtBXIejrF8Iltz-pPtBvG9vtq0T3hRzfyzkDCLtBfKzD9SavVk1qgtM&s=10",
+    "id": "winner-ev-nfc-music-box-2027",
+    "badge": "🏆 WINNER & NEXT EVENT",
+    "title": "Photocard Set SANTOS BRAVOS Winner Announced!",
+    "description": "Congrats to Valeria Gomez (Colombia) for winning #1 in Photocard Set SANTOS BRAVOS with 32,125 pts! The leaderboard is reset—join the new NFC Music Box SANTOS BRAVOS event now and don't miss your chance to win!",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
     "rewards": [
       {
-        "icon": "circle-slice-8",
-        "text": "Daily idol photo stories"
+        "icon": "trophy",
+        "text": "#1 Winner: Valeria Gomez (Colombia) (32,125 pts)"
       },
       {
-        "icon": "comment-text-outline",
-        "text": "React & comment on stories"
+        "icon": "gift",
+        "text": "Next Event: NFC Music Box SANTOS BRAVOS"
+      },
+      {
+        "icon": "calendar",
+        "text": "Jan 1 – Jan 31, 2027"
       }
     ],
     "cta": {
-      "label": "View Stories",
+      "label": "Play Next Event",
       "action": "open_page",
-      "page": "FakeChat",
+      "page": "Event",
       "params": {
-        "initialTab": "stories"
+        "eventId": "ev-nfc-music-box-2027"
       }
     },
-    "start_date": "2026-12-01",
+    "start_date": "2027-01-01",
     "end_date": "2027-01-31"
   },
   "gallery": [

@@ -990,53 +990,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Hana Al-Mansoor",
-      "country": "Saudi Arabia",
-      "score": 39975
-    },
-    {
-      "name": "Jihan Roselia Arunika",
-      "country": "Indonesia",
-      "score": 35625
-    },
-    {
-      "name": "Lana",
-      "country": "Kurdistan",
-      "score": 4500
-    },
-    {
-      "name": "LiZ",
-      "country": "Spain",
-      "score": 3900
-    },
-    {
-      "name": "Lisa",
-      "country": "Serbia",
-      "score": 3850
-    },
-    {
-      "name": "Tergel",
-      "country": "Mongolia",
-      "score": 2950
-    },
-    {
-      "name": "Ishanika",
-      "country": "India",
-      "score": 2050
-    },
-    {
-      "name": "Diana",
-      "country": "United Kingdom",
-      "score": 1875
-    },
-    {
-      "name": "Daniel",
-      "country": "México",
-      "score": 1725
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

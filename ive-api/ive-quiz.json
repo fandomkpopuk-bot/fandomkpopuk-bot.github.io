@@ -1042,18 +1042,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Elena Popescu",
-      "country": "Romania",
-      "score": 1575
-    },
-    {
-      "name": "Ana",
-      "country": "Brazil",
-      "score": 1325
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

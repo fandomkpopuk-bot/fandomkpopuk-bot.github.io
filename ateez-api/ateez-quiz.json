@@ -1562,38 +1562,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Emma Laurent",
-      "country": "France",
-      "score": 29800
-    },
-    {
-      "name": "Sama Yeodoongie",
-      "country": "Saudi Arabia",
-      "score": 27275
-    },
-    {
-      "name": "choi",
-      "country": "Saudi Arabia",
-      "score": 3900
-    },
-    {
-      "name": "Yuyu",
-      "country": "Madagascar",
-      "score": 2800
-    },
-    {
-      "name": "Женя",
-      "country": "Россия",
-      "score": 1800
-    },
-    {
-      "name": "Febby",
-      "country": "Zambia",
-      "score": 1200
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-ateez-photocard-2026",

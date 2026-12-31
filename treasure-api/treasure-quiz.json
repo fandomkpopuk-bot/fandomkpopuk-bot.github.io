@@ -730,53 +730,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Pimchanok",
-      "country": "Thailand",
-      "score": 133425
-    },
-    {
-      "name": "TeumeOne",
-      "country": "South Korea",
-      "score": 124500
-    },
-    {
-      "name": "Nadia",
-      "country": "Indonesia",
-      "score": 78250
-    },
-    {
-      "name": "Haru",
-      "country": "Japan",
-      "score": 41600
-    },
-    {
-      "name": "Lucas",
-      "country": "France",
-      "score": 19850
-    },
-    {
-      "name": "Mateo",
-      "country": "Brazil",
-      "score": 12400
-    },
-    {
-      "name": "Chloe",
-      "country": "United States",
-      "score": 8750
-    },
-    {
-      "name": "Mina",
-      "country": "Philippines",
-      "score": 5925
-    },
-    {
-      "name": "Arif",
-      "country": "Malaysia",
-      "score": 3450
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-treasure-photocard-2026",

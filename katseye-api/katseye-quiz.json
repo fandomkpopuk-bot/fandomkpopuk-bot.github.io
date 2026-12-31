@@ -1562,53 +1562,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Sofia Martinez",
-      "country": "Mexico",
-      "score": 806500
-    },
-    {
-      "name": "Lisa",
-      "country": "Serbia",
-      "score": 708700
-    },
-    {
-      "name": "Ari",
-      "country": "Ghana",
-      "score": 69875
-    },
-    {
-      "name": "Zoeiseyekonic",
-      "country": "Philippines",
-      "score": 50575
-    },
-    {
-      "name": "Ziad",
-      "country": "Morocco",
-      "score": 41625
-    },
-    {
-      "name": "Sophia",
-      "country": "Australia",
-      "score": 40625
-    },
-    {
-      "name": "Damarlingga",
-      "country": "Indonesia",
-      "score": 35625
-    },
-    {
-      "name": "Eva",
-      "country": "France",
-      "score": 32650
-    },
-    {
-      "name": "Isabelle",
-      "country": "Zimbabwe",
-      "score": 30100
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

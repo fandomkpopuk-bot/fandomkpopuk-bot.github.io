@@ -834,53 +834,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Alya Putri",
-      "country": "Indonesia",
-      "score": 9130075
-    },
-    {
-      "name": "Felice Latavia Sen",
-      "country": "Indonesia",
-      "score": 8152875
-    },
-    {
-      "name": "Roma Elsayed",
-      "country": "Egypt",
-      "score": 3220900
-    },
-    {
-      "name": "chiquita",
-      "country": "Egypt",
-      "score": 2070525
-    },
-    {
-      "name": "Malak Magdy",
-      "country": "Egypt",
-      "score": 213700
-    },
-    {
-      "name": "Monsties/Blink",
-      "country": "India",
-      "score": 146500
-    },
-    {
-      "name": "Alexandra",
-      "country": "România",
-      "score": 60100
-    },
-    {
-      "name": "Binderr",
-      "country": "Mongolia",
-      "score": 56150
-    },
-    {
-      "name": "Rosie🪻🎀",
-      "country": "India 🇮🇳",
-      "score": 38875
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

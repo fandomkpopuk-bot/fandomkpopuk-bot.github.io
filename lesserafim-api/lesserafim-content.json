@@ -223,30 +223,35 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "chat-idol-available-2026",
-    "badge": "💬 Chat",
-    "title": "Chat With Your Idol Is Back!",
-    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
+    "id": "winner-ev-nfc-music-box-2027",
+    "badge": "🏆 WINNER & NEXT EVENT",
+    "title": "Photocard Set LE SSERAFIM Winner Announced!",
+    "description": "Congrats to Hana Al-Mansoor (Saudi Arabia) for winning #1 in Photocard Set LE SSERAFIM with 39,975 pts! The leaderboard is reset—join the new NFC Music Box LE SSERAFIM event now and don't miss your chance to win!",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
     "rewards": [
       {
-        "icon": "message-circle",
-        "text": "Chat with your idol anytime"
+        "icon": "trophy",
+        "text": "#1 Winner: Hana Al-Mansoor (Saudi Arabia) (39,975 pts)"
       },
       {
-        "icon": "sparkles",
-        "text": "Fresh replies waiting for you"
+        "icon": "gift",
+        "text": "Next Event: NFC Music Box LE SSERAFIM"
       },
       {
-        "icon": "heart",
-        "text": "Make their day — and yours"
+        "icon": "calendar",
+        "text": "Jan 1 – Jan 31, 2027"
       }
     ],
     "cta": {
-      "label": "Start Chatting",
+      "label": "Play Next Event",
       "action": "open_page",
-      "page": "Home"
+      "page": "Event",
+      "params": {
+        "eventId": "ev-nfc-music-box-2027"
+      }
     },
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AQQRJUy8rBEoKIBPNo8gElpv_us9jtE-kK273wtq8vnRl0DhDUDP0W2o&s=10"
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31"
   },
   "gallery": [
     {

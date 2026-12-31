@@ -147,30 +147,31 @@
     "isTrackingPasportCard": true
   },
   "announcement": {
-    "id": "chat-idol-available-2026",
-    "badge": "💬 Chat",
-    "title": "Chat With Your Idol Is Back!",
-    "description": "Maintenance is over — your favorite idol is ready to talk. Jump into a 1-on-1 chat and make their day (and yours)!",
+    "id": "winner-ev-nfc-music-box-2027",
+    "badge": "🏆 WINNER & NEXT EVENT",
+    "title": "Photocard Set aespa Winner Announced!",
+    "description": "The Photocard Set aespa event has officially ended! The leaderboard has been reset—join the new NFC Music Box aespa event now and claim #1!",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
     "rewards": [
       {
-        "icon": "message-circle",
-        "text": "Chat with your idol anytime"
+        "icon": "gift",
+        "text": "Next Event: NFC Music Box aespa"
       },
       {
-        "icon": "sparkles",
-        "text": "Fresh replies waiting for you"
-      },
-      {
-        "icon": "heart",
-        "text": "Make their day — and yours"
+        "icon": "calendar",
+        "text": "Jan 1 – Jan 31, 2027"
       }
     ],
     "cta": {
-      "label": "Start Chatting",
+      "label": "Play Next Event",
       "action": "open_page",
-      "page": "Home"
+      "page": "Event",
+      "params": {
+        "eventId": "ev-nfc-music-box-2027"
+      }
     },
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AQQRJUy8rBEoKIBPNo8gElpv_us9jtE-kK273wtq8vnRl0DhDUDP0W2o&s=10"
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31"
   },
   "gallery": [
     {

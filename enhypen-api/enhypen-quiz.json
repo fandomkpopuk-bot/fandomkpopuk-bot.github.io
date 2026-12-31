@@ -808,53 +808,7 @@
       ]
     }
   ],
-  "leaderboard": [
-    {
-      "name": "Linh Nguyen",
-      "country": "Viet Nam",
-      "score": 1201500
-    },
-    {
-      "name": "ENH7PEN...",
-      "country": "Pakistan",
-      "score": 1023475
-    },
-    {
-      "name": "nia<3",
-      "country": "Malaysia",
-      "score": 31675
-    },
-    {
-      "name": "Yeikneli",
-      "country": "Mexico",
-      "score": 4225
-    },
-    {
-      "name": "barba",
-      "country": "indonesia",
-      "score": 2575
-    },
-    {
-      "name": "Ayyri Engene",
-      "country": "Engene",
-      "score": 2575
-    },
-    {
-      "name": "Rayyah",
-      "country": "Nigeria",
-      "score": 2275
-    },
-    {
-      "name": "Lana",
-      "country": "Morocco",
-      "score": 1875
-    },
-    {
-      "name": "M Tanishka Sai",
-      "country": "India",
-      "score": 1300
-    }
-  ],
+  "leaderboard": [],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",
