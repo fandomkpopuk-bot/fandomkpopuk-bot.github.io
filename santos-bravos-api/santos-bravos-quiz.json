@@ -912,7 +912,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Génesis",
+      "country": "Bolivia",
+      "score": 1425
+    }
+  ],
   "event_list": [
     {
       "id": "ev-santos-bravos-photocard-2026",

@@ -652,7 +652,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Shofie salsabila",
+      "country": "Indonesia",
+      "score": 12250
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",
