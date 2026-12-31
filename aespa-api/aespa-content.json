@@ -150,9 +150,13 @@
     "id": "winner-ev-nfc-music-box-2027",
     "badge": "🏆 WINNER & NEXT EVENT",
     "title": "Photocard Set aespa Winner Announced!",
-    "description": "The Photocard Set aespa event has officially ended! The leaderboard has been reset—join the new NFC Music Box aespa event now and claim #1!",
+    "description": "Congrats to Amina Hassan (Egypt) for winning #1 in Photocard Set aespa with 21,500 pts! The leaderboard is reset—join the new NFC Music Box aespa event now and don't miss your chance to win!",
     "image": "https://http2.mlstatic.com/D_NQ_NP_814506-CBT116610201425_082026-O.webp",
     "rewards": [
+      {
+        "icon": "trophy",
+        "text": "#1 Winner: Amina Hassan (Egypt) (21,500 pts)"
+      },
       {
         "icon": "gift",
         "text": "Next Event: NFC Music Box aespa"
