@@ -296,7 +296,12 @@
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
     "isStoriesEnabled": true,
-    "isTrackingPasportCard": true
+    "isTrackingPasportCard": true,
+    "isNewArcadeGame": true
+  },
+  "arcade_floating_data": {
+    "image": "https://fandomkpopuk-bot.github.io/global/arcade-game/piano-tiles-fab.gif",
+    "baseUrl": "https://daebak.artetis.my.id/games/piano-tiles/babymonster"
   },
   "gallery": [
     {
