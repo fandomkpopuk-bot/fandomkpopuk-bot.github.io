@@ -782,7 +782,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Karine",
+      "country": "Madagascar",
+      "score": 1725
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

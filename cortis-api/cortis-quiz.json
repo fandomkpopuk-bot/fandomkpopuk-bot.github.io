@@ -574,7 +574,18 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Simar kaur",
+      "country": "United Arab Emirates",
+      "score": 5325
+    },
+    {
+      "name": "aisyah",
+      "country": "Malaysia",
+      "score": 1175
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

@@ -1562,7 +1562,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Sama Yeodoongie",
+      "country": "Saudi Arabia",
+      "score": 2900
+    }
+  ],
   "event_list": [
     {
       "id": "ev-ateez-photocard-2026",
