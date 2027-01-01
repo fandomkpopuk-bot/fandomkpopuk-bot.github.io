@@ -1432,7 +1432,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Mila Schwarz",
+      "country": "Germany",
+      "score": 1075
+    }
+  ],
   "event_list": [
     {
       "id": "ev-aespa-photocard-2026",

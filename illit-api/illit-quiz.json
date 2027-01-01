@@ -977,7 +977,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Bachira",
+      "country": "Colombia",
+      "score": 1025
+    }
+  ],
   "event_list": [
     {
       "id": "ev-illit-photocard-2026",

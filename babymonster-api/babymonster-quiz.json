@@ -834,7 +834,18 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Felice Latavia Sen",
+      "country": "Indonesia",
+      "score": 12050
+    },
+    {
+      "name": "Aditi",
+      "country": "India",
+      "score": 1500
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

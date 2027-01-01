@@ -1562,7 +1562,18 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Diana",
+      "country": "United Kingdom",
+      "score": 36325
+    },
+    {
+      "name": "Lavu",
+      "country": "India",
+      "score": 6950
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

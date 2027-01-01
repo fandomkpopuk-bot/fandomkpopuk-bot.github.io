@@ -654,9 +654,24 @@
   ],
   "leaderboard": [
     {
+      "name": "Azkiya",
+      "country": "Indonesia",
+      "score": 45575
+    },
+    {
       "name": "Shofie salsabila",
       "country": "Indonesia",
       "score": 12250
+    },
+    {
+      "name": "Nabila",
+      "country": "Indonesia",
+      "score": 1300
+    },
+    {
+      "name": "Hashifah",
+      "country": "Indonesia",
+      "score": 1200
     }
   ],
   "event_list": [
