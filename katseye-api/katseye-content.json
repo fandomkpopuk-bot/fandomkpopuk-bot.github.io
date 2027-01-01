@@ -150,35 +150,32 @@
     }
   ],
   "announcement": {
-    "id": "winner-ev-nfc-music-box-2027",
-    "badge": "🏆 WINNER & NEXT EVENT",
-    "title": "Photocard Set KATSEYE Winner Announced!",
-    "description": "Congrats to Sofia Martinez (Mexico) for winning #1 in Photocard Set KATSEYE with 806,500 pts! The leaderboard is reset—join the new NFC Music Box KATSEYE event now and don't miss your chance to win!",
-    "image": "https://katseyemusicbox.com/img/p/foto-01.webp",
+    "id": "promo-beat-kpop-2027-01",
+    "badge": "🎹 NEW GAME",
+    "title": "Play Beat K-Pop Piano Tiles!",
+    "description": "Tap to the rhythm of KATSEYE's hit songs, unlock stages, and collect Star Chests! Make sure your app is updated to the latest version to play.",
+    "image": "https://fandomkpopuk-bot.github.io/assets/img/beat-kpop-promo.jpg",
     "rewards": [
       {
+        "icon": "music",
+        "text": "Piano Tiles rhythm stages"
+      },
+      {
         "icon": "trophy",
-        "text": "#1 Winner: Sofia Martinez (Mexico) (806,500 pts)"
+        "text": "Unlock Star Chests & 3-star clears"
       },
       {
-        "icon": "gift",
-        "text": "Next Event: NFC Music Box KATSEYE"
-      },
-      {
-        "icon": "calendar",
-        "text": "Jan 1 – Jan 31, 2027"
+        "icon": "download",
+        "text": "Update app to the latest version"
       }
     ],
     "cta": {
-      "label": "Play Next Event",
-      "action": "open_page",
-      "page": "Event",
-      "params": {
-        "eventId": "ev-nfc-music-box-2027"
-      }
+      "label": "Update & Play Now",
+      "action": "open_url",
+      "url": "https://play.google.com/store/apps/details?id=com.katseye.update"
     },
     "start_date": "2027-01-01",
-    "end_date": "2027-01-31"
+    "end_date": "2027-02-28"
   },
   "config": {
     "isAdsEnabled": true,
