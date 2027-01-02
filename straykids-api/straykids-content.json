@@ -291,6 +291,7 @@
     "adsType": "reward",
     "isVideoCallEnabled": true,
     "isChatEnabled": true,
+    "isKaraokeEnabled": true,
     "isStoriesEnabled": true,
     "isTrackingPasportCard": true,
     "isNewArcadeGame": true
