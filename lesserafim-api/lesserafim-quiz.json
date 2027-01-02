@@ -990,7 +990,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Diana",
+      "country": "United Kingdom , Norwich",
+      "score": 1950
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

@@ -914,9 +914,19 @@
   ],
   "leaderboard": [
     {
+      "name": "Migdanyelis",
+      "country": "Brazil",
+      "score": 21250
+    },
+    {
       "name": "Génesis",
       "country": "Bolivia",
       "score": 1425
+    },
+    {
+      "name": "Ignacia",
+      "country": "Chile",
+      "score": 1150
     }
   ],
   "event_list": [

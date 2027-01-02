@@ -1081,7 +1081,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Eldest_1437",
+      "country": "Pakistan",
+      "score": 1200
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",

@@ -808,7 +808,13 @@
       ]
     }
   ],
-  "leaderboard": [],
+  "leaderboard": [
+    {
+      "name": "Joanna",
+      "country": "Uganda",
+      "score": 1325
+    }
+  ],
   "event_list": [
     {
       "id": "ev-photocard-set-2026",
