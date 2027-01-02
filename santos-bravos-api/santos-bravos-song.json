@@ -76,7 +76,270 @@
       "popularity": 46000,
       "youtube_id": "n2fWMfffE-E",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/n2fWMfffE-E.mp3",
-      "image": "https://i.ytimg.com/vi/n2fWMfffE-E/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/n2fWMfffE-E/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 7.94,
+          "end": 10.68,
+          "text": "Vístete que hoy vamo' a salir, sí, sí, sí"
+        },
+        {
+          "time": 11.66,
+          "end": 15.58,
+          "text": "Te tengo un plan, imagina, you and me"
+        },
+        {
+          "time": 15.58,
+          "end": 18.5,
+          "text": "En el camión con tu canción en repeat"
+        },
+        {
+          "time": 19.54,
+          "end": 21.1,
+          "text": "Dame una sonrisita, bebé"
+        },
+        {
+          "time": 21.58,
+          "end": 23.58,
+          "text": "Que te ves más bonita feliz, sí"
+        },
+        {
+          "time": 23.92,
+          "end": 27.78,
+          "text": "Yo solito me río (Yeah, yeah, yeah, yeah, yeah)"
+        },
+        {
+          "time": 27.84,
+          "end": 31.36,
+          "text": "Cuando me dicen que esto no es vida"
+        },
+        {
+          "time": 31.62,
+          "end": 36.04,
+          "text": "Si me ven amaneci'o (Yeah, yeah, yeah, yeah, yeah)"
+        },
+        {
+          "time": 36.04,
+          "end": 40.14,
+          "text": "Déjenme que ahí es donde quiero estar"
+        },
+        {
+          "time": 40.7,
+          "end": 42.18,
+          "text": "El sol va saliendo"
+        },
+        {
+          "time": 42.62,
+          "end": 48.34,
+          "text": "Tengo el celular en 0%, pero no pasa na'"
+        },
+        {
+          "time": 48.68,
+          "end": 49.92,
+          "text": "No tengo videos"
+        },
+        {
+          "time": 50.66,
+          "end": 53.58,
+          "text": "Pero esta noche no se nos va a olvidar"
+        },
+        {
+          "time": 53.88,
+          "end": 55.9,
+          "text": "Donde quiero estar"
+        },
+        {
+          "time": 56.32,
+          "end": 58,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 58.14,
+          "end": 60.08,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 60.16,
+          "end": 63.54,
+          "text": "Donde yo quiero estar esta noche, esta noche"
+        },
+        {
+          "time": 64.02,
+          "end": 66.02,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 66.14,
+          "end": 68.04,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 68.14,
+          "end": 71.6,
+          "text": "Donde yo quiero estar esta noche, esta noche"
+        },
+        {
+          "time": 71.9,
+          "end": 74.54,
+          "text": "No hay que pensar en lo que ya, ya pasó"
+        },
+        {
+          "time": 75.3,
+          "end": 78.48,
+          "text": "Confío en que lo que viene 'tá mejor"
+        },
+        {
+          "time": 79.42,
+          "end": 81.46,
+          "text": "Deja lo que digan, lo que digan"
+        },
+        {
+          "time": 81.62,
+          "end": 83.32,
+          "text": "Que la gente siempre va a hablar"
+        },
+        {
+          "time": 83.54,
+          "end": 86.2,
+          "text": "El que puede, puede, y el que no va a criticar"
+        },
+        {
+          "time": 86.56,
+          "end": 87.58,
+          "text": "Sí, sí"
+        },
+        {
+          "time": 87.9,
+          "end": 91.76,
+          "text": "Yo solito me río (Yeah, yeah, yeah, yeah, yeah)"
+        },
+        {
+          "time": 91.76,
+          "end": 95.26,
+          "text": "Cuando me dicen que esto no es vida"
+        },
+        {
+          "time": 95.64,
+          "end": 99.72,
+          "text": "Si me ven amaneci'o (Yeah, yeah, yeah, yeah, yeah)"
+        },
+        {
+          "time": 99.76,
+          "end": 104.12,
+          "text": "Déjenme que ahí es donde quiero estar"
+        },
+        {
+          "time": 104.68,
+          "end": 106.2,
+          "text": "El sol va saliendo"
+        },
+        {
+          "time": 106.66,
+          "end": 112.56,
+          "text": "Tengo el celular en 0%, pero no pasa na'"
+        },
+        {
+          "time": 112.6,
+          "end": 114.48,
+          "text": "No tengo video'"
+        },
+        {
+          "time": 114.66,
+          "end": 117.58,
+          "text": "Pero esta noche no se nos va a olvidar"
+        },
+        {
+          "time": 117.86,
+          "end": 119.98,
+          "text": "Donde quiero estar"
+        },
+        {
+          "time": 120.32,
+          "end": 122.04,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 122.22,
+          "end": 124.4,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 124.4,
+          "end": 127.64,
+          "text": "Donde yo quiero estar esta noche, esta noche"
+        },
+        {
+          "time": 128.32,
+          "end": 130.26,
+          "text": "Donde yo quiero estar (Oh, yeah; Oh, yeah)"
+        },
+        {
+          "time": 130.26,
+          "end": 132.3,
+          "text": "Donde yo quiero estar (Oh, yeah; Oh, yeah)"
+        },
+        {
+          "time": 132.3,
+          "end": 133.6,
+          "text": "Donde quiero estar"
+        },
+        {
+          "time": 133.88,
+          "end": 138.18,
+          "text": "El sol va saliendo"
+        },
+        {
+          "time": 138.5,
+          "end": 144.06,
+          "text": "Tengo el celular en 0%, pero no pasa na'"
+        },
+        {
+          "time": 144.66,
+          "end": 145.8,
+          "text": "No tengo videos"
+        },
+        {
+          "time": 146.62,
+          "end": 150.06,
+          "text": "Pero esta noche no se nos va a olvidar (Ooh)"
+        },
+        {
+          "time": 150.42,
+          "end": 153.54,
+          "text": "Donde quiero estar"
+        },
+        {
+          "time": 154.26,
+          "end": 156.38,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 156.38,
+          "end": 156.58,
+          "text": "Donde yo quiero estar (Oh, yeah)"
+        },
+        {
+          "time": 156.58,
+          "end": 160.36,
+          "text": "Donde yo quiero estar esta noche, esta noche (Oh, yeah)"
+        },
+        {
+          "time": 160.36,
+          "end": 164.54,
+          "text": "Donde yo quiero estar (Oh, yeah; Oh, yeah)"
+        },
+        {
+          "time": 164.54,
+          "end": 167.54,
+          "text": "Donde yo quiero estar (Oh, yeah; Oh, yeah)"
+        },
+        {
+          "time": 167.54,
+          "end": 168.08,
+          "text": "Donde quiero estar"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-n2fWMfffE-E.mp3"
     },
     {
       "title": "WOW",
@@ -157,7 +420,285 @@
       "popularity": 46000,
       "youtube_id": "ImzEQn1ikHQ",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/ImzEQn1ikHQ.mp3",
-      "image": "https://i.ytimg.com/vi/ImzEQn1ikHQ/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/ImzEQn1ikHQ/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 0.32,
+          "end": 0.62,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 0.76,
+          "end": 8.1,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 8.1,
+          "end": 8.4,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 8.4,
+          "end": 10.04,
+          "text": "Wow, pero juntos nos vemos brutal"
+        },
+        {
+          "time": 10.92,
+          "end": 13.54,
+          "text": "Ya me cansé de disimular (pa' qué)"
+        },
+        {
+          "time": 14.14,
+          "end": 16.46,
+          "text": "Dicen que ya no se me ve igual (lo sé)"
+        },
+        {
+          "time": 16.78,
+          "end": 19.7,
+          "text": "¿Qué me hiciste, que me tienes mal, bebé?"
+        },
+        {
+          "time": 19.74,
+          "end": 21.14,
+          "text": "Pero por ti espero"
+        },
+        {
+          "time": 22.34,
+          "end": 25,
+          "text": "Todas las canciones cool me hablan de ti"
+        },
+        {
+          "time": 25.38,
+          "end": 27.76,
+          "text": "Vivo en una peli desde que te vi"
+        },
+        {
+          "time": 28.1,
+          "end": 30.62,
+          "text": "Se me olvida todo si me hablas así"
+        },
+        {
+          "time": 31.02,
+          "end": 32.72,
+          "text": "Pero por ti espero"
+        },
+        {
+          "time": 33.56,
+          "end": 38.54,
+          "text": "No sabes cuántas veces te soñé (uuh)"
+        },
+        {
+          "time": 39.4,
+          "end": 42.68,
+          "text": "Que me vuelves loco, se me ve"
+        },
+        {
+          "time": 43.96,
+          "end": 45.56,
+          "text": "Baby, llámalo destino"
+        },
+        {
+          "time": 46.36,
+          "end": 47.4,
+          "text": "A mí me da igual"
+        },
+        {
+          "time": 47.7,
+          "end": 49.7,
+          "text": "De aquí pa' allá voy a..."
+        },
+        {
+          "time": 49.76,
+          "end": 51.2,
+          "text": "A donde sea, pero contigo"
+        },
+        {
+          "time": 51.82,
+          "end": 53.02,
+          "text": "No sé si eres real"
+        },
+        {
+          "time": 53.6,
+          "end": 55.2,
+          "text": "Pero juntos nos vemos brutal"
+        },
+        {
+          "time": 55.94,
+          "end": 58.54,
+          "text": "Es crazy, ya eso ya lo sé"
+        },
+        {
+          "time": 58.68,
+          "end": 60.84,
+          "text": "Pero baby, aquí estamos"
+        },
+        {
+          "time": 61.5,
+          "end": 64.32,
+          "text": "Llámalo destino, a mí me da igual"
+        },
+        {
+          "time": 64.9,
+          "end": 66.46,
+          "text": "Pero juntos nos vemos brutal"
+        },
+        {
+          "time": 69.78,
+          "end": 75.54,
+          "text": "Wow (yeah, yeah, yeah)"
+        },
+        {
+          "time": 75.54,
+          "end": 77.8,
+          "text": "Wow, pero juntos nos vemos brutal"
+        },
+        {
+          "time": 78.62,
+          "end": 81.34,
+          "text": "No me imagino con nadie más (pa' qué)"
+        },
+        {
+          "time": 81.92,
+          "end": 84.26,
+          "text": "Dices que estoy loco y eso ya lo sé"
+        },
+        {
+          "time": 84.68,
+          "end": 86.96,
+          "text": "Te juro que odio cuando te vas, bebé"
+        },
+        {
+          "time": 87.48,
+          "end": 89.06,
+          "text": "Pero por ti espero"
+        },
+        {
+          "time": 89.96,
+          "end": 92.76,
+          "text": "Imagina la playa, solo el mar, tú y yo"
+        },
+        {
+          "time": 93.14,
+          "end": 95.4,
+          "text": "Pide lo que quieras, voy a dártelo"
+        },
+        {
+          "time": 95.86,
+          "end": 101.04,
+          "text": "Un besito tuyo me para el reloj"
+        },
+        {
+          "time": 101.26,
+          "end": 105.54,
+          "text": "No sabes cuántas veces te soñé"
+        },
+        {
+          "time": 105.7,
+          "end": 110.52,
+          "text": "Que me vuelves loco, se me ve"
+        },
+        {
+          "time": 111.72,
+          "end": 113.34,
+          "text": "Baby, llámalo destino"
+        },
+        {
+          "time": 114.14,
+          "end": 115.18,
+          "text": "A mí me da igual"
+        },
+        {
+          "time": 115.5,
+          "end": 117.46,
+          "text": "De aquí pa' allá voy a..."
+        },
+        {
+          "time": 117.6,
+          "end": 118.98,
+          "text": "A donde sea, pero contigo"
+        },
+        {
+          "time": 119.6,
+          "end": 120.92,
+          "text": "No sé si eres real"
+        },
+        {
+          "time": 121.36,
+          "end": 122.98,
+          "text": "Pero juntos nos vemos brutal"
+        },
+        {
+          "time": 123.78,
+          "end": 126.28,
+          "text": "Es crazy, ya eso ya lo sé"
+        },
+        {
+          "time": 126.52,
+          "end": 128.68,
+          "text": "Pero baby, aquí estamos"
+        },
+        {
+          "time": 129.28,
+          "end": 132.08,
+          "text": "Llámalo destino, a mí me da igual"
+        },
+        {
+          "time": 132.64,
+          "end": 134.2,
+          "text": "Pero juntos nos vemos brutal"
+        },
+        {
+          "time": 135.48,
+          "end": 138.24,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 138.74,
+          "end": 143.58,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 143.58,
+          "end": 144.12,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 144.12,
+          "end": 145.36,
+          "text": "Wow, pero juntos nos vemos brutal"
+        },
+        {
+          "time": 146.06,
+          "end": 147.38,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 147.38,
+          "end": 149.42,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 150.38,
+          "end": 152.24,
+          "text": "Ta ta, ta ta ta, ta tarara"
+        },
+        {
+          "time": 153.3,
+          "end": 158.58,
+          "text": "Wow, pero juntos nos vemos brutal"
+        },
+        {
+          "time": 160.28,
+          "end": 165.1,
+          "text": "Wow, yeah, yeah, yeah"
+        },
+        {
+          "time": 165.1,
+          "end": 167.98,
+          "text": "Wow, pero juntos nos vemos brutal"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-ImzEQn1ikHQ.mp3"
     },
     {
       "title": "MHM",
@@ -217,7 +758,200 @@
       "popularity": 46000,
       "youtube_id": "CWJjFcGR-Nc",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/CWJjFcGR-Nc.mp3",
-      "image": "https://i.ytimg.com/vi/CWJjFcGR-Nc/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/CWJjFcGR-Nc/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 4.4,
+          "end": 8.26,
+          "text": "Esos ojitos caramelo"
+        },
+        {
+          "time": 8.94,
+          "end": 12.46,
+          "text": "Con ese pelo combinan fenomenal"
+        },
+        {
+          "time": 13.32,
+          "end": 16.28,
+          "text": "Vi una estrella y pido un deseo"
+        },
+        {
+          "time": 17.08,
+          "end": 24.86,
+          "text": "Lo que yo quiero es que me vuelvas a mirar"
+        },
+        {
+          "time": 24.86,
+          "end": 28.38,
+          "text": "Uuuu, tan linda"
+        },
+        {
+          "time": 28.7,
+          "end": 34.74,
+          "text": "Tan fría, tan tú"
+        },
+        {
+          "time": 34.74,
+          "end": 37.9,
+          "text": "Uuuu, mi favorita eres tú"
+        },
+        {
+          "time": 38.26,
+          "end": 40.38,
+          "text": "No sé olvidarte, baby, sorry"
+        },
+        {
+          "time": 40.72,
+          "end": 42.62,
+          "text": "Olvidarte, baby, sorry (Olvidarte, baby, sorry)"
+        },
+        {
+          "time": 42.62,
+          "end": 46.16,
+          "text": "Vivo pendiente a tus stories (pendiente a tus stories)"
+        },
+        {
+          "time": 46.2,
+          "end": 49.2,
+          "text": "Aquí no consigo borrarte ni un poco"
+        },
+        {
+          "time": 49.82,
+          "end": 54,
+          "text": "Y tú, tú tampoco a mí, mhm"
+        },
+        {
+          "time": 54.66,
+          "end": 58.06,
+          "text": "Di que no me extrañas, mhm-mhm"
+        },
+        {
+          "time": 58.52,
+          "end": 61.9,
+          "text": "Di que no piensas en mí, mhm-mhm"
+        },
+        {
+          "time": 62.52,
+          "end": 66.58,
+          "text": "Mejor que me engañas, mhm-mhm"
+        },
+        {
+          "time": 66.58,
+          "end": 68.6,
+          "text": "Pero no sabes mentir"
+        },
+        {
+          "time": 69.9,
+          "end": 71.22,
+          "text": "Al menos no a mí"
+        },
+        {
+          "time": 72.34,
+          "end": 73.52,
+          "text": "Escucho tu canción"
+        },
+        {
+          "time": 74.3,
+          "end": 75.84,
+          "text": "Solo en el mismo cuarto"
+        },
+        {
+          "time": 76.56,
+          "end": 77.88,
+          "text": "No hay nada peor"
+        },
+        {
+          "time": 78.52,
+          "end": 79.86,
+          "text": "Que extrañarte tanto"
+        },
+        {
+          "time": 80.12,
+          "end": 81.74,
+          "text": "Es que no hay botón de like"
+        },
+        {
+          "time": 82.18,
+          "end": 83.86,
+          "text": "Pa' todo lo que me gusta"
+        },
+        {
+          "time": 84.56,
+          "end": 85.88,
+          "text": "Sabes que me gusta"
+        },
+        {
+          "time": 86.58,
+          "end": 87.88,
+          "text": "Tú no sabes cuánto"
+        },
+        {
+          "time": 88.32,
+          "end": 92.4,
+          "text": "Uuuu, tan linda"
+        },
+        {
+          "time": 92.7,
+          "end": 98.78,
+          "text": "Tan fría, tan tú"
+        },
+        {
+          "time": 98.78,
+          "end": 101.9,
+          "text": "Uuuu, mi favorita eres tú"
+        },
+        {
+          "time": 102.26,
+          "end": 104.36,
+          "text": "No sé olvidarte, baby, sorry"
+        },
+        {
+          "time": 104.72,
+          "end": 106.56,
+          "text": "Olvidarte, baby, sorry (Olvidarte, baby, sorry)"
+        },
+        {
+          "time": 106.56,
+          "end": 110.14,
+          "text": "Vivo pendiente a tus stories (pendiente a tus stories)"
+        },
+        {
+          "time": 110.18,
+          "end": 113.24,
+          "text": "Aquí no consigo borrarte ni un poco"
+        },
+        {
+          "time": 113.92,
+          "end": 117.92,
+          "text": "Y tú, tú tampoco a mí (tú tampoco a mí), mhm"
+        },
+        {
+          "time": 118.66,
+          "end": 121.54,
+          "text": "Di que no me extrañas, mhm-mhm"
+        },
+        {
+          "time": 121.54,
+          "end": 125.84,
+          "text": "Di que no piensas en mí, mhm-mhm"
+        },
+        {
+          "time": 126.5,
+          "end": 130.5,
+          "text": "Mejor que me engañas, mhm-mhm"
+        },
+        {
+          "time": 130.5,
+          "end": 132.5,
+          "text": "Pero no sabes mentir"
+        },
+        {
+          "time": 133.76,
+          "end": 135.2,
+          "text": "Al menos no a mí"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-CWJjFcGR-Nc.mp3"
     },
     {
       "title": "KAWASAKI",
@@ -297,7 +1031,265 @@
       "popularity": 46000,
       "youtube_id": "bLuMiW2O4so",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/bLuMiW2O4so.mp3",
-      "image": "https://i.ytimg.com/vi/bLuMiW2O4so/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/bLuMiW2O4so/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 4.84,
+          "end": 5.78,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 6.48,
+          "end": 9.2,
+          "text": "Cómo tú me bailas, do you love me?"
+        },
+        {
+          "time": 9.9,
+          "end": 11.58,
+          "text": "Me aceleras como Kawasaki"
+        },
+        {
+          "time": 13.12,
+          "end": 15.32,
+          "text": "Tú me tiene' loco, loco por ti"
+        },
+        {
+          "time": 16.28,
+          "end": 19.64,
+          "text": "Quédate esta noche, no te vay-ay-ay-ay'"
+        },
+        {
+          "time": 19.98,
+          "end": 20.74,
+          "text": "Eu quero mais"
+        },
+        {
+          "time": 21.48,
+          "end": 22.76,
+          "text": "Contigo quiero, quiero"
+        },
+        {
+          "time": 23.28,
+          "end": 24.52,
+          "text": "Pégate mais, mais"
+        },
+        {
+          "time": 25.24,
+          "end": 26.52,
+          "text": "Eh-eh-eh-eh-eh"
+        },
+        {
+          "time": 26.52,
+          "end": 27.96,
+          "text": "No me importan las demáis"
+        },
+        {
+          "time": 28.18,
+          "end": 29.42,
+          "text": "Contigo quiero, quiero"
+        },
+        {
+          "time": 29.7,
+          "end": 31.24,
+          "text": "Tú a mí me aceleras, brr"
+        },
+        {
+          "time": 31.36,
+          "end": 32.32,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 34.26,
+          "end": 37.74,
+          "text": "Cómo tú me bailas, do you love me?"
+        },
+        {
+          "time": 37.94,
+          "end": 39.8,
+          "text": "Me aceleras como Kawasaki"
+        },
+        {
+          "time": 41.16,
+          "end": 43.6,
+          "text": "Tú me tiene' loco, loco por ti"
+        },
+        {
+          "time": 44.42,
+          "end": 47.56,
+          "text": "Quédate esta noche, no te vay-ay-ay-ay'"
+        },
+        {
+          "time": 47.92,
+          "end": 51,
+          "text": "Yo te miro y si tú me mira'"
+        },
+        {
+          "time": 51.18,
+          "end": 54.58,
+          "text": "Yo-yo te sigo a donde me diga', oh"
+        },
+        {
+          "time": 54.74,
+          "end": 57.76,
+          "text": "Cómo tú me bailas, do you love me?"
+        },
+        {
+          "time": 58,
+          "end": 72.6,
+          "text": "Me aceleras como Kawasaki, yeh-eh-eh"
+        },
+        {
+          "time": 72.6,
+          "end": 73.68,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 74.18,
+          "end": 74.38,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 74.38,
+          "end": 76.56,
+          "text": "Mien-mien-mientras sale el sol, tú y yo bailando"
+        },
+        {
+          "time": 77.12,
+          "end": 80.2,
+          "text": "Yo-yo-yo quiero besarte, dime cuándo, cuándo"
+        },
+        {
+          "time": 80.2,
+          "end": 80.62,
+          "text": "Quiero"
+        },
+        {
+          "time": 81.04,
+          "end": 83.1,
+          "text": "Quiero que el tiempo pase más lento"
+        },
+        {
+          "time": 83.9,
+          "end": 86.52,
+          "text": "Porque la noche se está acabando"
+        },
+        {
+          "time": 87.66,
+          "end": 88.6,
+          "text": "Eu quero mais"
+        },
+        {
+          "time": 89.34,
+          "end": 90.64,
+          "text": "Contigo quiero, quiero"
+        },
+        {
+          "time": 91.14,
+          "end": 92.42,
+          "text": "Pégate mais, mais"
+        },
+        {
+          "time": 92.8,
+          "end": 94.34,
+          "text": "Eh-eh-eh-eh-eh"
+        },
+        {
+          "time": 94.5,
+          "end": 95.86,
+          "text": "No me importan las demáis"
+        },
+        {
+          "time": 96.1,
+          "end": 97.26,
+          "text": "Contigo quiero, quiero"
+        },
+        {
+          "time": 97.54,
+          "end": 98.94,
+          "text": "Tú a mí me aceleras, brr"
+        },
+        {
+          "time": 99.22,
+          "end": 100.14,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 100.84,
+          "end": 104.14,
+          "text": "Cómo tú me bailas, do you love me?"
+        },
+        {
+          "time": 104.22,
+          "end": 105.88,
+          "text": "Me aceleras como Kawasaki"
+        },
+        {
+          "time": 107.24,
+          "end": 109.8,
+          "text": "Tú me tiene' loco, loco por ti"
+        },
+        {
+          "time": 110.68,
+          "end": 113.7,
+          "text": "Quédate esta noche, no te vay-ay-ay-ay'"
+        },
+        {
+          "time": 114.08,
+          "end": 117.08,
+          "text": "Yo te miro y si tú me miras"
+        },
+        {
+          "time": 117.44,
+          "end": 120.56,
+          "text": "Yo-yo te sigo a donde me digas"
+        },
+        {
+          "time": 120.8,
+          "end": 124,
+          "text": "Cómo tú me bailas, do you love me?"
+        },
+        {
+          "time": 124.12,
+          "end": 150.5,
+          "text": "Me aceleras como Kawasaki, yeh-eh-eh"
+        },
+        {
+          "time": 150.5,
+          "end": 153.08,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 153.52,
+          "end": 153.67,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 154.2,
+          "end": 157.02,
+          "text": "Kawasaki, Kawasaki"
+        },
+        {
+          "time": 157.21,
+          "end": 157.36,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 157.21,
+          "end": 157.36,
+          "text": "Kawasaki, Kawasaki"
+        },
+        {
+          "time": 157.21,
+          "end": 157.36,
+          "text": "Como Kawasaki"
+        },
+        {
+          "time": 157.21,
+          "end": 157.36,
+          "text": "Como Kawasaki"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-bLuMiW2O4so.mp3"
     },
     {
       "title": "VELOCIDADE",
@@ -394,7 +1386,360 @@
       "popularity": 46000,
       "youtube_id": "A5c57jP-RZA",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/A5c57jP-RZA.mp3",
-      "image": "https://i.ytimg.com/vi/A5c57jP-RZA/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/A5c57jP-RZA/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 3.78,
+          "end": 4.44,
+          "text": "Quando ela treme"
+        },
+        {
+          "time": 4.62,
+          "end": 5.4,
+          "text": "Terremoto, terremoto"
+        },
+        {
+          "time": 5.54,
+          "end": 6.4,
+          "text": "Bololô é igual uma moto"
+        },
+        {
+          "time": 6.62,
+          "end": 7.32,
+          "text": "Todo mundo tira foto"
+        },
+        {
+          "time": 7.66,
+          "end": 16.7,
+          "text": "Dá um beijo na boca"
+        },
+        {
+          "time": 16.94,
+          "end": 17.7,
+          "text": "Com gosto de coca"
+        },
+        {
+          "time": 17.88,
+          "end": 19.22,
+          "text": "Sou louca, só falo carioca"
+        },
+        {
+          "time": 19.46,
+          "end": 21.04,
+          "text": "Quando bombom bate e rebola"
+        },
+        {
+          "time": 21.38,
+          "end": 22.02,
+          "text": "Sacode a pipoca"
+        },
+        {
+          "time": 22.02,
+          "end": 23.16,
+          "text": "Não gosto de minhoca"
+        },
+        {
+          "time": 23.36,
+          "end": 25.12,
+          "text": "Mmmhh, Baby não paro"
+        },
+        {
+          "time": 25.28,
+          "end": 27.24,
+          "text": "Adrenalina que hoje tá caro"
+        },
+        {
+          "time": 27.28,
+          "end": 28.88,
+          "text": "Ayee, se eu quero é fácil"
+        },
+        {
+          "time": 29.2,
+          "end": 30.94,
+          "text": "O doce da vida é claro que eu pago"
+        },
+        {
+          "time": 31.02,
+          "end": 32.88,
+          "text": "Joga o bombom, minha amiga"
+        },
+        {
+          "time": 33.44,
+          "end": 34.38,
+          "text": "Lá pra cima"
+        },
+        {
+          "time": 35.46,
+          "end": 39.68,
+          "text": "E saia da frente, velocidade"
+        },
+        {
+          "time": 40.5,
+          "end": 41.94,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 42.36,
+          "end": 43.6,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 44.32,
+          "end": 45.84,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 46.3,
+          "end": 47.44,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 48.26,
+          "end": 49.72,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 50.18,
+          "end": 50.33,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 50.18,
+          "end": 50.33,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 50.2,
+          "end": 51.92,
+          "text": "Ok"
+        },
+        {
+          "time": 53.02,
+          "end": 53.9,
+          "text": "Vem menina"
+        },
+        {
+          "time": 54.06,
+          "end": 54.76,
+          "text": "Tu y yo"
+        },
+        {
+          "time": 55.06,
+          "end": 55.82,
+          "text": "Põe no replay"
+        },
+        {
+          "time": 56.8,
+          "end": 57.78,
+          "text": "Que delícia"
+        },
+        {
+          "time": 57.88,
+          "end": 58.4,
+          "text": "Que sabor"
+        },
+        {
+          "time": 58.96,
+          "end": 60.02,
+          "text": "Põe no replay"
+        },
+        {
+          "time": 60.78,
+          "end": 61.66,
+          "text": "Vem menina"
+        },
+        {
+          "time": 61.88,
+          "end": 62.6,
+          "text": "Tu y yo"
+        },
+        {
+          "time": 63.12,
+          "end": 63.76,
+          "text": "Baby ok"
+        },
+        {
+          "time": 64.8,
+          "end": 66.54,
+          "text": "Seu beijo me viciou"
+        },
+        {
+          "time": 67.38,
+          "end": 70.32,
+          "text": "Te observando e cada vez fica melhor"
+        },
+        {
+          "time": 71.16,
+          "end": 74.06,
+          "text": "Desce bonito eu gosto disso... isso!"
+        },
+        {
+          "time": 74.36,
+          "end": 75.86,
+          "text": "Mmmhh, Baby não paro"
+        },
+        {
+          "time": 76.02,
+          "end": 77.94,
+          "text": "Adrenalina que hoje tá caro"
+        },
+        {
+          "time": 77.94,
+          "end": 79.52,
+          "text": "Ayee, se eu quero é fácil"
+        },
+        {
+          "time": 79.92,
+          "end": 81.6,
+          "text": "O doce da vida é claro que eu pago"
+        },
+        {
+          "time": 81.78,
+          "end": 83.62,
+          "text": "Joga o bombom, minha amiga"
+        },
+        {
+          "time": 84.14,
+          "end": 85.04,
+          "text": "Lá pra cima"
+        },
+        {
+          "time": 85.36,
+          "end": 86.56,
+          "text": "E saia da frente, velocidade"
+        },
+        {
+          "time": 87.24,
+          "end": 88.76,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 89.28,
+          "end": 90.5,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 91.22,
+          "end": 92.66,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 93.1,
+          "end": 94.32,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 95.04,
+          "end": 96.72,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 96.72,
+          "end": 98.26,
+          "text": "Sai da frente, velocidade"
+        },
+        {
+          "time": 99,
+          "end": 100.44,
+          "text": "Come a gente, tô na minha cidade"
+        },
+        {
+          "time": 101.38,
+          "end": 102.88,
+          "text": "Ok"
+        },
+        {
+          "time": 103.62,
+          "end": 104.64,
+          "text": "Vem menina"
+        },
+        {
+          "time": 104.8,
+          "end": 105.52,
+          "text": "Tu y yo"
+        },
+        {
+          "time": 105.8,
+          "end": 106.46,
+          "text": "Põe no replay"
+        },
+        {
+          "time": 107.42,
+          "end": 108.5,
+          "text": "Que delícia"
+        },
+        {
+          "time": 108.62,
+          "end": 109.2,
+          "text": "Que sabor"
+        },
+        {
+          "time": 109.68,
+          "end": 110.68,
+          "text": "Põe no replay"
+        },
+        {
+          "time": 111.56,
+          "end": 112.42,
+          "text": "Vem menina"
+        },
+        {
+          "time": 112.64,
+          "end": 113.32,
+          "text": "Tu y yo"
+        },
+        {
+          "time": 113.6,
+          "end": 114.6,
+          "text": "Baby ok"
+        },
+        {
+          "time": 115.54,
+          "end": 117.14,
+          "text": "Seu beijo me viciou"
+        },
+        {
+          "time": 124.28,
+          "end": 125.42,
+          "text": "Quando ela treme"
+        },
+        {
+          "time": 125.58,
+          "end": 126.88,
+          "text": "Terremoto, terremoto"
+        },
+        {
+          "time": 127.06,
+          "end": 127.86,
+          "text": "Terremoto, terremoto"
+        },
+        {
+          "time": 128.1,
+          "end": 128.5,
+          "text": "Terremoto, terremoto"
+        },
+        {
+          "time": 128.52,
+          "end": 129.34,
+          "text": "Quando ela treme"
+        },
+        {
+          "time": 129.56,
+          "end": 130.28,
+          "text": "Terremoto, terremoto"
+        },
+        {
+          "time": 130.42,
+          "end": 131.34,
+          "text": "Bololô é igual uma moto"
+        },
+        {
+          "time": 131.52,
+          "end": 132.2,
+          "text": "Todo mundo tira foto"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-A5c57jP-RZA.mp3"
     },
     {
       "title": "FE",
@@ -454,7 +1799,195 @@
       "popularity": 46000,
       "youtube_id": "je3tq9_9O80",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/je3tq9_9O80.mp3",
-      "image": "https://i.ytimg.com/vi/je3tq9_9O80/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/je3tq9_9O80/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 2.32,
+          "end": 4.72,
+          "text": "Nunca entendí cómo un ángel"
+        },
+        {
+          "time": 5.28,
+          "end": 7.6,
+          "text": "Bajó de las nubes"
+        },
+        {
+          "time": 9.44,
+          "end": 12,
+          "text": "Y vine a encontrarla"
+        },
+        {
+          "time": 13.88,
+          "end": 15.56,
+          "text": "En este lugar"
+        },
+        {
+          "time": 18.6,
+          "end": 22.4,
+          "text": "Siempre me pasa y no aprendo"
+        },
+        {
+          "time": 22.82,
+          "end": 25.24,
+          "text": "Por más que me ayuden"
+        },
+        {
+          "time": 27,
+          "end": 29.22,
+          "text": "Todo lo que sube"
+        },
+        {
+          "time": 30.14,
+          "end": 34.02,
+          "text": "Tiene que bajar"
+        },
+        {
+          "time": 36.42,
+          "end": 38.76,
+          "text": "Debí bloquearte, pero"
+        },
+        {
+          "time": 38.98,
+          "end": 41.44,
+          "text": "No aguanté y te llamé"
+        },
+        {
+          "time": 41.62,
+          "end": 44.12,
+          "text": "Y aunque lo volvería a hacer"
+        },
+        {
+          "time": 44.92,
+          "end": 48.44,
+          "text": "Sé que me equivoqué"
+        },
+        {
+          "time": 49.34,
+          "end": 53.36,
+          "text": "El día que te besé"
+        },
+        {
+          "time": 53.62,
+          "end": 58.64,
+          "text": "Porque nunca debí quedarme, pero igual me quedé"
+        },
+        {
+          "time": 58.94,
+          "end": 61.5,
+          "text": "Sabiendo que me iba a doler"
+        },
+        {
+          "time": 62.26,
+          "end": 65.56,
+          "text": "Yo, que nunca recé"
+        },
+        {
+          "time": 65.56,
+          "end": 70.42,
+          "text": "Siempre guardé la fe"
+        },
+        {
+          "time": 71.3,
+          "end": 73.08,
+          "text": "¿Cómo culparte a ti"
+        },
+        {
+          "time": 73.5,
+          "end": 76.46,
+          "text": "Si yo sé que es mi culpa también?"
+        },
+        {
+          "time": 76.56,
+          "end": 79.26,
+          "text": "Porque de ti me enamoré"
+        },
+        {
+          "time": 81.18,
+          "end": 86.22,
+          "text": "Dicen que no muere en guerra soldado avisado"
+        },
+        {
+          "time": 87.94,
+          "end": 95.44,
+          "text": "A mí me avisaron y no me sirvió"
+        },
+        {
+          "time": 97.96,
+          "end": 103.8,
+          "text": "Pero también dicen que es mejor amar y haber fallado"
+        },
+        {
+          "time": 106.04,
+          "end": 108.08,
+          "text": "Que nunca haber amado"
+        },
+        {
+          "time": 110.22,
+          "end": 112.08,
+          "text": "A mí me pasó"
+        },
+        {
+          "time": 115.52,
+          "end": 117.8,
+          "text": "Debí bloquearte, pero"
+        },
+        {
+          "time": 118.06,
+          "end": 120.06,
+          "text": "No aguanté y te llamé"
+        },
+        {
+          "time": 120.62,
+          "end": 123.5,
+          "text": "Y aunque lo volvería a hacer"
+        },
+        {
+          "time": 123.74,
+          "end": 127.48,
+          "text": "Sé que me equivoqué"
+        },
+        {
+          "time": 128.38,
+          "end": 132.18,
+          "text": "El día que te besé"
+        },
+        {
+          "time": 132.8,
+          "end": 137.9,
+          "text": "Porque nunca debí quedarme, pero igual me quedé"
+        },
+        {
+          "time": 138.04,
+          "end": 140.8,
+          "text": "Sabiendo que me iba a doler"
+        },
+        {
+          "time": 141.54,
+          "end": 145.02,
+          "text": "Yo, que nunca recé"
+        },
+        {
+          "time": 145.88,
+          "end": 149.34,
+          "text": "Siempre guardé la fe"
+        },
+        {
+          "time": 150.28,
+          "end": 152.08,
+          "text": "¿Cómo culparte a ti"
+        },
+        {
+          "time": 152.34,
+          "end": 155.44,
+          "text": "Si yo sé que es mi culpa también?"
+        },
+        {
+          "time": 155.44,
+          "end": 158.78,
+          "text": "Porque de ti me enamoré"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-je3tq9_9O80.mp3"
     },
     {
       "title": "Bloody Paradise x VELOCIDADE",
@@ -575,7 +2108,430 @@
       "popularity": 46000,
       "youtube_id": "JXe4S-WY4h4",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/JXe4S-WY4h4.mp3",
-      "image": "https://i.ytimg.com/vi/JXe4S-WY4h4/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/JXe4S-WY4h4/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 0.42,
+          "end": 0.86,
+          "text": "Ah"
+        },
+        {
+          "time": 1.92,
+          "end": 4.68,
+          "text": "Quando ela treme, terremoto, terremoto"
+        },
+        {
+          "time": 5.04,
+          "end": 6.56,
+          "text": "Bololô, igual uma moto, todo mundo tira foto, ah"
+        },
+        {
+          "time": 6.76,
+          "end": 8.04,
+          "text": "Quando ela treme, terremoto, terremoto"
+        },
+        {
+          "time": 8.3,
+          "end": 9.94,
+          "text": "Bololô, igual uma moto, todo mundo tira foto, ah"
+        },
+        {
+          "time": 10.08,
+          "end": 11.4,
+          "text": "Quando ela treme, terremoto, terremoto"
+        },
+        {
+          "time": 11.62,
+          "end": 13.32,
+          "text": "Bololô, igual uma moto, todo mundo tira foto, ah"
+        },
+        {
+          "time": 13.56,
+          "end": 15.38,
+          "text": "Dá um beijo na boca com gosto de coca"
+        },
+        {
+          "time": 15.56,
+          "end": 16.7,
+          "text": "Sua louca, só falo carioca"
+        },
+        {
+          "time": 17.1,
+          "end": 18.26,
+          "text": "Quando o bumbum bate e rebola"
+        },
+        {
+          "time": 18.52,
+          "end": 20.08,
+          "text": "Sacode a pipoca, não gosto de minhoca"
+        },
+        {
+          "time": 20.5,
+          "end": 21,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 21.28,
+          "end": 21.84,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 22.12,
+          "end": 23.58,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 23.78,
+          "end": 24.24,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 24.62,
+          "end": 25.08,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 25.48,
+          "end": 25.84,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 25.84,
+          "end": 26.2,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 26.26,
+          "end": 26.8,
+          "text": "Quando o bumbum"
+        },
+        {
+          "time": 30.9,
+          "end": 34.96,
+          "text": "Woah woo, can't control it"
+        },
+        {
+          "time": 35.6,
+          "end": 36.58,
+          "text": "It's a moment"
+        },
+        {
+          "time": 37.38,
+          "end": 38.32,
+          "text": "Can't control it"
+        },
+        {
+          "time": 39.08,
+          "end": 39.94,
+          "text": "It's a moment"
+        },
+        {
+          "time": 40.26,
+          "end": 41.72,
+          "text": "Woah woo, can't control it"
+        },
+        {
+          "time": 42.36,
+          "end": 43.32,
+          "text": "It's a moment"
+        },
+        {
+          "time": 44.08,
+          "end": 45.08,
+          "text": "Can't control it"
+        },
+        {
+          "time": 45.76,
+          "end": 48.22,
+          "text": "It's a moment, woah woo"
+        },
+        {
+          "time": 54.04,
+          "end": 54.19,
+          "text": "Woah woo"
+        },
+        {
+          "time": 60.68,
+          "end": 62.44,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 62.56,
+          "end": 64.26,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 64.26,
+          "end": 65.86,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 66.04,
+          "end": 67.24,
+          "text": "In our bloody paradise"
+        },
+        {
+          "time": 67.48,
+          "end": 69.2,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 69.2,
+          "end": 71.66,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 71.94,
+          "end": 73.36,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 73.36,
+          "end": 74.16,
+          "text": "In our bloody paradise"
+        },
+        {
+          "time": 74.34,
+          "end": 76,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 76.24,
+          "end": 77.62,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 77.74,
+          "end": 79.34,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 79.42,
+          "end": 80.7,
+          "text": "In our bloody paradise"
+        },
+        {
+          "time": 81.2,
+          "end": 82.7,
+          "text": "Woo, fly-ya-ya-ya-ya"
+        },
+        {
+          "time": 82.7,
+          "end": 84.2,
+          "text": "Fly-ya-ya-ya-ya"
+        },
+        {
+          "time": 84.22,
+          "end": 86.02,
+          "text": "Woo, fly-ya"
+        },
+        {
+          "time": 88.12,
+          "end": 90.46,
+          "text": "Woo, fly-ya"
+        },
+        {
+          "time": 90.46,
+          "end": 92.5,
+          "text": "Woo, fly-ya"
+        },
+        {
+          "time": 92.5,
+          "end": 94.22,
+          "text": "Woo, fly-ya"
+        },
+        {
+          "time": 98.1,
+          "end": 101.64,
+          "text": "Woah woo"
+        },
+        {
+          "time": 101.64,
+          "end": 102.62,
+          "text": "Woah woo, can't control it"
+        },
+        {
+          "time": 103.36,
+          "end": 104.14,
+          "text": "It's a moment"
+        },
+        {
+          "time": 104.88,
+          "end": 105.9,
+          "text": "Can't control it"
+        },
+        {
+          "time": 106.7,
+          "end": 107.72,
+          "text": "It's a moment"
+        },
+        {
+          "time": 107.76,
+          "end": 109.32,
+          "text": "Woah woo, can't control it"
+        },
+        {
+          "time": 109.9,
+          "end": 111,
+          "text": "It's a moment"
+        },
+        {
+          "time": 111.9,
+          "end": 112.72,
+          "text": "Can't control it"
+        },
+        {
+          "time": 113.4,
+          "end": 114.3,
+          "text": "It's a moment"
+        },
+        {
+          "time": 114.86,
+          "end": 116.04,
+          "text": "Woo, can't control it"
+        },
+        {
+          "time": 116.64,
+          "end": 117.94,
+          "text": "Can't control it"
+        },
+        {
+          "time": 118.48,
+          "end": 119.42,
+          "text": "Can't control it"
+        },
+        {
+          "time": 120.08,
+          "end": 121.06,
+          "text": "It's a moment"
+        },
+        {
+          "time": 121.66,
+          "end": 122.78,
+          "text": "Woah woo, can't control it"
+        },
+        {
+          "time": 123.36,
+          "end": 124.44,
+          "text": "Can't control it"
+        },
+        {
+          "time": 124.44,
+          "end": 126.62,
+          "text": "Can't control it"
+        },
+        {
+          "time": 126.62,
+          "end": 127.84,
+          "text": "It's a moment"
+        },
+        {
+          "time": 128.44,
+          "end": 129.86,
+          "text": "Joga o bumbum, minha amiga"
+        },
+        {
+          "time": 130.38,
+          "end": 131.14,
+          "text": "Lá pra cima"
+        },
+        {
+          "time": 131.56,
+          "end": 133.28,
+          "text": "Joga o bumbum, minha amiga"
+        },
+        {
+          "time": 133.8,
+          "end": 134.58,
+          "text": "Lá pra cima"
+        },
+        {
+          "time": 135.18,
+          "end": 137.06,
+          "text": "Dá um beijo na boca com gosto de coca"
+        },
+        {
+          "time": 137.22,
+          "end": 138.38,
+          "text": "Sua louca, só falo carioca"
+        },
+        {
+          "time": 138.6,
+          "end": 139.96,
+          "text": "Quando o bumbum bate e rebola"
+        },
+        {
+          "time": 140.06,
+          "end": 141.76,
+          "text": "Sacode a pipoca, não gosto de minhoca"
+        },
+        {
+          "time": 141.96,
+          "end": 145.22,
+          "text": "Quando ela treme, terremoto, terremoto, terremoto, terremoto, terremoto, terremoto"
+        },
+        {
+          "time": 145.42,
+          "end": 146.68,
+          "text": "Quando ela treme, terremoto, terremoto"
+        },
+        {
+          "time": 147,
+          "end": 148.58,
+          "text": "Bololô, igual uma moto, todo mundo tira foto, ah"
+        },
+        {
+          "time": 148.88,
+          "end": 152.04,
+          "text": "Woo, ah, ah, ah, ah"
+        },
+        {
+          "time": 152.04,
+          "end": 153.76,
+          "text": "Woo, ah, ah, ah, ah"
+        },
+        {
+          "time": 153.76,
+          "end": 176.32,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 176.32,
+          "end": 179.02,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 179.24,
+          "end": 180.88,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 181.08,
+          "end": 184.26,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 184.4,
+          "end": 185.06,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 185.06,
+          "end": 185.82,
+          "text": "Stay close, stay on me, on me"
+        },
+        {
+          "time": 186.14,
+          "end": 187.48,
+          "text": "Come, touch me, party-arty"
+        },
+        {
+          "time": 187.56,
+          "end": 188.9,
+          "text": "In our bloody paradise"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-JXe4S-WY4h4.mp3"
     },
     {
       "title": "Ella es el Hechizo (De \"Hechizo: Bienvenidos a Hexe\")",
@@ -643,7 +2599,230 @@
       "popularity": 46000,
       "youtube_id": "fkCCI07RTF4",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/fkCCI07RTF4.mp3",
-      "image": "https://i.ytimg.com/vi/fkCCI07RTF4/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/fkCCI07RTF4/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 3.92,
+          "end": 4.07,
+          "text": "Oh"
+        },
+        {
+          "time": 7.1,
+          "end": 7.25,
+          "text": "Eh"
+        },
+        {
+          "time": 8.5,
+          "end": 10.24,
+          "text": "Ay, ay-ah"
+        },
+        {
+          "time": 10.24,
+          "end": 12.7,
+          "text": "(Vamo') Ay, ay, ay-ah"
+        },
+        {
+          "time": 12.7,
+          "end": 15.94,
+          "text": "A-a-a-a, a tres, ro-ro—, uh"
+        },
+        {
+          "time": 16.38,
+          "end": 21.06,
+          "text": "Rompe las reglas con su táctica (Woo), fantástica"
+        },
+        {
+          "time": 21.74,
+          "end": 27.16,
+          "text": "Y puede mudar (Mudar), mudar o mundo con su magic touch"
+        },
+        {
+          "time": 27.66,
+          "end": 28.22,
+          "text": "Magnética"
+        },
+        {
+          "time": 29.08,
+          "end": 32.18,
+          "text": "Es tan fresh, hace todo al revés"
+        },
+        {
+          "time": 32.42,
+          "end": 35.84,
+          "text": "Y así le encanta, y así le encanta"
+        },
+        {
+          "time": 36.3,
+          "end": 39.28,
+          "text": "Tarde pa' volver atrás, ya no le te segura"
+        },
+        {
+          "time": 40.04,
+          "end": 43.14,
+          "text": "El fuego que escondió ya no lo puede apagar"
+        },
+        {
+          "time": 44.66,
+          "end": 48.26,
+          "text": "Nadie sabe como lo hizo"
+        },
+        {
+          "time": 48.96,
+          "end": 53.06,
+          "text": "Ay, ay-ah, ay, ay-ah (Eh, eh)"
+        },
+        {
+          "time": 53.06,
+          "end": 56.6,
+          "text": "Porque ella es el hechizo (El hechizo)"
+        },
+        {
+          "time": 56.8,
+          "end": 59.38,
+          "text": "Ay, ay-ah, ay, ay-ah"
+        },
+        {
+          "time": 60.4,
+          "end": 64.54,
+          "text": "Nadie sabe como lo hizo (Ah)"
+        },
+        {
+          "time": 64.84,
+          "end": 67.2,
+          "text": "Ay, ay-ah, ay, ay-ah (Ah)"
+        },
+        {
+          "time": 68.5,
+          "end": 71.24,
+          "text": "Porque ella es el hechizo"
+        },
+        {
+          "time": 72,
+          "end": 75.24,
+          "text": "Ay, ay-ah, ay, ay-ah"
+        },
+        {
+          "time": 75.24,
+          "end": 76.88,
+          "text": "Ayy, ayy, mírala bien"
+        },
+        {
+          "time": 77.18,
+          "end": 78.8,
+          "text": "Ya eres distinta, se sabe mover"
+        },
+        {
+          "time": 79.1,
+          "end": 80.72,
+          "text": "Ayy, ayy, mírala bien"
+        },
+        {
+          "time": 81.02,
+          "end": 82.6,
+          "text": "Ahora que al fin aceptó su poder"
+        },
+        {
+          "time": 82.9,
+          "end": 85.06,
+          "text": "Ayy, ayy, mírala bien (Woo)"
+        },
+        {
+          "time": 85.06,
+          "end": 86.4,
+          "text": "Esa menina ya vio su poder"
+        },
+        {
+          "time": 86.88,
+          "end": 88.64,
+          "text": "Mírala bien (Woo), mírala bien (Woo)"
+        },
+        {
+          "time": 88.88,
+          "end": 90.36,
+          "text": "Porque ella sabe quién es"
+        },
+        {
+          "time": 90.52,
+          "end": 93.92,
+          "text": "Nadie sabe cómo lo hizo"
+        },
+        {
+          "time": 94.84,
+          "end": 98.92,
+          "text": "Ay, ay-ah, ay, ay-ah (Cómo lo hizo)"
+        },
+        {
+          "time": 98.92,
+          "end": 101.64,
+          "text": "Porque ella es el hechizo"
+        },
+        {
+          "time": 102.16,
+          "end": 112.1,
+          "text": "Ay, ay-ah, ay, ay-ah"
+        },
+        {
+          "time": 112.1,
+          "end": 115.72,
+          "text": "Es, es, es tan fresh, lo hace todo al revés"
+        },
+        {
+          "time": 116.38,
+          "end": 119.54,
+          "text": "Y así le encanta, y así le encanta"
+        },
+        {
+          "time": 120.06,
+          "end": 123.48,
+          "text": "Tarde pa' volver atrás, ahora solo pide más (Oh no)"
+        },
+        {
+          "time": 123.78,
+          "end": 128.1,
+          "text": "El fuego que escondió, ya no lo puede apagar"
+        },
+        {
+          "time": 128.56,
+          "end": 132,
+          "text": "Nadie sabe cómo lo hizo"
+        },
+        {
+          "time": 132.8,
+          "end": 135.7,
+          "text": "Ay, ay, ah, ay, ay, ah"
+        },
+        {
+          "time": 136.22,
+          "end": 139.72,
+          "text": "Porque ella es el hechizo"
+        },
+        {
+          "time": 140.5,
+          "end": 144.54,
+          "text": "Ay, ay, ah, ay, ay, ah (Ah-ah)"
+        },
+        {
+          "time": 144.54,
+          "end": 147.14,
+          "text": "Nadie sabe como lo hizo"
+        },
+        {
+          "time": 147.92,
+          "end": 152.16,
+          "text": "Ay, ay, ah, ay, ay, ah (Ah-ah-ah, woo, woo)"
+        },
+        {
+          "time": 152.28,
+          "end": 154.78,
+          "text": "Porque ella es el hechizo"
+        },
+        {
+          "time": 155.72,
+          "end": 160.86,
+          "text": "Ay, ay, ah, ay, ay, ah (Oh)"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-fkCCI07RTF4.mp3"
     },
     {
       "title": "MHM (Portuguese)",
@@ -701,7 +2880,175 @@
       "popularity": 46000,
       "youtube_id": "JrwrUeuofAs",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/JrwrUeuofAs.mp3",
-      "image": "https://i.ytimg.com/vi/JrwrUeuofAs/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/JrwrUeuofAs/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 6.36,
+          "end": 8.98,
+          "text": "Esses olhinhos caramelos"
+        },
+        {
+          "time": 8.98,
+          "end": 12.28,
+          "text": "Com esse cabelo combinan fenomenal"
+        },
+        {
+          "time": 13.8,
+          "end": 16.24,
+          "text": "Retrato vivo de um desejo"
+        },
+        {
+          "time": 17.08,
+          "end": 20.14,
+          "text": "Pedi pra estrela e ela lembrou do teu olhar"
+        },
+        {
+          "time": 23.56,
+          "end": 34.9,
+          "text": "Uuuuh tão linda, tão fria, tão tu"
+        },
+        {
+          "time": 34.96,
+          "end": 37.92,
+          "text": "Uuuhh minha favorita é tu"
+        },
+        {
+          "time": 38.22,
+          "end": 40.44,
+          "text": "Não sei viver sem você sorry"
+        },
+        {
+          "time": 40.68,
+          "end": 44.44,
+          "text": "Não quero te ver só no story"
+        },
+        {
+          "time": 44.66,
+          "end": 48.28,
+          "text": "Eu não te esqueço nem um pouco"
+        },
+        {
+          "time": 48.76,
+          "end": 52.9,
+          "text": "Diz que não dá pra viver sem mim"
+        },
+        {
+          "time": 53.52,
+          "end": 56.14,
+          "text": "Você não me engana"
+        },
+        {
+          "time": 56.68,
+          "end": 60.26,
+          "text": "Você pensa muito em mim"
+        },
+        {
+          "time": 62.38,
+          "end": 63.74,
+          "text": "Diz que não me ama"
+        },
+        {
+          "time": 63.86,
+          "end": 68.32,
+          "text": "E a saudade diz que sim"
+        },
+        {
+          "time": 69.9,
+          "end": 71.26,
+          "text": "Ao menos pra mim"
+        },
+        {
+          "time": 72.32,
+          "end": 75.78,
+          "text": "Ouço nossa canção looping dentro do quarto"
+        },
+        {
+          "time": 76.54,
+          "end": 77.68,
+          "text": "Só fiquei pior"
+        },
+        {
+          "time": 78.52,
+          "end": 79.6,
+          "text": "Faço tudo errado"
+        },
+        {
+          "time": 80.28,
+          "end": 81.78,
+          "text": "Fico te dando like"
+        },
+        {
+          "time": 82.46,
+          "end": 83.78,
+          "text": "Tudo em você me gusta"
+        },
+        {
+          "time": 84.62,
+          "end": 85.6,
+          "text": "Eu te vejo em tudo"
+        },
+        {
+          "time": 86.38,
+          "end": 87.76,
+          "text": "Sabes que me gusta"
+        },
+        {
+          "time": 88.18,
+          "end": 97,
+          "text": "Uuuuh tão linda, tão fria, tão tu"
+        },
+        {
+          "time": 97,
+          "end": 101.86,
+          "text": "Uuuhh minha favorita é tu"
+        },
+        {
+          "time": 102.28,
+          "end": 104.44,
+          "text": "Não sei viver sem você sorry"
+        },
+        {
+          "time": 104.72,
+          "end": 108.4,
+          "text": "Não quero te ver só no story"
+        },
+        {
+          "time": 108.68,
+          "end": 112.32,
+          "text": "Eu não te esqueço nem um pouco"
+        },
+        {
+          "time": 112.92,
+          "end": 116.16,
+          "text": "Diz que não dá pra viver sem mim"
+        },
+        {
+          "time": 117.62,
+          "end": 120.1,
+          "text": "Você não me engana"
+        },
+        {
+          "time": 120.66,
+          "end": 124.14,
+          "text": "Você pensa muito em mim"
+        },
+        {
+          "time": 124.66,
+          "end": 126.46,
+          "text": "Diz que não me ama"
+        },
+        {
+          "time": 126.46,
+          "end": 129.18,
+          "text": "E a saudade diz que sim"
+        },
+        {
+          "time": 133.84,
+          "end": 135.22,
+          "text": "Ao menos pra mim"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-JrwrUeuofAs.mp3"
     },
     {
       "title": "Ooh Laka Laka La",
@@ -775,7 +3122,250 @@
       "popularity": 46000,
       "youtube_id": "NFFPaijnK5s",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/NFFPaijnK5s.mp3",
-      "image": "https://i.ytimg.com/vi/NFFPaijnK5s/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/NFFPaijnK5s/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 10.04,
+          "end": 12.44,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 12.46,
+          "end": 17.08,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 17.32,
+          "end": 18.98,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 19.32,
+          "end": 21.04,
+          "text": "I'm feeling kinda lonely"
+        },
+        {
+          "time": 22.54,
+          "end": 25.14,
+          "text": "And I'm still waiting, waiting, waiting"
+        },
+        {
+          "time": 25.56,
+          "end": 28.16,
+          "text": "Just for you to come and save me"
+        },
+        {
+          "time": 29.38,
+          "end": 31.56,
+          "text": "But I keep waiting, waiting, waiting"
+        },
+        {
+          "time": 32.7,
+          "end": 34.5,
+          "text": "You give me heaven, give me hell"
+        },
+        {
+          "time": 34.66,
+          "end": 38.52,
+          "text": "But together we will always stay strong (Whoa)"
+        },
+        {
+          "time": 39.26,
+          "end": 40.9,
+          "text": "You give me love, give me hate"
+        },
+        {
+          "time": 41.08,
+          "end": 43.96,
+          "text": "But together we can never go wrong"
+        },
+        {
+          "time": 44.56,
+          "end": 46.18,
+          "text": "You make me feel like"
+        },
+        {
+          "time": 46.52,
+          "end": 49.32,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 49.72,
+          "end": 52.48,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 52.78,
+          "end": 55.74,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 55.88,
+          "end": 59.22,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Let's go)"
+        },
+        {
+          "time": 59.22,
+          "end": 63.02,
+          "text": "'Toy a un beso de volverme loco"
+        },
+        {
+          "time": 63.4,
+          "end": 66.48,
+          "text": "Only cuando respiro es que pienso en nosotro'"
+        },
+        {
+          "time": 66.48,
+          "end": 69.44,
+          "text": "Ya la última noche que te vi la tengo en slow-mo"
+        },
+        {
+          "time": 69.76,
+          "end": 71.44,
+          "text": "Pregunta a mis homeboys"
+        },
+        {
+          "time": 71.7,
+          "end": 74.68,
+          "text": "¿Cómo así que ahora solo te veo en fotos?"
+        },
+        {
+          "time": 74.76,
+          "end": 76.98,
+          "text": "¿Y esa carita de angelito, diabla?"
+        },
+        {
+          "time": 77.12,
+          "end": 80,
+          "text": "Con tu mirada me lo dices todo y dices nada"
+        },
+        {
+          "time": 80.4,
+          "end": 82,
+          "text": "You're hot and cold"
+        },
+        {
+          "time": 82,
+          "end": 83.34,
+          "text": "Bebé, eres mi karma y mi calma"
+        },
+        {
+          "time": 83.7,
+          "end": 88.46,
+          "text": "And when I think I wanna leave, siempre vuelvo a ti, ti, ti, ti (Come on)"
+        },
+        {
+          "time": 88.52,
+          "end": 89.26,
+          "text": "You give me heaven, give me hell"
+        },
+        {
+          "time": 89.42,
+          "end": 93.34,
+          "text": "But together we will always stay strong (Whoa)"
+        },
+        {
+          "time": 94,
+          "end": 95.74,
+          "text": "You give me love, give me hate"
+        },
+        {
+          "time": 95.92,
+          "end": 99.2,
+          "text": "But together we can never go wrong (Let's go)"
+        },
+        {
+          "time": 99.58,
+          "end": 101.06,
+          "text": "You make me feel like"
+        },
+        {
+          "time": 101.38,
+          "end": 104.12,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 104.64,
+          "end": 107.26,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 107.62,
+          "end": 112.12,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 112.52,
+          "end": 112.96,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 112.96,
+          "end": 113.68,
+          "text": "You make me feel like"
+        },
+        {
+          "time": 113.98,
+          "end": 129.52,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Yeah, yeah, yeah)"
+        },
+        {
+          "time": 129.64,
+          "end": 133.1,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Yeah, yeah, yeah)"
+        },
+        {
+          "time": 133.22,
+          "end": 136.72,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la"
+        },
+        {
+          "time": 136.72,
+          "end": 140,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Yeah)"
+        },
+        {
+          "time": 140.34,
+          "end": 144.26,
+          "text": "You make me feel like"
+        },
+        {
+          "time": 144.76,
+          "end": 149.48,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Give me some love, love)"
+        },
+        {
+          "time": 149.48,
+          "end": 149.63,
+          "text": "Yeah, yeah"
+        },
+        {
+          "time": 149.48,
+          "end": 149.88,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Give me some love, love)"
+        },
+        {
+          "time": 149.88,
+          "end": 152.08,
+          "text": "Yeah, yeah"
+        },
+        {
+          "time": 152.1,
+          "end": 155.24,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Give me some love, love)"
+        },
+        {
+          "time": 155.24,
+          "end": 155.39,
+          "text": "Ooh-laka, ooh-laka"
+        },
+        {
+          "time": 155.24,
+          "end": 155.39,
+          "text": "Ooh-laka-laka-la, ooh-laka-laka-la (Give me some love, love)"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-NFFPaijnK5s.mp3"
     },
     {
       "title": "VIRAL",
@@ -873,7 +3463,365 @@
       "popularity": 46000,
       "youtube_id": "F74qaUSbY5Y",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/F74qaUSbY5Y.mp3",
-      "image": "https://i.ytimg.com/vi/F74qaUSbY5Y/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/F74qaUSbY5Y/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 2.84,
+          "end": 4.2,
+          "text": "Sorry, love you"
+        },
+        {
+          "time": 4.72,
+          "end": 6,
+          "text": "Hate these words"
+        },
+        {
+          "time": 6.94,
+          "end": 8.58,
+          "text": "Maybe I still"
+        },
+        {
+          "time": 10.38,
+          "end": 11.88,
+          "text": "You're gone"
+        },
+        {
+          "time": 12.24,
+          "end": 14.96,
+          "text": "So I made this song"
+        },
+        {
+          "time": 15.64,
+          "end": 16.34,
+          "text": "My muse"
+        },
+        {
+          "time": 17.22,
+          "end": 29.42,
+          "text": "You're my nicotine, caffeine, baby"
+        },
+        {
+          "time": 29.42,
+          "end": 30.32,
+          "text": "Congrats, my baby"
+        },
+        {
+          "time": 31.28,
+          "end": 32.06,
+          "text": "Bilgo bilge"
+        },
+        {
+          "time": 32.26,
+          "end": 34.54,
+          "text": "Neorado kkok haengbokae"
+        },
+        {
+          "time": 35.5,
+          "end": 36.54,
+          "text": "I wish you'd cry"
+        },
+        {
+          "time": 37.44,
+          "end": 43.26,
+          "text": "Ttatteuthan annyeong dwi ssaneulhage jakbyeolhae jwo"
+        },
+        {
+          "time": 44.22,
+          "end": 45.16,
+          "text": "Hi turns to bye"
+        },
+        {
+          "time": 45.52,
+          "end": 46.02,
+          "text": "Oh, right"
+        },
+        {
+          "time": 46.52,
+          "end": 47.42,
+          "text": "Neon algetji"
+        },
+        {
+          "time": 47.78,
+          "end": 49.54,
+          "text": "I mellodi sok meseji"
+        },
+        {
+          "time": 49.72,
+          "end": 50.3,
+          "text": "For now"
+        },
+        {
+          "time": 50.82,
+          "end": 53.48,
+          "text": "Nae seutoriga georie ullige"
+        },
+        {
+          "time": 54.28,
+          "end": 55.7,
+          "text": "Day and night"
+        },
+        {
+          "time": 55.96,
+          "end": 57.82,
+          "text": "Juwi Round and round"
+        },
+        {
+          "time": 57.92,
+          "end": 61.7,
+          "text": "Neol butjabeureo gal geoya"
+        },
+        {
+          "time": 61.7,
+          "end": 63.6,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 64.68,
+          "end": 67.52,
+          "text": "Nae moseubi daeul ttaekkaji"
+        },
+        {
+          "time": 70.14,
+          "end": 72.46,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 73.7,
+          "end": 76.02,
+          "text": "Neo eomneun naneun apa Virus"
+        },
+        {
+          "time": 76.78,
+          "end": 77.36,
+          "text": "My muse"
+        },
+        {
+          "time": 78.28,
+          "end": 80.18,
+          "text": "You're my nicotine, caffeine, baby"
+        },
+        {
+          "time": 80.56,
+          "end": 82.06,
+          "text": "Oh, tú eres mi musa"
+        },
+        {
+          "time": 82.48,
+          "end": 84.26,
+          "text": "Te pienso every day, sin excusas"
+        },
+        {
+          "time": 84.58,
+          "end": 86.68,
+          "text": "Si te andan diciendo que te olvidé"
+        },
+        {
+          "time": 87.2,
+          "end": 88.58,
+          "text": "No seas tan ilusa"
+        },
+        {
+          "time": 88.92,
+          "end": 90.98,
+          "text": "Éramos perfectos tú y yo"
+        },
+        {
+          "time": 91.22,
+          "end": 93.06,
+          "text": "No sé por qué nunca se nos dio"
+        },
+        {
+          "time": 93.38,
+          "end": 95.16,
+          "text": "Baby, si aún estuvieras aquí"
+        },
+        {
+          "time": 96.06,
+          "end": 97.96,
+          "text": "Te diría \"Mi amor\""
+        },
+        {
+          "time": 97.96,
+          "end": 99.62,
+          "text": "Ay, ven, bésame"
+        },
+        {
+          "time": 100.16,
+          "end": 101.94,
+          "text": "Quiero desde que te vi"
+        },
+        {
+          "time": 102.38,
+          "end": 104,
+          "text": "Ay, acércate"
+        },
+        {
+          "time": 104.4,
+          "end": 105.84,
+          "text": "Estás muy lejos, baby"
+        },
+        {
+          "time": 106.7,
+          "end": 107.94,
+          "text": "Ay, ay, ma"
+        },
+        {
+          "time": 108.3,
+          "end": 110.16,
+          "text": "Yo parezco un fan"
+        },
+        {
+          "time": 110.76,
+          "end": 112.96,
+          "text": "Guardando fotos de los dos"
+        },
+        {
+          "time": 113.7,
+          "end": 116.42,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 117.12,
+          "end": 119.42,
+          "text": "Impaciente, sigo esperando"
+        },
+        {
+          "time": 120.62,
+          "end": 125.38,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 125.84,
+          "end": 128.12,
+          "text": "Que cada vez me gustas más"
+        },
+        {
+          "time": 128.6,
+          "end": 130.02,
+          "text": "No me digas que no, que no"
+        },
+        {
+          "time": 130.38,
+          "end": 132.68,
+          "text": "No me digas que no, que no, oh"
+        },
+        {
+          "time": 133.2,
+          "end": 134.04,
+          "text": "Yo recuerdo"
+        },
+        {
+          "time": 134.76,
+          "end": 136.96,
+          "text": "Cuando tú te solta-soltaba' el pelo"
+        },
+        {
+          "time": 137.58,
+          "end": 138.52,
+          "text": "Cómo no me enamoro"
+        },
+        {
+          "time": 138.86,
+          "end": 140.72,
+          "text": "Con esos ojitos color caramelo"
+        },
+        {
+          "time": 141.92,
+          "end": 143.1,
+          "text": "No aguanto más"
+        },
+        {
+          "time": 143.62,
+          "end": 145.32,
+          "text": "Qué ganas de robarle un beso"
+        },
+        {
+          "time": 145.68,
+          "end": 147.88,
+          "text": "Dame una noche y veremos qué hacemos con eso"
+        },
+        {
+          "time": 148.16,
+          "end": 149.1,
+          "text": "BOYNEXTDOOR"
+        },
+        {
+          "time": 149.28,
+          "end": 151.28,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 152.28,
+          "end": 154.86,
+          "text": "Munsincheoreom namneunda haedo"
+        },
+        {
+          "time": 157.42,
+          "end": 159.94,
+          "text": "Girl, it must go viral"
+        },
+        {
+          "time": 160.98,
+          "end": 165.58,
+          "text": "Heunhan sarang noraera deutgo inni neon"
+        },
+        {
+          "time": 167.78,
+          "end": 168.56,
+          "text": "Oh, na, na, na"
+        },
+        {
+          "time": 168.74,
+          "end": 169.72,
+          "text": "Started with fire"
+        },
+        {
+          "time": 171.68,
+          "end": 172.96,
+          "text": "Oh, na, na, na"
+        },
+        {
+          "time": 173.28,
+          "end": 174.4,
+          "text": "We're going higher"
+        },
+        {
+          "time": 175.2,
+          "end": 177.24,
+          "text": "Oh, na, na, na"
+        },
+        {
+          "time": 177.58,
+          "end": 178.58,
+          "text": "Started with fire"
+        },
+        {
+          "time": 179.74,
+          "end": 181.66,
+          "text": "Oh, na, na, na"
+        },
+        {
+          "time": 181.98,
+          "end": 182.96,
+          "text": "We're going higher"
+        },
+        {
+          "time": 184.14,
+          "end": 185.56,
+          "text": "I'm on my money"
+        },
+        {
+          "time": 188.18,
+          "end": 190.04,
+          "text": "But I'm on my lonely"
+        },
+        {
+          "time": 192.18,
+          "end": 195.72,
+          "text": "So what you up to now"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-F74qaUSbY5Y.mp3"
     },
     {
       "title": "ORIGAMI",
@@ -967,7 +3915,345 @@
       "popularity": 46000,
       "youtube_id": "RTosnMqeR9k",
       "urlMp3": "https://artetis.my.id/mp3/RTosnMqeR9k.mp3",
-      "image": "https://i.ytimg.com/vi/RTosnMqeR9k/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/RTosnMqeR9k/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 4.44,
+          "end": 7.76,
+          "text": "Ayy, oh-oh"
+        },
+        {
+          "time": 7.78,
+          "end": 11.34,
+          "text": "Si los míos están a mi la'o estoy en casa"
+        },
+        {
+          "time": 11.86,
+          "end": 13.66,
+          "text": "En el mapa dejaron marca"
+        },
+        {
+          "time": 14.08,
+          "end": 18.68,
+          "text": "Desde mis raíces, entre nubes grises, sueños, cicatrices"
+        },
+        {
+          "time": 19.96,
+          "end": 24.9,
+          "text": "Tanto que quiero decirles, yeah-yeah"
+        },
+        {
+          "time": 25.16,
+          "end": 26.82,
+          "text": "Wow, muchos años atrás"
+        },
+        {
+          "time": 27.32,
+          "end": 28.42,
+          "text": "Empezó ese por qué"
+        },
+        {
+          "time": 28.76,
+          "end": 30.1,
+          "text": "Historias que conoce"
+        },
+        {
+          "time": 30.52,
+          "end": 31.26,
+          "text": "Contar"
+        },
+        {
+          "time": 31.86,
+          "end": 33.56,
+          "text": "Así fue que llegué"
+        },
+        {
+          "time": 34.16,
+          "end": 35.14,
+          "text": "Ahora estoy acá"
+        },
+        {
+          "time": 35.84,
+          "end": 36.72,
+          "text": "Puesto pa' crecer"
+        },
+        {
+          "time": 37.26,
+          "end": 37.96,
+          "text": "Cambiar"
+        },
+        {
+          "time": 38.5,
+          "end": 41.58,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 41.88,
+          "end": 44.98,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 45.18,
+          "end": 46.32,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 46.66,
+          "end": 50.36,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 50.36,
+          "end": 54.9,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 55.16,
+          "end": 58.32,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 58.5,
+          "end": 59.6,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 60.02,
+          "end": 62.44,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 63.12,
+          "end": 65.3,
+          "text": "El papel solo es la base"
+        },
+        {
+          "time": 66.64,
+          "end": 68.02,
+          "text": "Yo soy el que la hace"
+        },
+        {
+          "time": 68.28,
+          "end": 69.58,
+          "text": "Way back tengo la clase"
+        },
+        {
+          "time": 69.86,
+          "end": 71.58,
+          "text": "El legado no se deshace, no"
+        },
+        {
+          "time": 72.1,
+          "end": 73.44,
+          "text": "To my gang I owe it all"
+        },
+        {
+          "time": 73.6,
+          "end": 74.92,
+          "text": "De donde vengo, a donde voy"
+        },
+        {
+          "time": 75.34,
+          "end": 76.58,
+          "text": "626 on my soul"
+        },
+        {
+          "time": 76.88,
+          "end": 81.42,
+          "text": "It doesn't matter wherever I go, yeah"
+        },
+        {
+          "time": 81.84,
+          "end": 83.48,
+          "text": "Wow, muchos años atrás"
+        },
+        {
+          "time": 83.94,
+          "end": 85.1,
+          "text": "Empezó ese por qué"
+        },
+        {
+          "time": 85.5,
+          "end": 86.42,
+          "text": "Historias que conocer"
+        },
+        {
+          "time": 87.14,
+          "end": 87.9,
+          "text": "Contar"
+        },
+        {
+          "time": 88.52,
+          "end": 90.18,
+          "text": "Así fue que llegué"
+        },
+        {
+          "time": 90.66,
+          "end": 91.82,
+          "text": "Ahora estoy acá"
+        },
+        {
+          "time": 92.3,
+          "end": 93.52,
+          "text": "Puesto pa' crecer"
+        },
+        {
+          "time": 93.76,
+          "end": 94.6,
+          "text": "Cambiar"
+        },
+        {
+          "time": 95.18,
+          "end": 98.24,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 98.56,
+          "end": 101.66,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 101.8,
+          "end": 102.98,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 103.34,
+          "end": 107.76,
+          "text": "¿No ves que sigo aquí? (Ah, ah-ah)"
+        },
+        {
+          "time": 107.76,
+          "end": 111.58,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 111.84,
+          "end": 114.98,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 115.18,
+          "end": 116.32,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 116.7,
+          "end": 119.62,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 122.88,
+          "end": 126.32,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 126.62,
+          "end": 128.8,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 128.8,
+          "end": 130.46,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 130.46,
+          "end": 130.61,
+          "text": "Hey"
+        },
+        {
+          "time": 135.16,
+          "end": 136.84,
+          "text": "Woah, muchos años atrás"
+        },
+        {
+          "time": 137.4,
+          "end": 138.44,
+          "text": "Empezó ese por qué"
+        },
+        {
+          "time": 138.82,
+          "end": 140.1,
+          "text": "Historias que conoce"
+        },
+        {
+          "time": 140.6,
+          "end": 141.4,
+          "text": "Contar"
+        },
+        {
+          "time": 141.86,
+          "end": 143.52,
+          "text": "Así fue que llegué"
+        },
+        {
+          "time": 143.98,
+          "end": 145.14,
+          "text": "Ahora estoy acá"
+        },
+        {
+          "time": 145.54,
+          "end": 146.82,
+          "text": "Puesto pa' crecer"
+        },
+        {
+          "time": 147.28,
+          "end": 147.88,
+          "text": "Cambiar"
+        },
+        {
+          "time": 148.5,
+          "end": 152.04,
+          "text": "Soy origami (Woah), hoy soy gracias a ti (Woah)"
+        },
+        {
+          "time": 152.22,
+          "end": 155.2,
+          "text": "Soy origami (Woah), yo lo aprendí de ti (Woah)"
+        },
+        {
+          "time": 155.2,
+          "end": 156.76,
+          "text": "Caigo en tatami (Ayy)"
+        },
+        {
+          "time": 156.76,
+          "end": 159.54,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 159.54,
+          "end": 164.88,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 165.04,
+          "end": 168.28,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 168.52,
+          "end": 169.64,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 170,
+          "end": 173.3,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 173.4,
+          "end": 178.2,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 178.5,
+          "end": 181.6,
+          "text": "Soy origami, yo lo aprendí de ti"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-RTosnMqeR9k.mp3"
     },
     {
       "title": "ORIGAMI (&TEAM)",
@@ -1052,7 +4338,305 @@
       "popularity": 46000,
       "youtube_id": "rmBALP2gKpg",
       "urlMp3": "https://objectstorage.ap-batam-1.oraclecloud.com/n/ax0mty7gks0q/b/daebak-music-public/o/mp3/rmBALP2gKpg.mp3",
-      "image": "https://i.ytimg.com/vi/rmBALP2gKpg/maxresdefault.jpg"
+      "image": "https://i.ytimg.com/vi/rmBALP2gKpg/maxresdefault.jpg",
+      "synced_lyric": [
+        {
+          "time": 5.18,
+          "end": 6.86,
+          "text": "Ah, oh"
+        },
+        {
+          "time": 8.14,
+          "end": 11.32,
+          "text": "Si los mÍos están a mi la'o estoy en casa"
+        },
+        {
+          "time": 11.68,
+          "end": 13.64,
+          "text": "En el mapa dejaron marca"
+        },
+        {
+          "time": 14.1,
+          "end": 18.72,
+          "text": "Desde mis raíces, entre nubes grises, sueños, cicatrices"
+        },
+        {
+          "time": 19.78,
+          "end": 24.52,
+          "text": "Tanto que quiero decirles, yeah"
+        },
+        {
+          "time": 25.18,
+          "end": 26.8,
+          "text": "Wow, muchos años atrás"
+        },
+        {
+          "time": 27.34,
+          "end": 28.42,
+          "text": "Empezó ese por qué"
+        },
+        {
+          "time": 28.78,
+          "end": 29.92,
+          "text": "Historias que conocer"
+        },
+        {
+          "time": 30.6,
+          "end": 31.28,
+          "text": "Contar"
+        },
+        {
+          "time": 31.82,
+          "end": 33.56,
+          "text": "Then, así fue que llegué"
+        },
+        {
+          "time": 33.92,
+          "end": 35,
+          "text": "Ahora estoy acá"
+        },
+        {
+          "time": 35.58,
+          "end": 36.78,
+          "text": "Puesto pa, crecer"
+        },
+        {
+          "time": 37.26,
+          "end": 38.02,
+          "text": "Cambiar"
+        },
+        {
+          "time": 38.5,
+          "end": 41.6,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 41.94,
+          "end": 44.98,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 45.2,
+          "end": 46.34,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 46.66,
+          "end": 49.8,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 49.8,
+          "end": 54.9,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 55.18,
+          "end": 58.26,
+          "text": "Soy origami, yo lo aprendÍ de ti"
+        },
+        {
+          "time": 58.56,
+          "end": 59.62,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 60,
+          "end": 62.48,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 64.92,
+          "end": 68.34,
+          "text": "Ichi-mai no kami ni (Woo) inochi o fukikomu"
+        },
+        {
+          "time": 68.72,
+          "end": 71.74,
+          "text": "Orikasanete kita (Yeah) Yamatani ga orinasu"
+        },
+        {
+          "time": 72.08,
+          "end": 75.06,
+          "text": "To my gang I owe it all, &TEAM, SANTOS BRAVOS"
+        },
+        {
+          "time": 75.36,
+          "end": 78.9,
+          "text": "626 kara + 81, we carry our own roots where we go"
+        },
+        {
+          "time": 81.42,
+          "end": 88.44,
+          "text": "Nanzen'nen mo mae kara kō yatte bokura tsunaida monogatari"
+        },
+        {
+          "time": 88.66,
+          "end": 90.62,
+          "text": "We call it \"Ishizue\""
+        },
+        {
+          "time": 90.64,
+          "end": 93.68,
+          "text": "Motto sekai e hirogatte iku"
+        },
+        {
+          "time": 94.18,
+          "end": 95.12,
+          "text": "Oh, yeah (Let's go now)"
+        },
+        {
+          "time": 95.16,
+          "end": 98.56,
+          "text": "Soy origami (Woah), hoy soy gracias a ti (Yeah)"
+        },
+        {
+          "time": 98.7,
+          "end": 101.66,
+          "text": "Soy origami (Okay), yo lo aprendí de ti"
+        },
+        {
+          "time": 101.8,
+          "end": 103.34,
+          "text": "Caigo en tatami (Tatami)"
+        },
+        {
+          "time": 103.34,
+          "end": 105.78,
+          "text": "¿No ves que sigo aquí? (Yeah)"
+        },
+        {
+          "time": 106.36,
+          "end": 111.88,
+          "text": "(Hoy soy gracias) Soy origami (Ah), hoy soy gracias a ti (Ah)"
+        },
+        {
+          "time": 112.08,
+          "end": 115,
+          "text": "Soy origami, yo lo aprendÍ de ti"
+        },
+        {
+          "time": 115.22,
+          "end": 116.36,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 116.82,
+          "end": 121.7,
+          "text": "¿No ves que sigo aquí? (Ah; Boku no hokori, kimi no omoi)"
+        },
+        {
+          "time": 121.82,
+          "end": 125.56,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 125.58,
+          "end": 128.78,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 128.78,
+          "end": 130.6,
+          "text": "Hey, hey, hey, hey"
+        },
+        {
+          "time": 131.08,
+          "end": 131.24,
+          "text": "Hey"
+        },
+        {
+          "time": 135.24,
+          "end": 136.82,
+          "text": "Wow, muchos años atrás"
+        },
+        {
+          "time": 137.34,
+          "end": 138.46,
+          "text": "Empezó ese por qué"
+        },
+        {
+          "time": 138.8,
+          "end": 139.82,
+          "text": "Historias que conocer"
+        },
+        {
+          "time": 140.52,
+          "end": 141.62,
+          "text": "Contar"
+        },
+        {
+          "time": 141.88,
+          "end": 143.54,
+          "text": "Then, así fue que llegué"
+        },
+        {
+          "time": 144,
+          "end": 145.14,
+          "text": "Ahora estoy acá"
+        },
+        {
+          "time": 145.6,
+          "end": 146.8,
+          "text": "Puesto pa, crecer"
+        },
+        {
+          "time": 147.28,
+          "end": 147.9,
+          "text": "Cambiar"
+        },
+        {
+          "time": 148.52,
+          "end": 151.6,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 151.88,
+          "end": 154.98,
+          "text": "Soy origami, yo lo aprendí de ti"
+        },
+        {
+          "time": 155.24,
+          "end": 156.28,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 156.66,
+          "end": 159.58,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 159.58,
+          "end": 164.94,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 165.22,
+          "end": 168.26,
+          "text": "Soy origami, yo lo aprendÍ de ti"
+        },
+        {
+          "time": 168.52,
+          "end": 169.64,
+          "text": "Caigo en tatami"
+        },
+        {
+          "time": 169.96,
+          "end": 175.56,
+          "text": "¿No ves que sigo aquí?"
+        },
+        {
+          "time": 175.56,
+          "end": 178.2,
+          "text": "Soy origami, hoy soy gracias a ti"
+        },
+        {
+          "time": 178.58,
+          "end": 181.58,
+          "text": "Soy origami, yo lo aprendÍ de ti"
+        }
+      ],
+      "urlMP3Karaoke": "https://artetis.my.id/mp3/karaoke-rmBALP2gKpg.mp3"
     }
   ]
 }
