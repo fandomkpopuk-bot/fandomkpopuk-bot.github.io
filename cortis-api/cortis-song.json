@@ -1031,10 +1031,6 @@
       "urlMp3": "https://wekaryatech.github.io/song/cortis-MONEYMONEYMONEY.mp3",
       "image": "https://i.ytimg.com/vi/ufdjbG7z5lQ/maxresdefault.jpg",
       "latin_lyric": [
-        "I got my money, ayy",
-        "Money coin",
-        "",
-        "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)",
         "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh)",
         "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh, yeah)",
         "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)",
@@ -1088,213 +1084,198 @@
       "english_lyric": null,
       "synced_lyric": [
         {
-          "time": 2.22,
-          "end": 13.2,
-          "text": "I got my money, ayy"
-        },
-        {
-          "time": 13.58,
-          "end": 14.18,
-          "text": "Money coin"
-        },
-        {
-          "time": 14.18,
-          "end": 20.7,
-          "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
-        },
-        {
-          "time": 20.84,
-          "end": 20.99,
+          "time": 0.42,
+          "end": 12.1,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh)"
         },
         {
-          "time": 20.92,
-          "end": 30.94,
+          "time": 12.2,
+          "end": 18.54,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh, yeah)"
         },
         {
-          "time": 30.94,
-          "end": 40.76,
+          "time": 18.54,
+          "end": 24.8,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
         },
         {
-          "time": 40.76,
-          "end": 52.94,
+          "time": 24.8,
+          "end": 27.2,
           "text": "I got money in my pocket, ije bus mot tal, sweki"
         },
         {
-          "time": 52.94,
-          "end": 62.92,
+          "time": 27.2,
+          "end": 30.5,
           "text": "Mot tal baen money maxing, yugol garu doel ttaekkaji make (Yeah)"
         },
         {
-          "time": 62.92,
-          "end": 67.38,
+          "time": 30.68,
+          "end": 33.24,
           "text": "Money, money, money, money, money, money, money, yeah"
         },
         {
-          "time": 67.38,
-          "end": 74.16,
+          "time": 33.54,
+          "end": 38.06,
           "text": "Money, money, money, money money, money, money, yeah"
         },
         {
-          "time": 77.4,
-          "end": 77.66,
+          "time": 38.06,
+          "end": 38.76,
           "text": "Economyeseo business pullin' up"
         },
         {
-          "time": 77.66,
-          "end": 78.5,
+          "time": 39.06,
+          "end": 42.26,
           "text": "Jeorin eongdeongiro businesshareo walkin' out (Walkin' out)"
         },
         {
-          "time": 78.5,
-          "end": 85.22,
+          "time": 42.28,
+          "end": 45.4,
           "text": "Boy, you gotta run it (Woo), run it (Woo), run it (Woo), run it up"
         },
         {
-          "time": 85.22,
-          "end": 89.44,
+          "time": 45.4,
+          "end": 47.9,
           "text": "Three job, flying, business, running, geoui cheorin samjong"
         },
         {
-          "time": 89.44,
-          "end": 99.7,
+          "time": 48.32,
+          "end": 51.42,
           "text": "Nan doellae nolmyeo doneul beoneun saram ppororo (Ah, ah)"
         },
         {
-          "time": 100.78,
-          "end": 104,
+          "time": 51.88,
+          "end": 56.74,
           "text": "Tongjange yeonge yeongeul deohae machi hannoro (Yeah)"
         },
         {
-          "time": 104.24,
-          "end": 108.02,
+          "time": 56.74,
+          "end": 58.6,
           "text": "Jeoneunghaejindadeoni dadeul chimeul hororok (Uh, yeah)"
         },
         {
-          "time": 108.02,
-          "end": 110.82,
+          "time": 58.6,
+          "end": 61.26,
           "text": "Turn the speakers up (Yeah), turn the speakers up (Yeah)"
         },
         {
-          "time": 111.32,
-          "end": 119.54,
+          "time": 61.44,
+          "end": 68.64,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
         },
         {
-          "time": 119.86,
-          "end": 122.7,
+          "time": 70.02,
+          "end": 77.52,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh)"
         },
         {
-          "time": 122.76,
-          "end": 124.62,
+          "time": 78.52,
+          "end": 84.1,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh, yeah)"
         },
         {
-          "time": 124.62,
-          "end": 124.77,
+          "time": 84.1,
+          "end": 84.42,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
         },
         {
-          "time": 124.62,
-          "end": 125.62,
+          "time": 84.42,
+          "end": 89.2,
           "text": "I got money in my pocket, ije bus mot tal, sweki"
         },
         {
-          "time": 125.62,
-          "end": 129.14,
+          "time": 89.64,
+          "end": 99.22,
           "text": "Mot tal baen money maxing, yugol garu doel ttaekkaji make (Yeah)"
         },
         {
-          "time": 129.18,
-          "end": 134.56,
+          "time": 107.22,
+          "end": 114.48,
           "text": "Money, money, money, money, money, money, money, yeah"
         },
         {
-          "time": 134.56,
-          "end": 139.2,
+          "time": 114.58,
+          "end": 119.36,
           "text": "Money, money, money, money money, money, money, yeah"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 120.02,
+          "end": 124.4,
           "text": "Fashion Week Paristtae, eobeoon myeongpumbaek (Oh)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 125.3,
+          "end": 128.04,
           "text": "Gonghangseo gwanse tte (Ah), neomuneomu nollanne"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 128.04,
+          "end": 131.38,
           "text": "Gani ttok on the ground, sabaekchilsip on the ground"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 131.52,
+          "end": 131.94,
           "text": "Dasi ttaemppanghareo gaja moyeo, hana, dul, set (Ayy, oh)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 132.22,
+          "end": 134.56,
           "text": "Nan jigeum chorokjongi moaseo hae ppo-ppo-ppo (Ayy, yo)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 134.58,
+          "end": 136.16,
           "text": "Tongjange yeonge yeongeul deohae machi hannoro (Woo, yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.16,
+          "end": 139.56,
           "text": "Nan jal ttae don beoneun jupasuro jam sororok (Woo, yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Turn the speakers up, turn the speakers up (Turn the speakers up)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Uh, yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money (Yeah, uh, yeah), money, money (Yeah, uh), money, money (Yeah, shh, uh), money, money (Yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "I got money in my pocket, ije bus mot tal, sweki (Yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Mot tal baen money maxing, yugol garu doel ttaekkaji make (Yeah)"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money, money, money, money, money, money, yeah"
         },
         {
-          "time": 139.76,
-          "end": 139.91,
+          "time": 139.56,
+          "end": 139.71,
           "text": "Money, money, money, money money, money, money, yeah"
         }
       ],
